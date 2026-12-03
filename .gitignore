@@ -82,3 +82,6 @@ SHA256SUMS
 .env
 .env.*
 credentials.json
+
+# Python virtual environment (README quick start)
+.venv/

@@ -3,8 +3,8 @@
 Indestructible port kit
 Copyright (c) 2026 Xenoni and the kit's contributors.
 
-The kit's own work (tools, own code, documentation, and the text its recipes write) is licensed under the
-MIT license in [LICENSE](LICENSE).
+The kit's own work (tools, own code, documentation, artwork in `docs/media/`, and the text its recipes
+write) is licensed under the MIT license in [LICENSE](LICENSE).
 
 ## Not covered by the license
 

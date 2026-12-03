@@ -22,6 +22,7 @@ import os
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ElementTree
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -37,7 +38,7 @@ ALLOWED = (
     ".github/CODEOWNERS", ".github/pull_request_template.md", ".github/ISSUE_TEMPLATE/*.md",
     ".github/ISSUE_TEMPLATE/*.yml", ".github/workflows/*.yml",
     ".githooks/pre-commit",
-    "docs/*.md",
+    "docs/*.md", "docs/media/*.svg",
     "tools/*.py", "tests/*.py",
     "ios/*.sh", "ios/*.py", "ios/xcode-linux-template/*.plist", "ios/xcode-linux-template/*.yml",
     "ios/xcode-linux-template/*.xcprivacy",
@@ -118,6 +119,41 @@ KNOWN_DEPENDENCIES = {"pillow": "MIT-CMU"}
 ACCEPTED_LICENSES = {"MIT", "MIT-CMU", "BSD-2-Clause", "BSD-3-Clause", "Apache-2.0", "ISC", "PSF-2.0", "HPND"}
 
 
+# The kit's own artwork: SVG drawings in docs/media/, and nothing else in the way of images. An SVG is
+# checked as a self-contained drawing: no scripts, no pictures, no links or fonts from elsewhere.
+ARTWORK = "docs/media/*.svg"
+MAX_SVG_BYTES = 64 * 1024
+SVG_NS = "{http://www.w3.org/2000/svg}"
+SVG_ELEMENTS = {"svg", "title", "desc", "defs", "g", "rect", "circle", "ellipse", "line", "polyline",
+                "polygon", "path", "text", "tspan", "linearGradient", "radialGradient", "stop", "pattern",
+                "mask", "clipPath"}
+LOCAL_REFERENCE = re.compile(r"^url\(#[A-Za-z][\w.-]*\)$")
+
+
+def artwork_problems(data):
+    if len(data) > MAX_SVG_BYTES:
+        return ["SVG larger than %d KB" % (MAX_SVG_BYTES // 1024)]
+    if re.search(rb"<!(DOCTYPE|ENTITY)", data, re.I) or b"<?xml-stylesheet" in data:
+        return ["SVG with a DOCTYPE, entities or a style sheet"]
+    try:
+        root = ElementTree.fromstring(data)
+    except ElementTree.ParseError as error:
+        return ["SVG isn't well-formed XML (%s)" % error]
+    problems = set()
+    for element in root.iter():
+        if not element.tag.startswith(SVG_NS) or element.tag[len(SVG_NS):] not in SVG_ELEMENTS:
+            problems.add("SVG element the kit's artwork doesn't use (%s)" % element.tag.split("}")[-1])
+        for name, value in element.attrib.items():
+            local = name.split("}")[-1].lower()
+            if local.startswith("on") or local in ("href", "style", "src") or name.startswith("{http://www.w3.org/1999/xlink}"):
+                problems.add("SVG attribute the kit's artwork doesn't use (%s)" % local)
+            elif "url(" in value and not LOCAL_REFERENCE.match(value.strip()):
+                problems.add("SVG refers to something outside the drawing (%s)" % value)
+            elif re.search(r"(https?|ftp|file|data|javascript):", value, re.I):
+                problems.add("SVG attribute with an address (%s)" % local)
+    return sorted(problems)
+
+
 def allowed_place(path):
     return any(fnmatch.fnmatchcase(path, pattern) for pattern in ALLOWED)
 
@@ -131,7 +167,7 @@ def name_problems(path):
     # Every dotted part counts ("x.png.txt", "game.ipa.json"), except in a Unity .meta file, whose inner
     # extension only names the asset it describes ("IndestructibleAppIcon.jpg.meta" is text).
     exts = {ext} if ext == ".meta" else {ext} | {"." + p for p in name.split(".")[1:]}
-    bad = sorted(e for e in exts if e in FORBIDDEN_EXTENSIONS)
+    bad = sorted(e for e in exts if e in FORBIDDEN_EXTENSIONS and not (e == ".svg" and exts == {".svg"} and fnmatch.fnmatchcase(path, ARTWORK)))
     if bad:
         problems.append("file type that the kit never holds (%s)" % ", ".join(bad))
     if name in FORBIDDEN_NAMES or root in FORBIDDEN_NAMES:
@@ -276,6 +312,8 @@ def check(files, tree=None):
             found.extend((path, p) for p in recipe_problems(path, data))
         if path == "requirements.txt":
             found.extend((path, p) for p in requirement_problems(data))
+        if fnmatch.fnmatchcase(path, ARTWORK):
+            found.extend((path, p) for p in artwork_problems(data))
         if path == ".gitmodules":
             found.append((path, "submodules: the kit has none"))
     found.extend(own_files_problems(files))

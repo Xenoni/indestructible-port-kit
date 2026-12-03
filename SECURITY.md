@@ -28,7 +28,7 @@ that you or others distribute (the kit asks you not to).
 
 - **Get the kit only from this repository**, preferably from a tagged release. The kit's recipes and
   files become code that Unity runs when you open the generated project, so a modified copy of the kit
-  can run anything on your computer. See [Checking a release](README.md#checking-a-release).
+  can run anything on your computer. See [Get the kit](docs/BUILDING.md#get-the-kit).
 - **Local multiplayer has no password and no encryption**, like the LAN games of its time. Anyone on the
   same network can see a hosted match, join it, or try to disrupt it. Host only on networks you trust,
   such as your home Wi-Fi.

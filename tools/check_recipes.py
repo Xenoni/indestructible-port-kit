@@ -3,7 +3,7 @@
 
     python3 -I tools/check_recipes.py <recipes folder> <prepared export> [--json report.json]
 
-Run it locally, on your own prepared export (every step of the README up to move_files.py). The export
+Run it locally, on your own prepared export (every step of the pipeline up to move_files.py, docs/ARCHITECTURE.md). The export
 never leaves your computer and must never be uploaded anywhere, CI included.
 
 What the kit writes is compared with every text file of the export (code, shaders, scenes, prefabs,

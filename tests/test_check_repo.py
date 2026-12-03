@@ -94,6 +94,25 @@ class CheckRepoTests(unittest.TestCase):
         }
         self.assertEqual(set(bad), paths(problems(bad)) & set(bad))
 
+    def test_own_artwork_is_accepted_and_checked(self):
+        svg = (b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><title>t</title>'
+               b'<defs><linearGradient id="g"><stop offset="0" stop-color="#000"/></linearGradient></defs>'
+               b'<rect width="10" height="10" fill="url(#g)"/></svg>')
+        self.assertEqual(problems({"docs/media/banner.svg": svg}), [])
+        bad = {
+            "docs/media/script.svg": svg.replace(b"<title>t</title>", b"<script>alert(1)</script>"),
+            "docs/media/picture.svg": svg.replace(b"<title>t</title>", b'<image href="game.png"/>'),
+            "docs/media/remote.svg": svg.replace(b"url(#g)", b"url(https://example.com/x.svg#g)"),
+            "docs/media/handler.svg": svg.replace(b"<rect ", b'<rect onload="x()" '),
+            "docs/media/styled.svg": svg.replace(b"<title>t</title>", b"<style>@import 'x.css';</style>"),
+            "docs/media/entity.svg": b'<!DOCTYPE svg [<!ENTITY a "b">]>' + svg,
+            "docs/media/broken.svg": svg[:-6],
+            "docs/screenshot.svg": svg,
+            "docs/media/shot.png.svg": svg,
+        }
+        found = problems(bad)
+        self.assertEqual(sorted(set(paths(found))), sorted(bad))
+
     def test_own_files_list_must_match(self):
         found = problems({"files/Assets/Scripts/Compat/Extra.cs": b"class Extra {}\n"})
         self.assertIn("files/Assets/Scripts/Compat/Extra.cs", paths(found))
