@@ -17,6 +17,8 @@ Assets/Editor/SetupBuildScenes.cs.meta
 Assets/Resources/BillingMode.json
 Assets/Resources/BillingMode.json.meta
 Assets/Resources/dialogs/DialogDisplay.prefab.meta
+Assets/Scripts/Assembly-CSharp/Compat/CInAppPurchaseClosed.cs
+Assets/Scripts/Assembly-CSharp/Compat/CInAppPurchaseClosed.cs.meta
 Assets/Scripts/Assembly-CSharp/Compat/CInAppPurchaseFree.cs
 Assets/Scripts/Assembly-CSharp/Compat/CInAppPurchaseFree.cs.meta
 Assets/Scripts/Assembly-CSharp/Compat/DesktopTextInput.cs

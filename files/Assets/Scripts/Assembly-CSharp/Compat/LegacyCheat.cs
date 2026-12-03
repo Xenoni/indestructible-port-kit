@@ -2,15 +2,18 @@ using UnityEngine;
 
 // Test account: F9 = lots of money + max level. Only for trying out vehicles and paint jobs.
 // F8 = debug view for shadow-receiving ground: normal / texture / lightmap / dynamic shadow / lightmap UVs.
-// The keys only exist in the editor; device builds reach Apply() through the MAX STATS button (PanelProfile).
+// The keys only exist in the editor. Apply() and the MAX STATS button (PanelProfile) exist only in the editor,
+// in development builds and in builds with the PORT_MAX_STATS scripting define.
 public class LegacyCheat : MonoBehaviour
 {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || PORT_MAX_STATS
 	private const int SoftMoney = 9999999;
 
 	private const int HardMoney = 99999;
 
 	// Influence points (the star). Player.GetLeague: 500 or more is already the top league.
 	private const int MaxStatsInfluencePoints = 10000;
+#endif
 
 #if UNITY_EDITOR
 	private static readonly string[] DebugViews = { "normal", "texture only", "lightmap only", "dynamic shadow only", "lightmap UVs" };
@@ -47,6 +50,7 @@ public class LegacyCheat : MonoBehaviour
 	}
 #endif
 
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || PORT_MAX_STATS
 	internal static void Apply()
 	{
 		if (!MonoSingleton<Player>.Exists())
@@ -77,4 +81,5 @@ public class LegacyCheat : MonoBehaviour
 		p.Save();
 		Debug.Log("[Test account] Soft=" + p.MoneySoft + " Hard=" + p.MoneyHard + " Level=" + p.Level + "/" + p.GetLevelsCount() + " TalentPoints=" + p.TalentPoints + " Influence=" + p.InfluencePoints);
 	}
+#endif
 }

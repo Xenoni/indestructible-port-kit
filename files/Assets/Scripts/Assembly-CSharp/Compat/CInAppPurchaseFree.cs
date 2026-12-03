@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using Glu.Localization;
 
-// Port: stands in for StoreKit (CInAppPurchaseCocoa, whose native plugin no longer exists). Every
+// Port: stands in for StoreKit (CInAppPurchaseCocoa, whose native plugin no longer exists) only in builds
+// with the PORT_FREE_SHOP scripting define; other builds use CInAppPurchaseClosed. Every
 // product in idt_iaps.xml is available, priced FREE, and every purchase succeeds at once. The game's
 // own flow does the rest: IAPProcessor picks the product up from RetrieveProduct() within a second,
 // IAPShopItem.Deliver() adds the gold, credits or boost and saves, and the purchase dialog closes.

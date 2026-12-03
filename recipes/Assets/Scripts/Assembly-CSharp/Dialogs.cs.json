@@ -1,89 +1,207 @@
 {
  "path": "Assets/Scripts/Assembly-CSharp/Dialogs.cs",
  "base": "61a61542f8cb6f16f5fc96ef2f56e9cb0e89b3bb8da88a3bb3875b626d295e87",
- "result": "36848344cf742185a14930c13f77a546e94cee2c4d41e7e42a2c33433a54133e",
+ "result": "d7606b4fee9b931260c17ce0c4c17fdfe8b741a61718973c73845c3b23c7d06d",
  "ops": [
   {
-   "at": 540,
-   "del": 1,
+   "at": 539,
+   "del": 0,
    "ins": [
-    "// Port: the shop used to need a connection"
+    "\t\t// Port: the shop used to need a connection (otherwise IAPNoNetworkAvailable or NotEnoughCurrency).\n\t\t// The free shop (Compat/CInAppPurchaseFree.cs) works offline; the closed one opens nothing.\n"
    ]
   },
   {
    "at": 543,
-   "del": 3,
-   "ins": [
-    "otherwise"
-   ]
-  },
-  {
-   "at": 547,
-   "del": 2,
-   "ins": [
-    "IAPNoNetworkAvailable"
-   ]
-  },
-  {
-   "at": 550,
-   "del": 3,
-   "ins": [
-    "or NotEnoughCurrency"
-   ]
-  },
-  {
-   "at": 554,
-   "del": 0,
-   "ins": [
-    ";"
-   ]
-  },
-  {
-   "at": 556,
    "del": 1,
    "ins": [
-    "// the free shop (Compat/CInAppPurchaseFree.cs) works offline."
+    "!ICInAppPurchase"
    ]
   },
   {
-   "at": 558,
-   "del": 1,
+   "at": 545,
+   "del": 6,
    "ins": [
-    "\t\t"
+    "GetInstance()"
    ]
   },
   {
-   "at": 577,
+   "at": 552,
    "del": 1,
    "ins": [
-    "\t\t"
+    "IsAvailable()"
+   ]
+  },
+  {
+   "at": 559,
+   "del": 1,
+   "ins": [
+    "if"
+   ]
+  },
+  {
+   "at": 561,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 569,
+   "del": 5,
+   "ins": [
+    "buyMoreButtonUsed"
+   ]
+  },
+  {
+   "at": 575,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 578,
+   "del": 16,
+   "ins": [
+    "{"
    ]
   },
   {
    "at": 595,
-   "del": 1,
+   "del": 13,
    "ins": [
-    "\t\t"
+    "\t\t\t\tIAPStoreClosed"
    ]
   },
   {
-   "at": 612,
-   "del": 1,
+   "at": 613,
+   "del": 8,
    "ins": [
-    "\t\t"
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5875,
+     5884
+    ],
+    "NotEnoughCurrency"
    ]
   },
   {
-   "at": 626,
+   "at": 622,
    "del": 1,
    "ins": [
-    "\t\t"
+    [
+     669,
+     673
+    ]
    ]
   },
   {
-   "at": 636,
-   "del": 43,
-   "ins": []
+   "at": 627,
+   "del": 7,
+   "ins": [
+    "}\n\t\t\treturn"
+   ]
+  },
+  {
+   "at": 640,
+   "del": 1,
+   "ins": [
+    "Object"
+   ]
+  },
+  {
+   "at": 642,
+   "del": 1,
+   "ins": [
+    [
+     561,
+     577
+    ],
+    [
+     56,
+     62
+    ]
+   ]
+  },
+  {
+   "at": 645,
+   "del": 1,
+   "ins": [
+    "GameObject"
+   ]
+  },
+  {
+   "at": 647,
+   "del": 0,
+   "ins": [
+    [
+     66,
+     73
+    ]
+   ]
+  },
+  {
+   "at": 649,
+   "del": 4,
+   "ins": [
+    [
+     596,
+     608
+    ]
+   ]
+  },
+  {
+   "at": 658,
+   "del": 10,
+   "ins": [
+    [
+     121,
+     129
+    ]
+   ]
+  },
+  {
+   "at": 669,
+   "del": 4,
+   "ins": [
+    "component"
+   ]
+  },
+  {
+   "at": 677,
+   "del": 1,
+   "ins": [
+    [
+     627,
+     635
+    ]
+   ]
+  },
+  {
+   "at": 1534,
+   "del": 0,
+   "ins": [
+    [
+     374,
+     410
+    ],
+    "// Port: shown instead of the shop when it is closed (Compat/CInAppPurchaseClosed.cs).",
+    [
+     90,
+     98
+    ],
+    "IAPStoreClosed",
+    [
+     777,
+     823
+    ],
+    "IDS_IAP_STORE_CLOSED_TEXT",
+    [
+     824,
+     842
+    ],
+    "IDS_IAP_STORE_CLOSED_TITLE",
+    [
+     1643,
+     1666
+    ]
+   ]
   },
   {
    "at": 3741,

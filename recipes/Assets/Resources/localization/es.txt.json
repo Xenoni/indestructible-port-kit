@@ -1,7 +1,7 @@
 {
  "path": "Assets/Resources/localization/es.txt",
  "base": "b1eaa098a6a777f2f9b4f1133c973185c8dec673b698abe8ec92fb6fd99867d7",
- "result": "aa99e390d334ac6e00f46e81d1405d5568d11058fec32ea2affbbe930365293d",
+ "result": "8394fb9192b65539ba39024c35f6edaf88aed3ec2bf0240878b06567f45a5a6d",
  "ops": [
   {
    "at": 54061,
@@ -78,6 +78,51 @@
     [
      25,
      30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     800,
+     827
+    ],
+    "IDS_IAP_STORE_CLOSED_TITLE",
+    [
+     3,
+     8
+    ],
+    "TIENDA CERRADA",
+    [
+     25,
+     30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     151,
+     155
+    ],
+    "IDS_IAP_STORE_CLOSED_TEXT",
+    [
+     27809,
+     27816
+    ],
+    "tienda de",
+    [
+     1209,
+     1214
+    ],
+    "dinero real ya",
+    [
+     6256,
+     6262
+    ],
+    "disponible. Gana",
+    [
+     607,
+     612
+    ],
+    "jugando",
+    [
+     210,
+     216
     ],
     "Port addition: local",
     [

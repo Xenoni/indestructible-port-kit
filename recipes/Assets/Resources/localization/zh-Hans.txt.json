@@ -1,7 +1,7 @@
 {
  "path": "Assets/Resources/localization/zh-Hans.txt",
  "base": "04c0f935969597af1eea49a56ea8422c1d9ba2665b4bcbb180412a69ff2a75da",
- "result": "2eb661cf361dcd9c416f08ec293186a435206eeb89c3996cebcac7444d82819b",
+ "result": "fb7ac3f71d6512fed255c4a2c7490f6ca3679d7b27e599813fae95ba27535f3a",
  "ops": [
   {
    "at": 51122,
@@ -78,6 +78,36 @@
     [
      25,
      30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     789,
+     816
+    ],
+    "IDS_IAP_STORE_CLOSED_TITLE",
+    [
+     3,
+     8
+    ],
+    "STORE CLOSED",
+    [
+     25,
+     30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     152,
+     156
+    ],
+    "IDS_IAP_STORE_CLOSED_TEXT",
+    [
+     3,
+     8
+    ],
+    "The real-money store is no longer available. Earn more by playing",
+    [
+     213,
+     219
     ],
     "Port addition: local Wi-Fi multiplayer",
     [

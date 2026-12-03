@@ -1,7 +1,7 @@
 {
  "path": "Assets/Resources/localization/ru.txt",
  "base": "6eee3cee94137f704f47f4516fa51a5d4bb6586be936fe21a6ca7222dfc87997",
- "result": "4e931305160aeea244a5acd246aaea69e3ef163e29d8aef2ec0a733928bdfb0a",
+ "result": "8f6e907b97cd2d4fca1c09a12ba27603f464cb7de0f5a402972a1eb45637e3a4",
  "ops": [
   {
    "at": 75533,
@@ -78,6 +78,36 @@
     [
      25,
      30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     927,
+     954
+    ],
+    "IDS_IAP_STORE_CLOSED_TITLE",
+    [
+     3,
+     8
+    ],
+    "STORE CLOSED",
+    [
+     25,
+     30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     156,
+     160
+    ],
+    "IDS_IAP_STORE_CLOSED_TEXT",
+    [
+     3,
+     8
+    ],
+    "The real-money store is no longer available. Earn more by playing",
+    [
+     232,
+     238
     ],
     "Port addition: local",
     [

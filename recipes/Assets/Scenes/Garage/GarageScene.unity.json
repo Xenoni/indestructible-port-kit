@@ -1,7 +1,7 @@
 {
  "path": "Assets/Scenes/Garage/GarageScene.unity",
  "base": "92edc01e6549275e5386381ef7b001ac60ebe1a05abfd231db586deac1388437",
- "result": "8dae378d6d88256e5a302627673e30ab6ec3afcff2503da861b02198b3682d70",
+ "result": "730789814ba8f182d3d582ba773025c3148ceb05b313bd1ca9c3cbf57b71c623",
  "ops": [
   {
    "at": 4761,
@@ -315,6 +315,18 @@
    "at": 297198,
    "del": 402,
    "ins": []
+  },
+  {
+   "at": 318189,
+   "del": 0,
+   "ins": [
+    "  ObjectMaxStatsButton",
+    [
+     193,
+     199
+    ],
+    "4959}\n"
+   ]
   },
   {
    "at": 376081,

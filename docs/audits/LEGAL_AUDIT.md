@@ -25,6 +25,8 @@ kit *does* and from the model the project rests on:
 2. **Two optional changes to the game's economy that read as "unlocks" rather than preservation:**
    - every in-app purchase is delivered free;
    - a "MAX STATS" button grants maximum money and level in every build.
+
+   Both were changed on 2026-12-03, after this audit was published (F-02, F-03).
 3. **Contractual restrictions** (the app's license) that bind users regardless of copyright exceptions.
 
 **Implemented in this audit (low-risk, technical):**
@@ -41,15 +43,14 @@ kit *does* and from the model the project rests on:
 - updates to `README.md`, `CONTRIBUTING.md` and `SECURITY.md`.
 
 **Pending maintainer decisions:**
-- the free shop and the MAX STATS button (F-02, F-03);
 - optionally, hashing the asset names in `data/` (F-06);
 - and getting a lawyer's view on the points in section 10.
 
 | ID | Finding | Level | Status |
 |---|---|---|---|
 | F-01 | No proprietary material in tree, history or GitHub artifacts | Informational | Verified |
-| F-02 | Free in-app purchases (`CInAppPurchaseFree`) | Medium | Documented; maintainer decision |
-| F-03 | "MAX STATS" button in every build | Medium | Documented; maintainer decision |
+| F-02 | Free in-app purchases (`CInAppPurchaseFree`) | Medium | **Fixed** (2026-12-03): store closed by default |
+| F-03 | "MAX STATS" button in every build | Medium | **Fixed** (2026-12-03): editor and development builds only |
 | F-04 | The project's model: user-side decompilation and adaptation of the game | Medium | Documented; lawyer |
 | F-05 | Recipes encode modifications of the game's code (derivative-work instructions) | Medium | Mitigated (checks, docs); lawyer |
 | F-06 | Factual data derived from the game (asset names, clip names) | Low | Documented; optional hashing |
@@ -172,6 +173,19 @@ Levels:
   - A, B and C need the change made in the private port and the kit regenerated (CONTRIBUTING:
     `files/` and `recipes/` come only from the maintainer tools). They weren't made in this audit,
     because they change gameplay.
+- **Status:** fixed on 2026-12-03, after this audit was published, with option C, closed by default.
+  - Normal builds use `Compat/CInAppPurchaseClosed.cs`. No product is available and nothing can be
+    bought, so currency and boosts are only earned in play.
+  - The game's own code shows the packs and the post-match boost as unavailable.
+  - The currency buttons show a port dialog saying the store is closed. Running out of money shows the
+    game's usual "insufficient funds" message instead of opening the shop.
+  - The free store is compiled in only with the `PORT_FREE_SHOP` scripting define, which neither the
+    kit's project settings nor its build scripts set.
+  - The maintainer tools drop any scripting defines from the project settings they put in the kit
+    (`for_kit` in `tools/recipes_common.py`, with a test).
+  - Checked: the port's scripts compile for a normal build, a development build and a normal build with
+    `PORT_FREE_SHOP`. The kit applied to a copy of the reference export gives files identical to the
+    port's, and `check_recipes.py` finds 0. Not yet checked on a device.
 
 ### F-03 — "MAX STATS" button grants maximum money and level in every build (Medium)
 
@@ -193,6 +207,16 @@ Levels:
   - Or remove the button from the scene.
   - This is a small, low-risk change, but it changes what players see, so it is left to the maintainer
     (in the port, then regenerate).
+- **Status:** fixed on 2026-12-03, after this audit was published.
+  - `LegacyCheat.Apply()`, its amounts and `PanelProfile.OnMaxProgressButtonTap` are compiled only with
+    `UNITY_EDITOR || DEVELOPMENT_BUILD || PORT_MAX_STATS`. `PORT_MAX_STATS` is a scripting define that
+    the kit doesn't set.
+  - In other builds, `PanelProfile.Awake` destroys the button, which was the last of its column, so no
+    gap is left.
+  - Every build script in the port and the kit uses `BuildOptions.None`, so builds for devices are not
+    development builds.
+  - Checked in the compiled `Assembly-CSharp.dll`: the development build has the button's handler and
+    the test-account code; the normal build has neither.
 
 ### F-04 — The model: user-side decompilation, adaptation and porting (Medium)
 
@@ -448,15 +472,13 @@ Not run:
 - **A takedown can come regardless of merit.** GitHub processes plain copyright notices within about
   one business day. Circumvention claims get a technical and legal review that "err[s] on the side of
   the developer".
-- **The economy items (F-02, F-03)** remain while undecided.
+- **The economy items (F-02, F-03)** are closed by default and limited to development builds. The free
+  store's code is still in the kit, behind a build flag (F-02).
 
 ## 7. Pending recommendations
 
-1. **Decide F-02 and F-03.**
-   - **F-02:** recommended "store closed" (A) or "free shop off by default" (C).
-   - **F-03:** recommended editor and development builds only.
-   - For both: change the port, regenerate with the maintainer tools, run `check_recipes.py` and the
-     pipeline.
+1. **Decide F-02 and F-03.** Done on 2026-12-03: C for F-02 (closed unless built with
+   `PORT_FREE_SHOP`), editor and development builds only for F-03 (or `PORT_MAX_STATS`).
 2. **Enable Actions** with SHA pinning and read-only defaults, and make the policy jobs required
    checks on `main` (F-13). Done on 2026-12-03.
 3. **Add a private contact** for rights holders to `LEGAL.md` (F-14). Done on 2026-12-03.
@@ -590,5 +612,5 @@ Consulted 2026-12-03. Quotes in this report are short; the documents are the aut
 | Non-affiliation, license scope, lawful copy, no sharing of outputs, trademarks, screenshots policy | ✔ |
 | Rights holder procedure | ✔ private e-mail, public issue and DMCA |
 | Contribution provenance (PR template, DCO) | ✔ |
-| Free shop and MAX STATS decided | ✘ pending (F-02, F-03) |
+| Free shop and MAX STATS decided | ✔ since 2026-12-03: closed by default; MAX STATS in development builds only |
 | Lawyer review of section 10 | ✘ pending |

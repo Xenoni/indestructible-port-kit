@@ -13,6 +13,9 @@ TOKEN = re.compile(r"\s+|[A-Za-z_][A-Za-z0-9_]*|\d+(?:\.\d+)?[fF]?|.", re.S)
 # What the published kit says differently from the maintainer's port: its app identifier. Applied by the
 # maintainer tools (make_recipes.py, own_files.py collect) to the port's text before it goes in the kit.
 KIT_REPLACEMENTS = (("com.xenon.indestructible.port", "com.example.indestructible"),)
+# The maintainer's builds may set scripting defines (in ProjectSettings.asset) for options the kit leaves
+# off, such as PORT_FREE_SHOP and PORT_MAX_STATS. The kit's project sets none.
+KIT_PATTERNS = ((re.compile(r"^(  scriptingDefineSymbols:)\n(?:    [^\n]*\n)+", re.M), r"\1 {}\n"),)
 
 
 def read_text(path):
@@ -52,6 +55,8 @@ def safe_path(root, rel):
 def for_kit(text):
     for old, new in KIT_REPLACEMENTS:
         text = text.replace(old, new)
+    for pattern, new in KIT_PATTERNS:
+        text = pattern.sub(new, text)
     return text
 
 

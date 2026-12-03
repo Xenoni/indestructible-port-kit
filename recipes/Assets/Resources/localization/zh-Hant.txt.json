@@ -1,7 +1,7 @@
 {
  "path": "Assets/Resources/localization/zh-Hant.txt",
  "base": "bfdf30e70b158b0724ac0329bd167fa5452f8027492654e6c8cf46648d6293c6",
- "result": "38bfe62b9637145cdd4e145a5de3e834750b7a150cd3950033e96a82adae4ab7",
+ "result": "6f0f02b8bb251b916b37a349d7b11fe3600a7e274adca97452fbb9f9082162d8",
  "ops": [
   {
    "at": 51185,
@@ -78,6 +78,36 @@
     [
      25,
      30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     789,
+     816
+    ],
+    "IDS_IAP_STORE_CLOSED_TITLE",
+    [
+     3,
+     8
+    ],
+    "STORE CLOSED",
+    [
+     25,
+     30
+    ],
+    "Port addition. Store closed dialog",
+    [
+     152,
+     156
+    ],
+    "IDS_IAP_STORE_CLOSED_TEXT",
+    [
+     3,
+     8
+    ],
+    "The real-money store is no longer available. Earn more by playing",
+    [
+     28077,
+     28083
     ],
     "Port addition: local Wi-Fi multiplayer",
     [
