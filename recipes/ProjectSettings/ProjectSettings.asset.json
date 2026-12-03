@@ -1,0 +1,3161 @@
+{
+ "path": "ProjectSettings/ProjectSettings.asset",
+ "base": "1bf3d3cb4a8c78fce41f0a937d92f9c424d8ac7eb2d69140f9e0ef5b946b5785",
+ "result": "911b14437661b3d0fd7526f1a899f47a6495a1f8a414ce3fb80550492f0fb7b9",
+ "ops": [
+  {
+   "at": 36,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 48,
+   "del": 0,
+   "ins": [
+    [
+     36,
+     40
+    ],
+    "30\n  productGUID: 4a057ed520b58bef5b8fe9a008d7f270\n"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 0,
+   "ins": [
+    "  AndroidFilterTouchesWhenObscured",
+    [
+     44,
+     49
+    ],
+    "AndroidEnableSustainedPerformanceMode",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 67,
+   "del": 7,
+   "ins": [
+    "useOnDemandResources"
+   ]
+  },
+  {
+   "at": 99,
+   "del": 1,
+   "ins": [
+    "defaultCursor",
+    [
+     526,
+     536
+    ],
+    "cursorHotspot: {",
+    [
+     339,
+     343
+    ],
+    ", ",
+    [
+     345,
+     349
+    ],
+    "}\n  m_SplashScreenBackgroundColor",
+    [
+     291,
+     297
+    ],
+    "0.12156863",
+    [
+     298,
+     303
+    ],
+    "0.12156863",
+    [
+     304,
+     309
+    ],
+    "0.1254902",
+    [
+     310,
+     319
+    ],
+    "m_ShowUnitySplashScreen",
+    [
+     128,
+     133
+    ],
+    "m_ShowUnitySplashLogo",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenOverlayOpacity",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenAnimation",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenLogoStyle",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenDrawMode",
+    [
+     44,
+     49
+    ],
+    "m_SplashScreenBackgroundAnimationZoom",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenLogoAnimationZoom",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenBackgroundLandscapeAspect",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenBackgroundPortraitAspect",
+    [
+     128,
+     133
+    ],
+    "m_SplashScreenBackgroundLandscapeUvs"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 0,
+   "ins": [
+    [
+     332,
+     354
+    ],
+    "1",
+    [
+     355,
+     360
+    ],
+    "1\n  m_SplashScreenBackgroundPortraitUvs",
+    [
+     330,
+     354
+    ],
+    "1",
+    [
+     355,
+     360
+    ],
+    "1\n  m_SplashScreenLogos",
+    [
+     640,
+     646
+    ],
+    "m_VirtualRealitySplashScreen",
+    [
+     526,
+     535
+    ]
+   ]
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    "m_StereoRenderingPath"
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 138,
+   "del": 0,
+   "ins": [
+    "  unsupportedMSAAFallback",
+    [
+     44,
+     49
+    ],
+    "m_SpriteBatchMaxVertexCount: 65535\n  m_SpriteBatchVertexThreshold: 300\n"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 0,
+   "ins": [
+    "  mipStripping",
+    [
+     44,
+     49
+    ],
+    "numberOfMipsStripped",
+    [
+     44,
+     49
+    ],
+    "numberOfMipsStrippedPerMipmapLimitGroup",
+    [
+     658,
+     664
+    ],
+    "m_StackTraceTypes: 010000000100000001000000010000000100000001000000i\n"
+   ]
+  },
+  {
+   "at": 159,
+   "del": 1,
+   "ins": [
+    "iosUseCustomAppBackgroundBehavior"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 201,
+   "del": 1,
+   "ins": [
+    "preserveFramebufferAlpha"
+   ]
+  },
+  {
+   "at": 207,
+   "del": 1,
+   "ins": [
+    "adjustIOSFPSUsingThermalState",
+    [
+     128,
+     133
+    ],
+    "thermalStateSeriousIOSFPS: 30\n  thermalStateCriticalIOSFPS: 15\n  disableDepthAndStencilBuffers"
+   ]
+  },
+  {
+   "at": 212,
+   "del": 0,
+   "ins": [
+    "  androidStartInFullscreen",
+    [
+     128,
+     133
+    ],
+    "androidRenderOutsideSafeArea",
+    [
+     128,
+     133
+    ],
+    "androidUseSwappy",
+    [
+     44,
+     49
+    ],
+    "androidRequestedVisibleInsets",
+    [
+     44,
+     49
+    ],
+    "androidSystemBarsBehavior",
+    [
+     38,
+     43
+    ],
+    "androidDisplayOptions",
+    [
+     128,
+     133
+    ],
+    "androidBlitType",
+    [
+     44,
+     49
+    ],
+    "androidResizeableActivity",
+    [
+     128,
+     133
+    ],
+    "androidDefaultWindowWidth: 1920\n  androidDefaultWindowHeight: 1080\n  androidMinimumWindowWidth: 400\n  androidMinimumWindowHeight: 300\n  androidFullscreenMode",
+    [
+     128,
+     133
+    ],
+    "androidAutoRotationBehavior",
+    [
+     128,
+     133
+    ],
+    "androidPredictiveBackSupport",
+    [
+     128,
+     133
+    ],
+    "androidApplicationEntry",
+    [
+     128,
+     133
+    ],
+    "defaultIsNativeResolution",
+    [
+     128,
+     133
+    ],
+    "macRetinaSupport",
+    [
+     128,
+     132
+    ]
+   ]
+  },
+  {
+   "at": 219,
+   "del": 1,
+   "ins": [
+    "callOnDisableOnAssetBundleUnload",
+    [
+     128,
+     133
+    ],
+    "muteOtherAudioSources"
+   ]
+  },
+  {
+   "at": 225,
+   "del": 1,
+   "ins": [
+    "Prepare"
+   ]
+  },
+  {
+   "at": 227,
+   "del": 1,
+   "ins": [
+    "IOS"
+   ]
+  },
+  {
+   "at": 229,
+   "del": 1,
+   "ins": [
+    "For Recording"
+   ]
+  },
+  {
+   "at": 234,
+   "del": 0,
+   "ins": [
+    "  Force IOS Speakers When Recording",
+    [
+     44,
+     49
+    ],
+    "audioSpatialExperience",
+    [
+     44,
+     49
+    ],
+    "deferSystemGesturesMode",
+    [
+     44,
+     49
+    ],
+    "hideHomeButton",
+    [
+     44,
+     49
+    ],
+    "submitAnalytics",
+    [
+     128,
+     132
+    ]
+   ]
+  },
+  {
+   "at": 240,
+   "del": 0,
+   "ins": [
+    "  dedicatedServerOptimizations",
+    [
+     128,
+     133
+    ],
+    "bakeCollisionMeshes",
+    [
+     44,
+     49
+    ],
+    "forceSingleInstance",
+    [
+     44,
+     49
+    ],
+    "useFlipModelSwapchain",
+    [
+     128,
+     133
+    ],
+    "resizableWindow",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 247,
+   "del": 1,
+   "ins": [
+    "macAppStoreCategory"
+   ]
+  },
+  {
+   "at": 250,
+   "del": 1,
+   "ins": [
+    "public.app-category.games"
+   ]
+  },
+  {
+   "at": 252,
+   "del": 0,
+   "ins": [
+    "  gpuSkinning",
+    [
+     44,
+     49
+    ],
+    "meshDeformation",
+    [
+     44,
+     49
+    ],
+    "xboxPIXTextureCapture",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 271,
+   "del": 1,
+   "ins": [
+    "xboxEnableFitness"
+   ]
+  },
+  {
+   "at": 277,
+   "del": 1,
+   "ins": [
+    "visibleInBackground"
+   ]
+  },
+  {
+   "at": 280,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 284,
+   "del": 1,
+   "ins": [
+    "allowFullscreenSwitch",
+    [
+     128,
+     133
+    ],
+    "fullscreenMode",
+    [
+     128,
+     133
+    ],
+    "xboxSpeechDB"
+   ]
+  },
+  {
+   "at": 290,
+   "del": 1,
+   "ins": [
+    "xboxEnableHeadOrientation"
+   ]
+  },
+  {
+   "at": 293,
+   "del": 2,
+   "ins": [
+    "0\n  xboxEnableGuest",
+    [
+     44,
+     49
+    ],
+    "xboxEnablePIXSampling",
+    [
+     44,
+     49
+    ],
+    "metalFramebufferOnly",
+    [
+     44,
+     49
+    ],
+    "metalUseMetalDisplayLink",
+    [
+     44,
+     49
+    ],
+    "xboxOneResolution",
+    [
+     44,
+     49
+    ],
+    "xboxOneSResolution",
+    [
+     44,
+     49
+    ],
+    "xboxOneXResolution: 3\n  xboxOneMonoLoggingLevel",
+    [
+     44,
+     49
+    ],
+    "xboxOneLoggingLevel"
+   ]
+  },
+  {
+   "at": 298,
+   "del": 1,
+   "ins": [
+    "\n  xboxOneDisableEsram:"
+   ]
+  },
+  {
+   "at": 300,
+   "del": 1,
+   "ins": [
+    "0\n  xboxOneEnableTypeOptimization",
+    [
+     44,
+     49
+    ],
+    "xboxOnePresentImmediateThreshold",
+    [
+     44,
+     49
+    ],
+    "switchQueueCommandMemory: 1048576\n  switchQueueControlMemory: 16384\n  switchQueueComputeMemory: 262144\n  switchNVNShaderPoolsGranularity: 33554432\n  switchNVNDefaultPoolsGranularity: 16777216\n  switchNVNOtherPoolsGranularity: 16777216\n  switchGpuScratchPoolGranularity: 2097152\n  switchAllowGpuScratchShrinking",
+    [
+     44,
+     49
+    ],
+    "switchNVNMaxPublicTextureIDCount",
+    [
+     44,
+     49
+    ],
+    "switchNVNMaxPublicSamplerIDCount",
+    [
+     44,
+     49
+    ],
+    "switchMaxWorkerMultiple: 8\n  switchNVNGraphicsFirmwareMemory: 32\n  switchGraphicsJobsSyncAfterKick"
+   ]
+  },
+  {
+   "at": 304,
+   "del": 1,
+   "ins": [
+    "\n  vulkanNumSwapchainBuffers:"
+   ]
+  },
+  {
+   "at": 306,
+   "del": 1,
+   "ins": [
+    "3\n  vulkanEnableSetSRGBWrite",
+    [
+     44,
+     49
+    ],
+    "vulkanEnablePreTransform",
+    [
+     44,
+     49
+    ],
+    "vulkanEnableLateAcquireNextImage",
+    [
+     44,
+     49
+    ],
+    "vulkanEnableCommandBufferRecycling"
+   ]
+  },
+  {
+   "at": 310,
+   "del": 1,
+   "ins": [
+    "\n  loadStoreDebugModeEnabled:"
+   ]
+  },
+  {
+   "at": 312,
+   "del": 1,
+   "ins": [
+    "0\n  visionOSBundleVersion: 1.0\n  tvOSBundleVersion: 1.0\n  bundleVersion: 1.0\n  preloadedAssets",
+    [
+     640,
+     646
+    ],
+    "metroInputSource: 255\n  wsaTransparentSwapchain",
+    [
+     44,
+     49
+    ],
+    "xboxOneDisableKinectGpuReservation"
+   ]
+  },
+  {
+   "at": 316,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 319,
+   "del": 1,
+   "ins": [
+    "xboxOneEnable7thCore"
+   ]
+  },
+  {
+   "at": 322,
+   "del": 1,
+   "ins": [
+    "1"
+   ]
+  },
+  {
+   "at": 325,
+   "del": 5,
+   "ins": [
+    "vrSettings"
+   ]
+  },
+  {
+   "at": 333,
+   "del": 1,
+   "ins": [
+    "enable360StereoCapture"
+   ]
+  },
+  {
+   "at": 336,
+   "del": 1,
+   "ins": [
+    "0\n  enableFrameTimingStats",
+    [
+     44,
+     49
+    ],
+    "enableOpenGLProfilerGPURecorders",
+    [
+     128,
+     133
+    ],
+    "allowHDRDisplaySupport",
+    [
+     44,
+     49
+    ],
+    "useHDRDisplay",
+    [
+     44,
+     49
+    ],
+    "hdrBitDepth",
+    [
+     44,
+     49
+    ],
+    "m_ColorGamuts: 00000000i\n  targetPixelDensity: 30\n  resolutionScalingMode",
+    [
+     44,
+     49
+    ],
+    "resetResolutionOnWindowResize",
+    [
+     44,
+     49
+    ],
+    "androidSupportedAspectRatio",
+    [
+     128,
+     133
+    ],
+    "androidMaxAspectRatio: 2.4\n  androidMinAspectRatio",
+    [
+     128,
+     133
+    ],
+    "applicationIdentifier:"
+   ]
+  },
+  {
+   "at": 339,
+   "del": 1,
+   "ins": [
+    "Android: \n    Standalone: unity.Glu Mobile.Indestructible\n    VisionOS: \n    iPhone: com.example.indestructible\n    tvOS: \n  buildNumber:\n    Standalone"
+   ]
+  },
+  {
+   "at": 345,
+   "del": 1,
+   "ins": [
+    "VisionOS"
+   ]
+  },
+  {
+   "at": 351,
+   "del": 1,
+   "ins": [
+    "iPhone"
+   ]
+  },
+  {
+   "at": 354,
+   "del": 1,
+   "ins": [
+    "4"
+   ]
+  },
+  {
+   "at": 357,
+   "del": 1,
+   "ins": [
+    "tvOS"
+   ]
+  },
+  {
+   "at": 363,
+   "del": 7,
+   "ins": [
+    "overrideDefaultApplicationIdentifier"
+   ]
+  },
+  {
+   "at": 374,
+   "del": 44,
+   "ins": []
+  },
+  {
+   "at": 428,
+   "del": 0,
+   "ins": [
+    "26\n  AndroidTargetSdkVersion: "
+   ]
+  },
+  {
+   "at": 437,
+   "del": 5,
+   "ins": [
+    "AndroidPreferredDataLocation"
+   ]
+  },
+  {
+   "at": 446,
+   "del": 0,
+   "ins": [
+    "  aotOptions: \n  stripEngineCode",
+    [
+     128,
+     132
+    ]
+   ]
+  },
+  {
+   "at": 476,
+   "del": 0,
+   "ins": [
+    "  androidSplitApplicationBinary",
+    [
+     44,
+     49
+    ],
+    "keepLoadedShadersAlive",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 483,
+   "del": 1,
+   "ins": [
+    "strictShaderVariantMatching"
+   ]
+  },
+  {
+   "at": 489,
+   "del": 1,
+   "ins": [
+    "VertexChannelCompressionMask: 4054",
+    [
+     481,
+     486
+    ],
+    "988\n  iOSSimulatorArchitecture"
+   ]
+  },
+  {
+   "at": 494,
+   "del": 0,
+   "ins": [
+    "  iOSTargetOSVersionString: 15.0\n  tvOSSdkVersion",
+    [
+     44,
+     49
+    ],
+    "tvOSSimulatorArchitecture",
+    [
+     44,
+     49
+    ],
+    "tvOSRequireExtendedGameController",
+    [
+     44,
+     49
+    ],
+    "tvOSTargetOSVersionString: 15.0\n  VisionOSSdkVersion",
+    [
+     44,
+     49
+    ],
+    "VisionOSTargetOSVersionString: 1.0\n  xcodeProjectType",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 506,
+   "del": 0,
+   "ins": [
+    "  uIRequiresFullScreen",
+    [
+     128,
+     132
+    ]
+   ]
+  },
+  {
+   "at": 525,
+   "del": 1,
+   "ins": [
+    "appleTVSplashScreen"
+   ]
+  },
+  {
+   "at": 536,
+   "del": 1,
+   "ins": [
+    "appleTVSplashScreen2x"
+   ]
+  },
+  {
+   "at": 547,
+   "del": 1,
+   "ins": [
+    "tvOSSmallIconLayers",
+    [
+     640,
+     646
+    ],
+    "tvOSSmallIconLayers2x",
+    [
+     640,
+     646
+    ],
+    "tvOSLargeIconLayers",
+    [
+     640,
+     646
+    ],
+    "tvOSLargeIconLayers2x",
+    [
+     640,
+     646
+    ],
+    "tvOSTopShelfImageLayers",
+    [
+     640,
+     646
+    ],
+    "tvOSTopShelfImageLayers2x",
+    [
+     640,
+     646
+    ],
+    "tvOSTopShelfImageWideLayers",
+    [
+     640,
+     646
+    ],
+    "tvOSTopShelfImageWideLayers2x",
+    [
+     640,
+     646
+    ],
+    "iOSLaunchScreenType",
+    [
+     44,
+     49
+    ],
+    "iOSLaunchScreenPortrait"
+   ]
+  },
+  {
+   "at": 558,
+   "del": 1,
+   "ins": [
+    "iOSLaunchScreenLandscape"
+   ]
+  },
+  {
+   "at": 569,
+   "del": 1,
+   "ins": [
+    "iOSLaunchScreenBackgroundColor",
+    [
+     330,
+     339
+    ],
+    "rgba",
+    [
+     44,
+     49
+    ],
+    "iOSLaunchScreenFillPct: 100\n  iOSLaunchScreenSize: 100\n  iOSLaunchScreeniPadType",
+    [
+     44,
+     49
+    ],
+    "iOSLaunchScreeniPadImage"
+   ]
+  },
+  {
+   "at": 580,
+   "del": 1,
+   "ins": [
+    "iOSLaunchScreeniPadBackgroundColor",
+    [
+     330,
+     334
+    ]
+   ]
+  },
+  {
+   "at": 583,
+   "del": 6,
+   "ins": [
+    "2"
+   ]
+  },
+  {
+   "at": 590,
+   "del": 13,
+   "ins": [
+    "    rgba"
+   ]
+  },
+  {
+   "at": 608,
+   "del": 1,
+   "ins": [
+    "iOSLaunchScreeniPadFillPct: 100\n  iOSLaunchScreeniPadSize: 100\n  iOSLaunchScreenCustomStoryboardPath: \n  iOSLaunchScreeniPadCustomStoryboardPath: \n  iOSDeviceRequirements",
+    [
+     640,
+     646
+    ],
+    "iOSURLSchemes",
+    [
+     640,
+     646
+    ],
+    "macOSURLSchemes",
+    [
+     640,
+     646
+    ],
+    "iOSBackgroundModes"
+   ]
+  },
+  {
+   "at": 613,
+   "del": 0,
+   "ins": [
+    "  iOSMetalForceHardShadows",
+    [
+     44,
+     49
+    ],
+    "metalEditorSupport",
+    [
+     128,
+     133
+    ],
+    "metalAPIValidation",
+    [
+     128,
+     133
+    ],
+    "metalCompileShaderBinary",
+    [
+     44,
+     49
+    ],
+    "iOSRenderExtraFrameOnPause",
+    [
+     128,
+     133
+    ],
+    "iosCopyPluginsCodeInsteadOfSymlink",
+    [
+     44,
+     49
+    ],
+    "appleDeveloperTeamID: \n  iOSManualSigningProvisioningProfileID: \n  tvOSManualSigningProvisioningProfileID: \n  VisionOSManualSigningProvisioningProfileID: \n  iOSManualSigningProvisioningProfileType",
+    [
+     44,
+     49
+    ],
+    "tvOSManualSigningProvisioningProfileType",
+    [
+     44,
+     49
+    ],
+    "VisionOSManualSigningProvisioningProfileType",
+    [
+     44,
+     49
+    ],
+    "appleEnableAutomaticSigning",
+    [
+     44,
+     49
+    ],
+    "iOSRequireARKit",
+    [
+     44,
+     49
+    ],
+    "iOSAutomaticallyDetectAndAddCapabilities",
+    [
+     128,
+     133
+    ],
+    "appleEnableProMotion",
+    [
+     44,
+     49
+    ],
+    "shaderPrecisionModel",
+    [
+     44,
+     49
+    ],
+    "clonedFromGUID: 00000000000000000000000000000000\n  templatePackageId: \n  templateDefaultScene: \n  useCustomMainManifest",
+    [
+     44,
+     49
+    ],
+    "useCustomLauncherManifest",
+    [
+     44,
+     49
+    ],
+    "useCustomMainGradleTemplate",
+    [
+     44,
+     49
+    ],
+    "useCustomLauncherGradleManifest",
+    [
+     44,
+     49
+    ],
+    "useCustomBaseGradleTemplate",
+    [
+     44,
+     49
+    ],
+    "useCustomGradlePropertiesTemplate",
+    [
+     44,
+     49
+    ],
+    "useCustomGradleSettingsTemplate",
+    [
+     44,
+     49
+    ],
+    "useCustomProguardFile",
+    [
+     44,
+     49
+    ],
+    "AndroidTargetArchitectures",
+    [
+     128,
+     132
+    ]
+   ]
+  },
+  {
+   "at": 620,
+   "del": 9,
+   "ins": [
+    "androidSplashScreen"
+   ]
+  },
+  {
+   "at": 638,
+   "del": 0,
+   "ins": [
+    "  AndroidKeystoreName: '{inproject}: '",
+    [
+     622,
+     626
+    ],
+    " \n  AndroidEnableArmv9SecurityFeatures",
+    [
+     44,
+     49
+    ],
+    "AndroidEnableArm64MTE",
+    [
+     44,
+     49
+    ],
+    "AndroidBuildApkPerCpuArchitecture",
+    [
+     44,
+     49
+    ],
+    "AndroidTVCompatibility",
+    [
+     44,
+     49
+    ],
+    "AndroidIsGame",
+    [
+     128,
+     133
+    ],
+    "androidAppCategory: 3\n  useAndroidAppCategory",
+    [
+     128,
+     133
+    ],
+    "androidAppCategoryOther: \n  AndroidEnableTango",
+    [
+     44,
+     49
+    ],
+    "androidEnableBanner",
+    [
+     128,
+     133
+    ],
+    "androidUseLowAccuracyLocation",
+    [
+     44,
+     49
+    ],
+    "androidUseCustomKeystore",
+    [
+     44,
+     49
+    ],
+    "m_AndroidBanners:\n  - width: 320",
+    [
+     355,
+     360
+    ],
+    "180\n    banner",
+    [
+     526,
+     536
+    ],
+    "androidGamepadSupportLevel",
+    [
+     44,
+     49
+    ],
+    "AndroidMinifyRelease",
+    [
+     44,
+     49
+    ],
+    "AndroidMinifyDebug",
+    [
+     44,
+     49
+    ],
+    "AndroidValidateAppBundleSize",
+    [
+     128,
+     133
+    ],
+    "AndroidAppBundleSizeToValidate: 200\n  AndroidReportGooglePlayAppDependencies",
+    [
+     128,
+     133
+    ],
+    "androidSymbolsSizeThreshold: 800\n"
+   ]
+  },
+  {
+   "at": 645,
+   "del": 0,
+   "ins": [
+    "  m_BuildTargetPlatformIcons:\n  - m_BuildTarget: iPhone\n    m_Icons:\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 180\n      m_Height: 180\n      m_Kind",
+    [
+     44,
+     48
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 120\n      m_Height: 120\n      m_Kind",
+    [
+     44,
+     48
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 167\n      m_Height: 167\n      m_Kind",
+    [
+     44,
+     48
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 152\n      m_Height: 152\n      m_Kind",
+    [
+     44,
+     48
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 76\n      m_Height: 76\n      m_Kind",
+    [
+     44,
+     48
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 120\n      m_Height: 120\n      m_Kind: 3\n      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 80\n      m_Height: 80\n      m_Kind: 3\n      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 80\n      m_Height: 80\n      m_Kind: 3\n      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 40\n      m_Height: 40\n      m_Kind: 3\n      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 87\n      m_Height: 87\n      m_Kind",
+    [
+     128,
+     132
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 58\n      m_Height: 58\n      m_Kind",
+    [
+     128,
+     132
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 29\n      m_Height: 29\n      m_Kind",
+    [
+     128,
+     132
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 58\n      m_Height: 58\n      m_Kind",
+    [
+     128,
+     132
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 29\n      m_Height: 29\n      m_Kind",
+    [
+     128,
+     132
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 60\n      m_Height: 60\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 40\n      m_Height: 40\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: iPhone\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 40\n      m_Height: 40\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width: 20\n      m_Height: 20\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: iPad\n    - m_Textures:\n      -",
+    [
+     527,
+     532
+    ],
+    "2800000, guid: 6c4579cd9f8642ee88eb71b2290eabc0, type: 3}\n      m_Width",
+    [
+     104,
+     108
+    ],
+    "      m_Height",
+    [
+     104,
+     108
+    ],
+    "      m_Kind",
+    [
+     56,
+     60
+    ],
+    "      m_SubKind: App Store\n  - m_BuildTarget: Android\n    m_Icons:\n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 432\n      m_Height: 432\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 324\n      m_Height: 324\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 216\n      m_Height: 216\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 162\n      m_Height: 162\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 108\n      m_Height: 108\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n    - m_Textures",
+    [
+     640,
+     645
+    ],
+    "      m_Width: 81\n      m_Height: 81\n      m_Kind",
+    [
+     38,
+     42
+    ],
+    "      m_SubKind: \n"
+   ]
+  },
+  {
+   "at": 653,
+   "del": 1,
+   "ins": [
+    "m_BuildTargetShaderSettings",
+    [
+     640,
+     646
+    ],
+    "m_BuildTargetGraphicsJobs"
+   ]
+  },
+  {
+   "at": 656,
+   "del": 0,
+   "ins": [
+    "  - m_BuildTarget: WindowsStandaloneSupport\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: MacStandaloneSupport\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: LinuxStandaloneSupport\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: AndroidPlayer\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: iOSSupport\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: PS4Player\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: PS5Player\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: XboxOnePlayer\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: GameCoreXboxOneSupport\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: GameCoreScarlettSupport\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: Switch\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: WebGLSupport\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: MetroSupport\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: AppleTVSupport\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: VisionOSPlayer\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: CloudRendering\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: EmbeddedLinux\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: QNX\n    m_GraphicsJobs",
+    [
+     44,
+     49
+    ],
+    "- m_BuildTarget: Kepler\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: Switch2\n    m_GraphicsJobs",
+    [
+     128,
+     133
+    ],
+    "m_BuildTargetGraphicsJobMode:\n  - m_BuildTarget: PS4Player\n    m_GraphicsJobMode",
+    [
+     38,
+     43
+    ],
+    "- m_BuildTarget: XboxOnePlayer\n    m_GraphicsJobMode",
+    [
+     38,
+     43
+    ],
+    "m_BuildTargetGraphicsAPIs:\n  - m_BuildTarget: iOSSupport\n    m_APIs: 10000000i\n    m_Automatic",
+    [
+     128,
+     133
+    ],
+    "- m_BuildTarget: AndroidPlayer\n    m_APIs: 0b000000i\n    m_Automatic",
+    [
+     44,
+     49
+    ],
+    "m_DefaultShaderChunkSizeInMB: 16\n  m_DefaultShaderChunkCount",
+    [
+     44,
+     49
+    ],
+    "openGLRequireES31",
+    [
+     44,
+     49
+    ],
+    "openGLRequireES31AEP",
+    [
+     44,
+     49
+    ],
+    "openGLRequireES32",
+    [
+     44,
+     48
+    ]
+   ]
+  },
+  {
+   "at": 664,
+   "del": 1,
+   "ins": [
+    "mobileMTRendering:\n    Android",
+    [
+     370,
+     375
+    ],
+    "VisionOS",
+    [
+     370,
+     375
+    ],
+    "iPhone",
+    [
+     370,
+     375
+    ],
+    "tvOS",
+    [
+     128,
+     133
+    ],
+    "m_BuildTargetGroupLightmapEncodingQuality:\n  - ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: Standalone\n    m_EncodingQuality",
+    [
+     128,
+     133
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: XboxOne\n    m_EncodingQuality",
+    [
+     128,
+     133
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: PS4\n    m_EncodingQuality",
+    [
+     128,
+     133
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: GameCoreScarlett\n    m_EncodingQuality",
+    [
+     128,
+     133
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: GameCoreXboxOne\n    m_EncodingQuality",
+    [
+     128,
+     133
+    ],
+    "m_BuildTargetGroupHDRCubemapEncodingQuality:\n  - ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: Standalone\n    m_EncodingQuality",
+    [
+     38,
+     43
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: XboxOne\n    m_EncodingQuality",
+    [
+     38,
+     43
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: PS4\n    m_EncodingQuality",
+    [
+     38,
+     43
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: GameCoreScarlett\n    m_EncodingQuality",
+    [
+     38,
+     43
+    ],
+    "- ",
+    [
+     333,
+     339
+    ],
+    "m_BuildTarget: GameCoreXboxOne\n    m_EncodingQuality",
+    [
+     38,
+     43
+    ],
+    "m_BuildTargetGroupLightmapSettings",
+    [
+     640,
+     646
+    ],
+    "m_BuildTargetGroupLoadStoreDebugModeSettings",
+    [
+     640,
+     646
+    ],
+    "m_BuildTargetNormalMapEncoding",
+    [
+     640,
+     646
+    ],
+    "m_BuildTargetDefaultTextureCompressionFormat",
+    [
+     640,
+     646
+    ],
+    "playModeTestRunnerEnabled"
+   ]
+  },
+  {
+   "at": 670,
+   "del": 13,
+   "ins": [
+    "runPlayModeTestAsEditModeTest"
+   ]
+  },
+  {
+   "at": 688,
+   "del": 1,
+   "ins": [
+    "actionOnDotNetUnhandledException",
+    [
+     128,
+     133
+    ],
+    "editorGfxJobOverride",
+    [
+     128,
+     133
+    ],
+    "enableInternalProfiler"
+   ]
+  },
+  {
+   "at": 694,
+   "del": 1,
+   "ins": [
+    "logObjCUncaughtExceptions",
+    [
+     128,
+     133
+    ],
+    "enableCrashReportAPI"
+   ]
+  },
+  {
+   "at": 700,
+   "del": 1,
+   "ins": [
+    "cameraUsageDescription: \n  locationUsageDescription: \n  microphoneUsageDescription: \n  bluetoothUsageDescription: \n  macOSTargetOSVersion: 12.0\n  switchNMETAOverride: \n  switchNetLibKey: \n  switchSocketMemoryPoolSize: 6144\n  switchSocketAllocatorPoolSize: 128\n  switchSocketConcurrencyLimit: 14\n  switchScreenResolutionBehavior",
+    [
+     38,
+     43
+    ],
+    "switchUseCPUProfiler"
+   ]
+  },
+  {
+   "at": 706,
+   "del": 1,
+   "ins": [
+    "switchEnableFileSystemTrace"
+   ]
+  },
+  {
+   "at": 712,
+   "del": 1,
+   "ins": [
+    "switchLTOSetting"
+   ]
+  },
+  {
+   "at": 718,
+   "del": 1,
+   "ins": [
+    "switchApplicationID"
+   ]
+  },
+  {
+   "at": 722,
+   "del": 0,
+   "ins": [
+    "x01004b9000490000"
+   ]
+  },
+  {
+   "at": 724,
+   "del": 1,
+   "ins": [
+    "switchNSODependencies"
+   ]
+  },
+  {
+   "at": 726,
+   "del": 3,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 730,
+   "del": 1,
+   "ins": [
+    "switchCompilerFlags"
+   ]
+  },
+  {
+   "at": 732,
+   "del": 1,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 734,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_0"
+   ]
+  },
+  {
+   "at": 736,
+   "del": 1,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 738,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_1"
+   ]
+  },
+  {
+   "at": 740,
+   "del": 1,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 742,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_2"
+   ]
+  },
+  {
+   "at": 744,
+   "del": 1,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 746,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_3"
+   ]
+  },
+  {
+   "at": 748,
+   "del": 3,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 752,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_4"
+   ]
+  },
+  {
+   "at": 754,
+   "del": 3,
+   "ins": [
+    " \n"
+   ]
+  },
+  {
+   "at": 758,
+   "del": 1,
+   "ins": [
+    "switchTitleNames_5: \n  switchTitleNames_6: \n  switchTitleNames_7: \n  switchTitleNames_8: \n  switchTitleNames_9: \n  switchTitleNames_10: \n  switchTitleNames_11: \n  switchTitleNames_12: \n  switchTitleNames_13: \n  switchTitleNames_14: \n  switchTitleNames_15: \n  switchPublisherNames_0: \n  switchPublisherNames_1: \n  switchPublisherNames_2: \n  switchPublisherNames_3: \n  switchPublisherNames_4: \n  switchPublisherNames_5: \n  switchPublisherNames_6: \n  switchPublisherNames_7: \n  switchPublisherNames_8: \n  switchPublisherNames_9: \n  switchPublisherNames_10: \n  switchPublisherNames_11: \n  switchPublisherNames_12: \n  switchPublisherNames_13: \n  switchPublisherNames_14: \n  switchPublisherNames_15: \n  switchIcons_0"
+   ]
+  },
+  {
+   "at": 769,
+   "del": 1,
+   "ins": [
+    "switchIcons_1",
+    [
+     526,
+     536
+    ],
+    "switchIcons_2",
+    [
+     526,
+     536
+    ],
+    "switchIcons_3",
+    [
+     526,
+     536
+    ],
+    "switchIcons_4",
+    [
+     526,
+     536
+    ],
+    "switchIcons_5",
+    [
+     526,
+     536
+    ],
+    "switchIcons_6",
+    [
+     526,
+     536
+    ],
+    "switchIcons_7",
+    [
+     526,
+     536
+    ],
+    "switchIcons_8",
+    [
+     526,
+     536
+    ],
+    "switchIcons_9",
+    [
+     526,
+     536
+    ],
+    "switchIcons_10",
+    [
+     526,
+     536
+    ],
+    "switchIcons_11",
+    [
+     526,
+     536
+    ],
+    "switchIcons_12",
+    [
+     526,
+     536
+    ],
+    "switchIcons_13",
+    [
+     526,
+     536
+    ],
+    "switchIcons_14",
+    [
+     526,
+     536
+    ],
+    "switchIcons_15",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_0",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_1",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_2",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_3",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_4",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_5",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_6",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_7",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_8",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_9",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_10",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_11",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_12",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_13",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_14",
+    [
+     526,
+     536
+    ],
+    "switchSmallIcons_15",
+    [
+     526,
+     536
+    ],
+    "switchManualHTML: \n  switchAccessibleURLs: \n  switchLegalInformation: \n  switchMainThreadStackSize: 1048576\n  switchPresenceGroupId: \n  switchLogoHandling"
+   ]
+  },
+  {
+   "at": 775,
+   "del": 29,
+   "ins": [
+    "switchReleaseVersion"
+   ]
+  },
+  {
+   "at": 809,
+   "del": 1,
+   "ins": [
+    "switchDisplayVersion: 1.0.0\n  switchStartupUserAccount"
+   ]
+  },
+  {
+   "at": 815,
+   "del": 5,
+   "ins": [
+    "switchSupportedLanguagesMask"
+   ]
+  },
+  {
+   "at": 825,
+   "del": 5,
+   "ins": [
+    "switchLogoType"
+   ]
+  },
+  {
+   "at": 835,
+   "del": 1,
+   "ins": [
+    "switchApplicationErrorCodeCategory: \n  switchUserAccountSaveDataSize"
+   ]
+  },
+  {
+   "at": 841,
+   "del": 1,
+   "ins": [
+    "switchUserAccountSaveDataJournalSize"
+   ]
+  },
+  {
+   "at": 847,
+   "del": 1,
+   "ins": [
+    "switchApplicationAttribute"
+   ]
+  },
+  {
+   "at": 853,
+   "del": 1,
+   "ins": [
+    "switchCardSpecSize",
+    [
+     146,
+     152
+    ],
+    "switchCardSpecClock",
+    [
+     146,
+     152
+    ],
+    "switchRatingsMask"
+   ]
+  },
+  {
+   "at": 859,
+   "del": 1,
+   "ins": [
+    "switchRatingsInt_0"
+   ]
+  },
+  {
+   "at": 864,
+   "del": 0,
+   "ins": [
+    "  switchRatingsInt_1",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_2",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_3",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_4",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_5",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_6",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_7",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_8",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_9",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_10",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_11",
+    [
+     44,
+     49
+    ],
+    "switchRatingsInt_12",
+    [
+     44,
+     49
+    ],
+    "switchLocalCommunicationIds_0: \n  switchLocalCommunicationIds_1: \n  switchLocalCommunicationIds_2: \n  switchLocalCommunicationIds_3: \n  switchLocalCommunicationIds_4: \n  switchLocalCommunicationIds_5: \n  switchLocalCommunicationIds_6: \n  switchLocalCommunicationIds_7: \n  switchParentalControl",
+    [
+     44,
+     49
+    ],
+    "switchAllowsScreenshot",
+    [
+     128,
+     133
+    ],
+    "switchAllowsVideoCapturing",
+    [
+     128,
+     133
+    ],
+    "switchAllowsRuntimeAddOnContentInstall",
+    [
+     44,
+     49
+    ],
+    "switchDataLossConfirmation",
+    [
+     44,
+     49
+    ],
+    "switchUserAccountLockEnabled",
+    [
+     44,
+     49
+    ],
+    "switchSystemResourceMemory: 16777216\n  switchSupportedNpadStyles: 22\n  switchNativeFsCacheSize: 32\n  switchIsHoldTypeHorizontal",
+    [
+     128,
+     133
+    ],
+    "switchSupportedNpadCount: 8\n  switchEnableTouchScreen",
+    [
+     128,
+     133
+    ],
+    "switchSocketConfigEnabled",
+    [
+     44,
+     49
+    ],
+    "switchTcpInitialSendBufferSize: 32\n  switchTcpInitialReceiveBufferSize: 64\n  switchTcpAutoSendBufferSizeMax: 256\n  switchTcpAutoReceiveBufferSizeMax: 256\n  switchUdpSendBufferSize: 9\n  switchUdpReceiveBufferSize: 42\n  switchSocketBufferEfficiency",
+    [
+     56,
+     61
+    ],
+    "switchSocketInitializeEnabled",
+    [
+     128,
+     133
+    ],
+    "switchNetworkInterfaceManagerInitializeEnabled",
+    [
+     128,
+     133
+    ],
+    "switchDisableHTCSPlayerConnection",
+    [
+     44,
+     49
+    ],
+    "switchUseNewStyleFilepaths",
+    [
+     128,
+     133
+    ],
+    "switchUseLegacyFmodPriorities",
+    [
+     44,
+     49
+    ],
+    "switchUseMicroSleepForYield",
+    [
+     128,
+     133
+    ],
+    "switchEnableRamDiskSupport",
+    [
+     44,
+     49
+    ],
+    "switchMicroSleepForYieldTime: 25\n  switchRamDiskSpaceSize: 12\n  switchUpgradedPlayerSettingsToNMETA",
+    [
+     44,
+     49
+    ],
+    "switchCaStoreSource",
+    [
+     44,
+     49
+    ],
+    "switchCaStoreFilePath: \n  ps4NPAgeRating: 12\n  ps4NPTitleSecret: \n  ps4NPTrophyPackPath: \n  ps4ParentalLevel: 11\n  ps4ContentID: ED1633-NPXX51362_00-0000000000000000\n  ps4Category",
+    [
+     44,
+     49
+    ],
+    "ps4MasterVersion: 01.00\n  ps4AppVersion: 01.00\n  ps4AppType",
+    [
+     44,
+     49
+    ],
+    "ps4ParamSfxPath: \n  ps4VideoOutPixelFormat",
+    [
+     44,
+     49
+    ],
+    "ps4VideoOutInitialWidth: 1920\n  ps4VideoOutBaseModeInitialWidth: 1920\n  ps4VideoOutReprojectionRate: 60\n  ps4PronunciationXMLPath: \n  ps4PronunciationSIGPath: \n  ps4BackgroundImagePath: \n  ps4StartupImagePath: \n  ps4StartupImagesFolder: \n  ps4IconImagesFolder: \n  ps4SaveDataImagePath: \n  ps4SdkOverride: \n  ps4BGMPath: \n  ps4ShareFilePath: \n  ps4ShareOverlayImagePath: \n  ps4PrivacyGuardImagePath: \n  ps4ExtraSceSysFile: \n  ps4NPtitleDatPath: \n  ps4RemotePlayKeyAssignment",
+    [
+     146,
+     152
+    ],
+    "ps4RemotePlayKeyMappingDir: \n  ps4PlayTogetherPlayerCount",
+    [
+     44,
+     49
+    ],
+    "ps4EnterButtonAssignment",
+    [
+     38,
+     43
+    ],
+    "ps4ApplicationParam1",
+    [
+     44,
+     49
+    ],
+    "ps4ApplicationParam2",
+    [
+     44,
+     49
+    ],
+    "ps4ApplicationParam3",
+    [
+     44,
+     49
+    ],
+    "ps4ApplicationParam4",
+    [
+     44,
+     49
+    ],
+    "ps4DownloadDataSize",
+    [
+     44,
+     49
+    ],
+    "ps4GarlicHeapSize: 2048\n  ps4ProGarlicHeapSize: 2560\n  playerPrefsMaxSize: 32768\n  ps4Passcode: k2VZgcRxh8JmAaM6RqBK4WTJpx1Hqn6Y\n  ps4pnSessions",
+    [
+     128,
+     133
+    ],
+    "ps4pnPresence",
+    [
+     128,
+     133
+    ],
+    "ps4pnFriends",
+    [
+     128,
+     133
+    ],
+    "ps4pnGameCustomData",
+    [
+     128,
+     133
+    ],
+    "playerPrefsSupport",
+    [
+     44,
+     49
+    ],
+    "enableApplicationExit",
+    [
+     44,
+     49
+    ],
+    "resetTempFolder",
+    [
+     128,
+     133
+    ],
+    "restrictedAudioUsageRights",
+    [
+     44,
+     49
+    ],
+    "ps4UseResolutionFallback",
+    [
+     44,
+     49
+    ],
+    "ps4ReprojectionSupport",
+    [
+     44,
+     49
+    ],
+    "ps4UseAudio3dBackend",
+    [
+     44,
+     49
+    ],
+    "ps4UseLowGarlicFragmentationMode",
+    [
+     128,
+     133
+    ],
+    "ps4SocialScreenEnabled",
+    [
+     44,
+     49
+    ],
+    "ps4ScriptOptimizationLevel",
+    [
+     38,
+     43
+    ],
+    "ps4Audio3dVirtualSpeakerCount: 14\n  ps4attribCpuUsage",
+    [
+     44,
+     49
+    ],
+    "ps4PatchPkgPath: \n  ps4PatchLatestPkgPath: \n  ps4PatchChangeinfoPath: \n  ps4PatchDayOne",
+    [
+     44,
+     49
+    ],
+    "ps4attribUserManagement",
+    [
+     44,
+     49
+    ],
+    "ps4attribMoveSupport",
+    [
+     44,
+     49
+    ],
+    "ps4attrib3DSupport",
+    [
+     44,
+     49
+    ],
+    "ps4attribShareSupport",
+    [
+     44,
+     49
+    ],
+    "ps4attribExclusiveVR",
+    [
+     44,
+     49
+    ],
+    "ps4disableAutoHideSplash",
+    [
+     44,
+     49
+    ],
+    "ps4videoRecordingFeaturesUsed",
+    [
+     44,
+     49
+    ],
+    "ps4contentSearchFeaturesUsed",
+    [
+     44,
+     49
+    ],
+    "ps4CompatibilityPS5",
+    [
+     44,
+     49
+    ],
+    "ps4AllowPS5Detection",
+    [
+     44,
+     49
+    ],
+    "ps4GPU800MHz",
+    [
+     128,
+     133
+    ],
+    "ps4attribEyeToEyeDistanceSettingVR",
+    [
+     44,
+     49
+    ],
+    "ps4IncludedModules",
+    [
+     640,
+     646
+    ],
+    "ps4attribVROutputEnabled",
+    [
+     44,
+     49
+    ],
+    "monoEnv: \n  splashScreenBackgroundSourceLandscape",
+    [
+     526,
+     536
+    ],
+    "splashScreenBackgroundSourcePortrait",
+    [
+     526,
+     536
+    ],
+    "blurSplashScreenBackground",
+    [
+     128,
+     133
+    ],
+    "spritePackerPolicy: \n  webGLMemorySize: 32\n  webGLExceptionSupport",
+    [
+     128,
+     133
+    ],
+    "webGLNameFilesAsHashes",
+    [
+     44,
+     49
+    ],
+    "webGLShowDiagnostics",
+    [
+     44,
+     49
+    ],
+    "webGLDataCaching",
+    [
+     128,
+     133
+    ],
+    "webGLDebugSymbols",
+    [
+     44,
+     49
+    ],
+    "webGLEmscriptenArgs: \n  webGLModulesDirectory: \n  webGLTemplate: APPLICATION:Default\n  webGLAnalyzeBuildSize",
+    [
+     44,
+     49
+    ],
+    "webGLUseEmbeddedResources",
+    [
+     44,
+     49
+    ],
+    "webGLCompressionFormat",
+    [
+     128,
+     133
+    ],
+    "webGLWasmArithmeticExceptions",
+    [
+     44,
+     49
+    ],
+    "webGLLinkerTarget",
+    [
+     128,
+     133
+    ],
+    "webGLThreadsSupport",
+    [
+     44,
+     49
+    ],
+    "webGLDecompressionFallback",
+    [
+     44,
+     49
+    ],
+    "webGLInitialMemorySize: 32\n  webGLMaximumMemorySize: 2048\n  webGLMemoryGrowthMode",
+    [
+     38,
+     43
+    ],
+    "webGLMemoryLinearGrowthStep: 16\n  webGLMemoryGeometricGrowthStep: 0.2\n  webGLMemoryGeometricGrowthCap: 96\n  webGLPowerPreference",
+    [
+     38,
+     43
+    ],
+    "webGLWebAssemblyTable",
+    [
+     44,
+     49
+    ],
+    "webGLWebAssemblyBigInt",
+    [
+     44,
+     49
+    ],
+    "webGLCloseOnQuit",
+    [
+     44,
+     49
+    ],
+    "webWasm2023",
+    [
+     128,
+     133
+    ],
+    "webEnableSubmoduleStrippingCompatibility",
+    [
+     44,
+     49
+    ],
+    "webProgressiveAssetLoading",
+    [
+     44,
+     49
+    ],
+    "scriptingDefineSymbols",
+    [
+     658,
+     664
+    ],
+    "additionalCompilerArguments",
+    [
+     658,
+     664
+    ],
+    "platformArchitecture",
+    [
+     658,
+     664
+    ],
+    "scriptingBackend:\n    Android",
+    [
+     44,
+     49
+    ],
+    "il2cppCompilerConfiguration",
+    [
+     658,
+     664
+    ],
+    "il2cppCodeGeneration",
+    [
+     658,
+     664
+    ],
+    "il2cppLTOMode",
+    [
+     658,
+     664
+    ],
+    "il2cppStacktraceInformation",
+    [
+     658,
+     664
+    ],
+    "managedStrippingLevel:\n    Android",
+    [
+     370,
+     375
+    ],
+    "EmbeddedLinux",
+    [
+     370,
+     375
+    ],
+    "GameCoreScarlett",
+    [
+     370,
+     375
+    ],
+    "GameCoreXboxOne",
+    [
+     370,
+     375
+    ],
+    "Kepler",
+    [
+     370,
+     375
+    ],
+    "Nintendo Switch",
+    [
+     370,
+     375
+    ],
+    "Nintendo Switch 2",
+    [
+     370,
+     375
+    ],
+    "PS4",
+    [
+     370,
+     375
+    ],
+    "PS5",
+    [
+     370,
+     375
+    ],
+    "QNX",
+    [
+     370,
+     375
+    ],
+    "VisionOS",
+    [
+     370,
+     375
+    ],
+    "WebGL",
+    [
+     370,
+     375
+    ],
+    "Windows Store Apps",
+    [
+     370,
+     375
+    ],
+    "XboxOne",
+    [
+     370,
+     375
+    ],
+    "iPhone",
+    [
+     370,
+     375
+    ],
+    "tvOS",
+    [
+     128,
+     133
+    ],
+    "incrementalIl2cppBuild",
+    [
+     658,
+     664
+    ],
+    "suppressCommonWarnings",
+    [
+     128,
+     133
+    ],
+    "allowUnsafeCode",
+    [
+     44,
+     49
+    ],
+    "useDeterministicCompilation",
+    [
+     128,
+     133
+    ],
+    "additionalIl2CppArgs: \n  scriptingRuntimeVersion",
+    [
+     128,
+     133
+    ],
+    "gcIncremental",
+    [
+     128,
+     133
+    ],
+    "gcWBarrierValidation",
+    [
+     44,
+     49
+    ],
+    "managedCodeVariant",
+    [
+     658,
+     664
+    ],
+    "apiCompatibilityLevelPerPlatform",
+    [
+     658,
+     664
+    ],
+    "editorAssembliesCompatibilityLevel",
+    [
+     38,
+     43
+    ],
+    [
+     127,
+     133
+    ],
+    "m_MobileRenderingPath",
+    [
+     128,
+     133
+    ],
+    "metroPackageName: ExportedProject\n  metroPackageVersion: \n  metroCertificatePath: \n  metroCertificatePassword: \n  metroCertificateSubject: \n  metroCertificateIssuer: \n  metroCertificateNotAfter: 0000000000000000\n  metroApplicationDescription: ExportedProject\n  wsaImages",
+    [
+     658,
+     664
+    ],
+    "metroTileShortName: \n  metroTileShowName",
+    [
+     44,
+     49
+    ],
+    "metroMediumTileShowName",
+    [
+     44,
+     49
+    ],
+    "metroLargeTileShowName",
+    [
+     44,
+     49
+    ],
+    "metroWideTileShowName",
+    [
+     44,
+     49
+    ],
+    "metroSupportStreamingInstall",
+    [
+     44,
+     49
+    ],
+    "metroLastRequiredScene",
+    [
+     44,
+     49
+    ],
+    "metroDefaultTileSize",
+    [
+     128,
+     133
+    ],
+    "metroTileForegroundText",
+    [
+     38,
+     43
+    ],
+    "metroTileBackgroundColor",
+    [
+     291,
+     297
+    ],
+    "0.13333334",
+    [
+     298,
+     303
+    ],
+    "0.17254902",
+    [
+     304,
+     309
+    ],
+    "0.21568628",
+    [
+     310,
+     315
+    ],
+    [
+     532,
+     536
+    ],
+    "metroSplashScreenBackgroundColor",
+    [
+     291,
+     297
+    ],
+    "0.12941177",
+    [
+     298,
+     303
+    ],
+    "0.17254902",
+    [
+     304,
+     309
+    ],
+    "0.21568628",
+    [
+     310,
+     319
+    ],
+    "metroSplashScreenUseBackgroundColor",
+    [
+     44,
+     49
+    ],
+    "syncCapabilities",
+    [
+     44,
+     49
+    ],
+    "platformCapabilities",
+    [
+     658,
+     664
+    ],
+    "metroTargetDeviceFamilies",
+    [
+     658,
+     664
+    ],
+    "metroFTAName: \n  metroFTAFileTypes",
+    [
+     640,
+     646
+    ],
+    "metroProtocolName: \n  vcxProjDefaultLanguage: \n  XboxOneProductId: \n  XboxOneUpdateKey: \n  XboxOneSandboxId: \n  XboxOneContentId: \n  XboxOneTitleId: \n  XboxOneSCId: \n  XboxOneGameOsOverridePath: \n  XboxOnePackagingOverridePath: \n  XboxOneAppManifestOverridePath: \n  XboxOneVersion: 1.0.0.0\n  XboxOnePackageEncryption",
+    [
+     44,
+     49
+    ],
+    "XboxOnePackageUpdateGranularity",
+    [
+     38,
+     43
+    ],
+    "XboxOneDescription: \n  XboxOneLanguage:\n  - enus\n  XboxOneCapability",
+    [
+     640,
+     646
+    ],
+    "XboxOneGameRating",
+    [
+     658,
+     664
+    ],
+    "XboxOneIsContentPackage",
+    [
+     44,
+     49
+    ],
+    "XboxOneEnhancedXboxCompatibilityMode",
+    [
+     44,
+     49
+    ],
+    "XboxOneEnableGPUVariability",
+    [
+     128,
+     133
+    ],
+    "XboxOneSockets",
+    [
+     658,
+     664
+    ],
+    "XboxOneSplashScreen",
+    [
+     526,
+     536
+    ],
+    "XboxOneAllowedProductIds",
+    [
+     640,
+     646
+    ],
+    "XboxOnePersistentLocalStorageSize",
+    [
+     44,
+     49
+    ],
+    "XboxOneXTitleMemory: 8\n  XboxOneOverrideIdentityName: \n  XboxOneOverrideIdentityPublisher: \n  cloudServicesEnabled",
+    [
+     658,
+     664
+    ],
+    "luminIcon:\n    m_Name: \n    m_ModelFolderPath: \n    m_PortalFolderPath: \n  luminCert:\n    m_CertPath: \n    m_SignPackage",
+    [
+     128,
+     133
+    ],
+    "luminIsChannelApp",
+    [
+     44,
+     49
+    ],
+    "luminVersion:\n    m_VersionCode",
+    [
+     370,
+     375
+    ],
+    "m_VersionName: \n  hmiPlayerDataPath: \n  hmiForceSRGBBlit",
+    [
+     44,
+     49
+    ],
+    "embeddedLinuxEnableGamepadInput",
+    [
+     44,
+     49
+    ],
+    "hmiCpuConfiguration: \n  hmiLogStartupTiming",
+    [
+     44,
+     49
+    ],
+    "qnxGraphicConfPath: \n",
+    [
+     440,
+     444
+    ],
+    "3\n  captureStartupLogs",
+    [
+     658,
+     664
+    ],
+    "activeInputHandler",
+    [
+     44,
+     49
+    ],
+    "windowsGamepadBackendHint",
+    [
+     44,
+     49
+    ],
+    "enableDirectStorage",
+    [
+     44,
+     49
+    ],
+    "cloudProjectId: \n  framebufferDepthMemorylessMode",
+    [
+     44,
+     49
+    ],
+    "qualitySettingsNames",
+    [
+     640,
+     646
+    ],
+    "projectName: \n  organizationId: \n  cloudEnabled",
+    [
+     44,
+     49
+    ],
+    "legacyClampBlendShapeWeights",
+    [
+     128,
+     133
+    ],
+    "hmiLoadingImage",
+    [
+     526,
+     536
+    ],
+    "platformRequiresReadableAssets",
+    [
+     44,
+     49
+    ],
+    "virtualTexturingSupportEnabled",
+    [
+     44,
+     49
+    ],
+    "insecureHttpOption",
+    [
+     44,
+     49
+    ],
+    "androidVulkanDenyFilterList",
+    [
+     640,
+     646
+    ],
+    "androidVulkanAllowFilterList",
+    [
+     640,
+     646
+    ],
+    "androidVulkanDeviceFilterListAsset",
+    [
+     526,
+     536
+    ],
+    "d3d12DeviceFilterListAsset",
+    [
+     526,
+     536
+    ],
+    "webGPUDeviceFilterListAsset",
+    [
+     526,
+     536
+    ],
+    "allowedHttpConnections: 3\n"
+   ]
+  }
+ ]
+}

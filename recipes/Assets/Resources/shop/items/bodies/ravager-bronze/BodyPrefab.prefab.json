@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/ravager-bronze/BodyPrefab.prefab",
+ "base": "03a4cac46d08a6e368a7ecb5a82c7d03f4b16541e0c3a7e9556f8e0eba71c11d",
+ "result": "86cc47a96fb77b763a3cb3d058b680994628592c7e18d909c2ebb476b509a0f9",
+ "ops": [
+  {
+   "at": 2619,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Resources/dialogs/DialogIAPShop.prefab",
+ "base": "19bb5b5aeeb04aecd7680fff7dc58d3795ee1f53dd502fe06f42712471189c80",
+ "result": "cb95b7ecf4bc85aa6a3cddb163ed76d40aefb07687eb1dcdf6fd5ca7042a3337",
+ "ops": [
+  {
+   "at": 303,
+   "del": 152,
+   "ins": []
+  },
+  {
+   "at": 1085,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 3745,
+   "del": 1910,
+   "ins": []
+  },
+  {
+   "at": 6191,
+   "del": 2,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

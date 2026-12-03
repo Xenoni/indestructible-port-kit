@@ -1,0 +1,30 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIRadioBtn3D.cs",
+ "base": "41a3532514be4cd402581cc98781149e295b4c84a4f11808a724ca137d3b34d2",
+ "result": "0915382a16aa2c1da528d88040d68062c459877bffbfac35c5823a369f2b3c81",
+ "ops": [
+  {
+   "at": 949,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1915,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 2538,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

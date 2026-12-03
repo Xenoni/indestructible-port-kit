@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/thermodon-waver/BodyPrefab.prefab",
+ "base": "0c18b1d00e18a8f5a931ceba1fcde92dbfa51f8a4f3bb114dff4a0dd807450d1",
+ "result": "3f1356d72d2c435d1054e821892cd3a9c64bc462cc86d73895563b3992110435",
+ "ops": [
+  {
+   "at": 1808,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+ "base": "bcd38cb18676d401190d62631f1a66de69bdddb81005acb7766f0621a502cdd5",
+ "result": "d2ffdbd66266bb8fe20ed8d2152f5755fabd917e164186f131450c1549ebbfde",
+ "ops": [
+  {
+   "at": 1338,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1341,
+   "del": 1,
+   "ins": [
+    "isMobilePlatform"
+   ]
+  },
+  {
+   "at": 1413,
+   "del": 0,
+   "ins": [
+    [
+     1458,
+     1468
+    ],
+    "DesktopTextInput",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZLinkedList.cs",
+     374,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 1484,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 1500,
+   "del": 0,
+   "ins": [
+    [
+     1335,
+     1341
+    ],
+    "isMobilePlatform",
+    [
+     1001,
+     1007
+    ],
+    "DesktopTextInput",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZLinkedListIterator.cs",
+     188,
+     195
+    ],
+    [
+     1331,
+     1338
+    ],
+    [
+     1488,
+     1496
+    ],
+    [
+     1003,
+     1007
+    ]
+   ]
+  },
+  {
+   "at": 1509,
+   "del": 1,
+   "ins": [
+    "\t\t\t\t\t"
+   ]
+  },
+  {
+   "at": 1517,
+   "del": 0,
+   "ins": [
+    "\t\t\t\t}\n"
+   ]
+  },
+  {
+   "at": 1837,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: touch only on phones; desktop builds keep the mouse and the physical keyboard, as the editor does.\n"
+   ]
+  },
+  {
+   "at": 1853,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1856,
+   "del": 1,
+   "ins": [
+    "isMobilePlatform"
+   ]
+  },
+  {
+   "at": 1905,
+   "del": 0,
+   "ins": [
+    "// (API removed in modern Unity) "
+   ]
+  },
+  {
+   "at": 1915,
+   "del": 0,
+   "ins": [
+    "// (API removed in modern Unity) "
+   ]
+  },
+  {
+   "at": 1925,
+   "del": 0,
+   "ins": [
+    "// (API removed in modern Unity) "
+   ]
+  },
+  {
+   "at": 1935,
+   "del": 0,
+   "ins": [
+    "// (API removed in modern Unity) "
+   ]
+  },
+  {
+   "at": 2144,
+   "del": 0,
+   "ins": [
+    [
+     11633,
+     11649
+    ],
+    [
+     429,
+     437
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/Sprite.cs",
+     149,
+     162
+    ],
+    [
+     11906,
+     11927
+    ],
+    [
+     5038,
+     5047
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/UIPageScrollList.cs",
+     2963,
+     2976
+    ],
+    [
+     10200,
+     10204
+    ],
+    [
+     4676,
+     4686
+    ],
+    [
+     1517,
+     1523
+    ]
+   ]
+  },
+  {
+   "at": 2173,
+   "del": 0,
+   "ins": [
+    [
+     2173,
+     2178
+    ],
+    [
+     4676,
+     4686
+    ]
+   ]
+  },
+  {
+   "at": 2183,
+   "del": 3,
+   "ins": [
+    "FindFallbackCamera()"
+   ]
+  },
+  {
+   "at": 2257,
+   "del": 3,
+   "ins": [
+    "FindFallbackCamera()"
+   ]
+  },
+  {
+   "at": 2418,
+   "del": 0,
+   "ins": [
+    [
+     280,
+     285
+    ],
+    "Camera FindFallbackCamera",
+    [
+     "Assets/Scripts/Assembly-CSharp/DailyChallenges.cs",
+     4018,
+     4028
+    ],
+    "Camera candidate in",
+    [
+     973,
+     978
+    ],
+    "FindObjectsByType<Camera>(FindObjectsSortMode.None",
+    [
+     "Assets/Scripts/Assembly-CSharp/AudioHelper.cs",
+     613,
+     623
+    ],
+    "candidate.name.Contains(\"UI",
+    [
+     "Assets/Scripts/Assembly-CSharp/PlayHaven/PlayHavenBinding.cs",
+     6614,
+     6623
+    ],
+    " candidate",
+    [
+     1986,
+     1995
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraSettings.cs",
+     44,
+     56
+    ],
+    "if (main",
+    [
+     4451,
+     4464
+    ],
+    [
+     2185,
+     2192
+    ],
+    "return",
+    [
+     973,
+     978
+    ],
+    "FindFirstObjectByType",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameplayObjectIndicator.cs",
+     323,
+     330
+    ],
+    [
+     104,
+     108
+    ]
+   ]
+  },
+  {
+   "at": 2480,
+   "del": 3,
+   "ins": [
+    "FindFallbackCamera()"
+   ]
+  },
+  {
+   "at": 6028,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 6201,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 8435,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 8548,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: the shipped game only read touches here. Desktop builds also poll the mouse,",
+    [
+     1079,
+     1084
+    ],
+    "last\n\t\t// pointer slot (set up as the MOUSE pointer in AUTO_TOUCHPAD mode).",
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     6283,
+     6290
+    ],
+    "isMobilePlatform",
+    [
+     1201,
+     1205
+    ],
+    "numActivePointers",
+    [
+     6783,
+     6787
+    ],
+    "activePointers",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZTransitionList.cs",
+     122,
+     137
+    ],
+    "int slot =",
+    [
+     3136,
+     3142
+    ],
+    ";",
+    [
+     8344,
+     8355
+    ],
+    "slot",
+    [
+     8356,
+     8401
+    ],
+    [
+     1277,
+     1287
+    ],
+    [
+     3558,
+     3563
+    ],
+    "slot",
+    [
+     8448,
+     8457
+    ],
+    "slot",
+    [
+     8458,
+     8468
+    ],
+    "slot",
+    [
+     8469,
+     8480
+    ],
+    "slot",
+    [
+     8481,
+     8492
+    ],
+    "slot",
+    [
+     8493,
+     8513
+    ],
+    "slot",
+    [
+     8514,
+     8526
+    ],
+    "\t\tactivePointers[numActivePointers",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIExpandSprite.cs",
+     612,
+     618
+    ],
+    "slot;\n"
+   ]
+  },
+  {
+   "at": 11067,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 11070,
+   "del": 1,
+   "ins": [
+    "isMobilePlatform"
+   ]
+  },
+  {
+   "at": 11283,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: typed text comes through DesktopTextInput (Linux needs IME composition on, or the keys one by one).",
+    [
+     11376,
+     11384
+    ],
+    "DesktopTextInput",
+    [
+     "Assets/Scripts/Assembly-CSharp/XmlDictionary.cs",
+     158,
+     164
+    ]
+   ]
+  },
+  {
+   "at": 11287,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 11377,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 11713,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 11958,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 12214,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 12467,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

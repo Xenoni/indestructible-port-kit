@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/mantis-canary/BodyPrefab.prefab",
+ "base": "6ad51ff69d74b748982196041d8a7fb9e430966267f0a039a2e3fb96f37d4315",
+ "result": "1ff4a0992a5e03c27ee2e0c06a21783c580d3b0851d01fdb591844eef0611355",
+ "ops": [
+  {
+   "at": 2473,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

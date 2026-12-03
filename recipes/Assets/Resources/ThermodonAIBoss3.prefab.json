@@ -1,0 +1,189 @@
+{
+ "path": "Assets/Resources/ThermodonAIBoss3.prefab",
+ "base": "455d5cda5f45bbfd10aa39d23adab121013b6fbd97747b17635b2d9671438021",
+ "result": "538515d15c3fa8adfd2d1ad9e0332d5ca670d4170daafb17f6802731b3f7d76b",
+ "ops": [
+  {
+   "at": 4794,
+   "del": 1,
+   "ins": [
+    "21000"
+   ]
+  },
+  {
+   "at": 5274,
+   "del": 1,
+   "ins": [
+    "6000"
+   ]
+  },
+  {
+   "at": 7519,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 9519,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 9525,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 9531,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 9537,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 9539,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     8016,
+     8020
+    ],
+    "  m_WheelDampingRate",
+    [
+     429,
+     433
+    ]
+   ]
+  },
+  {
+   "at": 9544,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     8016,
+     8020
+    ],
+    "    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 1.2\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 9549,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 9578,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     5338,
+     5342
+    ],
+    "    m_ExtremumValue: 0.898\n    m_AsymptoteSlip: 0.6\n    m_AsymptoteValue: 0.629\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 9583,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 10006,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 10012,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 10018,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 10024,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 10026,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     8016,
+     8020
+    ],
+    "  m_WheelDampingRate",
+    [
+     429,
+     433
+    ]
+   ]
+  },
+  {
+   "at": 10031,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     8016,
+     8020
+    ],
+    "    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 1.2\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 10036,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 10065,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     5338,
+     5342
+    ],
+    "    m_ExtremumValue",
+    [
+     26023,
+     26027
+    ],
+    "    m_AsymptoteSlip: 0.6\n    m_AsymptoteValue: 0.697\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 10070,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

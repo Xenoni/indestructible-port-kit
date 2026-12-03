@@ -1,0 +1,91 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CRLoadingArea.cs",
+ "base": "477e7bcfeace82fd859169025a0cc87eda50f7dfe45e2fb9ce4490d2d4f23ac3",
+ "result": "540859ee451eb39c259bd6fa4dd5367c407451cc2ce052a4d96a7be9903f94d8",
+ "ops": [
+  {
+   "at": 119,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 251,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 453,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 494,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 554,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 607,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 632,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 659,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 709,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 734,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 761,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 861,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

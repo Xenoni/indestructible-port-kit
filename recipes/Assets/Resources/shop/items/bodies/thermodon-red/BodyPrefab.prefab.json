@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/thermodon-red/BodyPrefab.prefab",
+ "base": "3fcacc626260116ef19751de178906535ac70fe39694541fd102a55be394c317",
+ "result": "4747bb654778f1c89b6fc1caf6ae6930cc32903b63978fa247e67074256b6fd9",
+ "ops": [
+  {
+   "at": 1807,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

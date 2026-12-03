@@ -1,0 +1,28 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SuperSpriteAnim.cs",
+ "base": "b3f1ddc100e248e74339505869ab12e9c2e93486371e0f33fb5010acb120b2ca",
+ "result": "f68694b871ca75ddd200e1d89e9128fd42d005e19f16e00f0d1e7a0a6edc9ad0",
+ "ops": [
+  {
+   "at": 1507,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1528,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 1534,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  }
+ ]
+}

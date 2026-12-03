@@ -1,0 +1,879 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GCMatchmaker.cs",
+ "base": "7c187fee038f5252f6db29bd76f804f0a3d1d11430578db477eda54078821fe0",
+ "result": "8926df57c2a9d24ac97c64fc431bf0b0bfc24f71e5a7285ec21c89ee2a888119",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "using System;\n"
+   ]
+  },
+  {
+   "at": 3,
+   "del": 0,
+   "ins": [
+    ".Localization"
+   ]
+  },
+  {
+   "at": 11,
+   "del": 0,
+   "ins": [
+    "// Port: Glu's \"play with friends\" matchmaker, moved from Game Center invites to local Wi-Fi play.\n// The host runs the room server (Compat/Lan/LanSession) and waits in a lobby dialog showing its IP;\n// the others type that IP. The rest is Glu's flow: the host instantiates this object in the room and\n// sends RemoteJoinMatch (buffered, so late joiners get it too), everyone joins the MultiplayerMatch,\n// and START on the host calls MultiplayerMatch.StartMatch, which loads the map everywhere.\n"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 0,
+   "ins": [
+    "\t\t// Was the Game Center player id; kept so the encoding matches between devices.\n"
+   ]
+  },
+  {
+   "at": 425,
+   "del": 0,
+   "ins": [
+    "\t// The lobby dialog of the match being set up, and what to call when it ends.",
+    [
+     413,
+     419
+    ],
+    "DialogTemplate _lobby",
+    [
+     411,
+     419
+    ],
+    "FinishDelegate _finish;\n\n"
+   ]
+  },
+  {
+   "at": 530,
+   "del": 8,
+   "ins": [
+    "_finish"
+   ]
+  },
+  {
+   "at": 539,
+   "del": 2,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 542,
+   "del": 7,
+   "ins": [
+    "finishDelegate",
+    [
+     2226,
+     2230
+    ]
+   ]
+  },
+  {
+   "at": 551,
+   "del": 3,
+   "ins": [
+    "!LanSession.StartHost("
+   ]
+  },
+  {
+   "at": 555,
+   "del": 3,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 563,
+   "del": 1,
+   "ins": [
+    "End(Result"
+   ]
+  },
+  {
+   "at": 565,
+   "del": 8,
+   "ins": [
+    "ConnectionFail,"
+   ]
+  },
+  {
+   "at": 574,
+   "del": 3,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 581,
+   "del": 3,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5258,
+     5265
+    ],
+    "_lobby"
+   ]
+  },
+  {
+   "at": 587,
+   "del": 5,
+   "ins": [
+    "LanDialogs.HostLobby",
+    [
+     535,
+     542
+    ],
+    "()"
+   ]
+  },
+  {
+   "at": 594,
+   "del": 6,
+   "ins": [
+    ">"
+   ]
+  },
+  {
+   "at": 608,
+   "del": 17,
+   "ins": []
+  },
+  {
+   "at": 638,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 645,
+   "del": 19,
+   "ins": [
+    "?"
+   ]
+  },
+  {
+   "at": 668,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 677,
+   "del": 38,
+   "ins": [
+    "playerCount"
+   ]
+  },
+  {
+   "at": 716,
+   "del": 2,
+   "ins": [
+    ":"
+   ]
+  },
+  {
+   "at": 719,
+   "del": 15,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 736,
+   "del": 9,
+   "ins": [
+    "StartHostedMatch, CancelFromLobby"
+   ]
+  },
+  {
+   "at": 758,
+   "del": 3,
+   "ins": [
+    "LanSession"
+   ]
+  },
+  {
+   "at": 762,
+   "del": 4,
+   "ins": [
+    "RoomName"
+   ]
+  },
+  {
+   "at": 774,
+   "del": 1,
+   "ins": [
+    "ConnectionTimeout"
+   ]
+  },
+  {
+   "at": 799,
+   "del": 1,
+   "ins": [
+    "Create"
+   ]
+  },
+  {
+   "at": 832,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 913,
+   "del": 0,
+   "ins": [
+    " if (_finish",
+    [
+     603,
+     609
+    ]
+   ]
+  },
+  {
+   "at": 918,
+   "del": 14,
+   "ins": [
+    [
+     703,
+     709
+    ]
+   ]
+  },
+  {
+   "at": 933,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 947,
+   "del": 2,
+   "ins": [
+    "LanSession.End"
+   ]
+  },
+  {
+   "at": 950,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 957,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 959,
+   "del": 4,
+   "ins": [
+    "End"
+   ]
+  },
+  {
+   "at": 973,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 999,
+   "del": 1,
+   "ins": [
+    "hostAddress"
+   ]
+  },
+  {
+   "at": 1024,
+   "del": 1,
+   "ins": [
+    "hostAddress"
+   ]
+  },
+  {
+   "at": 1029,
+   "del": 1,
+   "ins": [
+    "_finish",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkManager.cs",
+     1877,
+     1884
+    ],
+    "LanSession"
+   ]
+  },
+  {
+   "at": 1031,
+   "del": 1,
+   "ins": [
+    "Join(hostAddress",
+    [
+     217,
+     221
+    ],
+    "_lobby = LanDialogs"
+   ]
+  },
+  {
+   "at": 1033,
+   "del": 1,
+   "ins": [
+    "Waiting"
+   ]
+  },
+  {
+   "at": 1035,
+   "del": 0,
+   "ins": [
+    "hostAddress, "
+   ]
+  },
+  {
+   "at": 1036,
+   "del": 1,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 1038,
+   "del": 1,
+   "ins": [
+    "=> ",
+    [
+     602,
+     608
+    ],
+    [
+     618,
+     625
+    ],
+    ", CancelFromLobby",
+    [
+     1233,
+     1246
+    ],
+    "LanSession.RoomName",
+    [
+     769,
+     774
+    ],
+    "ConnectionTimeout",
+    [
+     775,
+     783
+    ]
+   ]
+  },
+  {
+   "at": 1055,
+   "del": 1,
+   "ins": [
+    [
+     799,
+     804
+    ]
+   ]
+  },
+  {
+   "at": 1061,
+   "del": 1,
+   "ins": [
+    "result"
+   ]
+  },
+  {
+   "at": 1063,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 1087,
+   "del": 1,
+   "ins": [
+    [
+     1295,
+     1305
+    ],
+    [
+     618,
+     622
+    ],
+    "_finish"
+   ]
+  },
+  {
+   "at": 1099,
+   "del": 79,
+   "ins": []
+  },
+  {
+   "at": 1188,
+   "del": 3,
+   "ins": [
+    "\t\t\t\tLanSession.End"
+   ]
+  },
+  {
+   "at": 1192,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 1199,
+   "del": 3,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 1204,
+   "del": 1,
+   "ins": [
+    "End"
+   ]
+  },
+  {
+   "at": 1208,
+   "del": 1,
+   "ins": [
+    "ConnectionFail"
+   ]
+  },
+  {
+   "at": 1223,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     7693,
+     7704
+    ],
+    "StartHostedMatch",
+    [
+     1387,
+     1393
+    ]
+   ]
+  },
+  {
+   "at": 1224,
+   "del": 7,
+   "ins": [
+    "Debug.Log"
+   ]
+  },
+  {
+   "at": 1232,
+   "del": 1,
+   "ins": [
+    "\"GCMatchmaker.StartHostedMatch\""
+   ]
+  },
+  {
+   "at": 1237,
+   "del": 17,
+   "ins": [
+    "if"
+   ]
+  },
+  {
+   "at": 1256,
+   "del": 1,
+   "ins": [
+    [
+     602,
+     608
+    ],
+    [
+     618,
+     623
+    ]
+   ]
+  },
+  {
+   "at": 1258,
+   "del": 1,
+   "ins": [
+    "_isMatchmaking"
+   ]
+  },
+  {
+   "at": 1260,
+   "del": 1,
+   "ins": [
+    [
+     626,
+     637
+    ]
+   ]
+  },
+  {
+   "at": 1262,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 1270,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFInformer.cs",
+     300,
+     306
+    ],
+    "_matchmakerInstance._match;\n\t\t\tEnd",
+    [
+     659,
+     665
+    ],
+    [
+     367,
+     371
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/RankedMatchmaker.cs",
+     5271,
+     5289
+    ],
+    [
+     428,
+     432
+    ],
+    "CancelFromLobby",
+    [
+     1387,
+     1394
+    ]
+   ]
+  },
+  {
+   "at": 1277,
+   "del": 6,
+   "ins": [
+    "CancelFromLobby"
+   ]
+  },
+  {
+   "at": 1284,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 1291,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 1295,
+   "del": 49,
+   "ins": [
+    "_matchmakerInstance"
+   ]
+  },
+  {
+   "at": 1351,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 1354,
+   "del": 2,
+   "ins": [
+    "\t\t\t",
+    [
+     692,
+     699
+    ],
+    "\t\t}",
+    [
+     747,
+     753
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/MultiplayerMatch.cs",
+     2243,
+     2250
+    ],
+    "LanSession",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimator.cs",
+     2066,
+     2073
+    ],
+    "End"
+   ]
+  },
+  {
+   "at": 1359,
+   "del": 1,
+   "ins": [
+    "Cancel"
+   ]
+  },
+  {
+   "at": 1366,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 1369,
+   "del": 0,
+   "ins": [
+    "\n\t// Closes the lobby dialog and reports once.",
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     915,
+     923
+    ],
+    "End",
+    [
+     359,
+     369
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4919,
+     4927
+    ],
+    "_lobby",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4928,
+     4938
+    ]
+   ]
+  },
+  {
+   "at": 1370,
+   "del": 0,
+   "ins": [
+    "_lobby",
+    [
+     "Assets/Scripts/Assembly-CSharp/Dialogs.cs",
+     1198,
+     1205
+    ],
+    "_lobby",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5385,
+     5392
+    ]
+   ]
+  },
+  {
+   "at": 1373,
+   "del": 1,
+   "ins": [
+    "FinishDelegate finish = _finish;\n\t\t_finish",
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilitiesFXDispatcher.cs",
+     1731,
+     1741
+    ],
+    "finish",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4928,
+     4939
+    ],
+    "finish(result, match"
+   ]
+  },
+  {
+   "at": 1377,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 1441,
+   "del": 0,
+   "ins": [
+    "UnityEngine."
+   ]
+  },
+  {
+   "at": 1479,
+   "del": 0,
+   "ins": [
+    [
+     599,
+     604
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/MainWeapon.cs",
+     2857,
+     2867
+    ]
+   ]
+  },
+  {
+   "at": 1486,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 1818,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 1929,
+   "del": 1,
+   "ins": [
+    "string"
+   ]
+  },
+  {
+   "at": 1931,
+   "del": 3,
+   "ins": [
+    "Empty"
+   ]
+  },
+  {
+   "at": 1943,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 1945,
+   "del": 1,
+   "ins": [
+    "Everyone"
+   ]
+  },
+  {
+   "at": 1947,
+   "del": 1,
+   "ins": [
+    "gets this when the host presses START "
+   ]
+  },
+  {
+   "at": 1950,
+   "del": 0,
+   "ins": [
+    ".StartMatch"
+   ]
+  },
+  {
+   "at": 1951,
+   "del": 2,
+   "ins": [
+    "/"
+   ]
+  },
+  {
+   "at": 1954,
+   "del": 31,
+   "ins": [
+    "RemoteStartMatch"
+   ]
+  },
+  {
+   "at": 1987,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 2000,
+   "del": 110,
+   "ins": []
+  },
+  {
+   "at": 2139,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 2156,
+   "del": 0,
+   "ins": [
+    "\t\tEnd",
+    [
+     659,
+     665
+    ],
+    [
+     367,
+     371
+    ]
+   ]
+  },
+  {
+   "at": 2189,
+   "del": 5,
+   "ins": [
+    "Cancel"
+   ]
+  },
+  {
+   "at": 2195,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2199,
+   "del": 0,
+   "ins": [
+    [
+     748,
+     753
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/MultiplayerMatch.cs",
+     2243,
+     2250
+    ],
+    "LanSession",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimator.cs",
+     2066,
+     2076
+    ],
+    "_finish",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4928,
+     4939
+    ],
+    "End",
+    [
+     963,
+     973
+    ],
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 2482,
+   "del": 0,
+   "ins": [
+    "\t// The host left: on a LAN the room goes with it.\n"
+   ]
+  },
+  {
+   "at": 2533,
+   "del": 33,
+   "ins": []
+  }
+ ]
+}

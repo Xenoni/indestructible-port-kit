@@ -1,0 +1,107 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AutoSpriteBase.cs",
+ "base": "fb8cd8540952f428c63d739cb03db9a24f01c57c1a645a23753676c998c6c0eb",
+ "result": "5a5f113b6a6d53085b44499d97ba69d1cab760fbd358fc1a050c499b43edef6e",
+ "ops": [
+  {
+   "at": 398,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 431,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 464,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 497,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2164,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2169,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2648,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3321,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3575,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 4855,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 5284,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 5366,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 5404,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 6005,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UITextField.cs",
+ "base": "c94cffd3fc756ce2471e0a599693824f2aeb6fbf88cba18d84689a2a5689990b",
+ "result": "2e87f59bf341ec078847a904bccf9a74bf961238df56140014d7eefaf6c73258",
+ "ops": [
+  {
+   "at": 5272,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5655,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

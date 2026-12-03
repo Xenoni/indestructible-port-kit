@@ -1,0 +1,79 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GameConstants.cs",
+ "base": "5e173b4d92c23f732fe0e7f210a98d8d19daa960fc4581f808ebd53576cc0f85",
+ "result": "3cb41b2b00c2739ce8781cdce718c9fb36d44a09bb67bd33b0811d1b11d7b3ce",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Port: the keys of Glu's analytics, ads and push services are blanked. The services are gone and the\n// SDKs are stubbed out, so nothing used them.\n"
+   ]
+  },
+  {
+   "at": 22,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 39,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 87,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 121,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 156,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 173,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 191,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 217,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 234,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 252,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 257,
+   "del": 76,
+   "ins": []
+  }
+ ]
+}

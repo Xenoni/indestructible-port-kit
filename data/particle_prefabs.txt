@@ -1,0 +1,13 @@
+Assets/GameObject/blue_beam_hit.prefab
+Assets/GameObject/green_beam_hit.prefab
+Assets/GameObject/purple_beam_hit.prefab
+Assets/GameObject/red_beam_hit.prefab
+Assets/GameObject/SandDustEffect.prefab
+Assets/GameObject/SmokeHippieEffect.prefab
+Assets/GameObject/SnowDustEffect.prefab
+Assets/Resources/effects/BoostEffect.prefab
+Assets/Resources/effects/BurnEffect.prefab
+Assets/Resources/effects/FlashEffect.prefab
+Assets/Resources/effects/GraySmokeEffect.prefab
+Assets/Resources/effects/SmokeEffect.prefab
+Assets/Resources/effects/SparkEffect.prefab

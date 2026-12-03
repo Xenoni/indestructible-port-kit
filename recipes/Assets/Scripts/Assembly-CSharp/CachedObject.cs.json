@@ -1,0 +1,164 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CachedObject.cs",
+ "base": "0a7a78285257fe9420828f04e61f8e532431c8b35577c7d090ae325ea4fd916c",
+ "result": "4436c80cf11e39fd99024aa952ed582369db6c02ac220338483e844dfa9cd8db",
+ "ops": [
+  {
+   "at": 310,
+   "del": 0,
+   "ins": [
+    " readonly"
+   ]
+  },
+  {
+   "at": 319,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1061,
+     1067
+    ],
+    "_hasCreatedInstance;\n"
+   ]
+  },
+  {
+   "at": 390,
+   "del": 0,
+   "ins": [
+    "\t\tpublic void WarmUp",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1456,
+     1467
+    ],
+    "_hasCreatedInstance",
+    [
+     416,
+     422
+    ],
+    [
+     378,
+     382
+    ],
+    "CreateInstance",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/PushNotifications/Impl/PushNotifications_Cocoa.cs",
+     2064,
+     2076
+    ]
+   ]
+  },
+  {
+   "at": 405,
+   "del": 1,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 407,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 416,
+   "del": 0,
+   "ins": [
+    " ? CreateInstance() :",
+    [
+     454,
+     465
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/CKZGrenades.cs",
+     34,
+     40
+    ],
+    "CreateInstance("
+   ]
+  },
+  {
+   "at": 418,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 421,
+   "del": 1,
+   "ins": [
+    "\t\t\t"
+   ]
+  },
+  {
+   "at": 424,
+   "del": 1,
+   "ins": [
+    "instance"
+   ]
+  },
+  {
+   "at": 433,
+   "del": 2,
+   "ins": [
+    "\t\t\tinstance"
+   ]
+  },
+  {
+   "at": 443,
+   "del": 2,
+   "ins": [
+    "\t\t\t_hasCreatedInstance"
+   ]
+  },
+  {
+   "at": 446,
+   "del": 1,
+   "ins": [
+    "= true"
+   ]
+  },
+  {
+   "at": 448,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 455,
+   "del": 5,
+   "ins": [
+    "instance"
+   ]
+  },
+  {
+   "at": 695,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 727,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 738,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 816,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

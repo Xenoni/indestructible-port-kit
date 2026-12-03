@@ -1,0 +1,135 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/UnityBuildSystem/BuildInfo.cs",
+ "base": "ec04a00d73f2db318c061db702ac02ba69b0e003fe08bf1e2810da775d3d2c7b",
+ "result": "ddc540513b0b28a19d918a677366bd140d82e6091a72009d021ec42e5632249c",
+ "ops": [
+  {
+   "at": 297,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 300,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 305,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 307,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 309,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 313,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 319,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 335,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/HexPPrinter.cs",
+     915,
+     922
+    ],
+    "Append(\"com.glu.indesttm\")"
+   ]
+  },
+  {
+   "at": 337,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 339,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 342,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 347,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 349,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 351,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 355,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 361,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 377,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/HexPPrinter.cs",
+     915,
+     922
+    ],
+    "Append(\"3.0.1\")"
+   ]
+  },
+  {
+   "at": 379,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/LimitedTimeBundles.cs",
+ "base": "96a07c2a63402efc4c794c94b6f189ce2f8d695eed8882895f3f23b89e379c0b",
+ "result": "ca3e0e88f742c54e730b250506a58282af5eb4c25f6f8e9eb5f8c1f7b74c9bac",
+ "ops": [
+  {
+   "at": 85,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

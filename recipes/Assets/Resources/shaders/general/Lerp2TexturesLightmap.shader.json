@@ -1,0 +1,261 @@
+{
+ "path": "Assets/Resources/shaders/general/Lerp2TexturesLightmap.shader",
+ "base": "25fdf5a96b24d985f3adc957a02dde16f996c2c95be76bee3f61a7cfd9124d41",
+ "result": "e755ea3eed1f53812d1022b17a7b1a2e3b5e7d2b7b865c960eac27c3ae7fe0d5",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 16,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 44,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 49,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 60,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     89
+    ]
+   ]
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 71,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 76,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     98
+    ]
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\n\nfloat4 _MainTex_ST;\n"
+   ]
+  },
+  {
+   "at": 101,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 109,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "vertex : POSITION"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 1,
+   "ins": [
+    "\tfloat4 color : COLOR;\n\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 uv1 : TEXCOORD1;\n\tfloat4 uv2 : TEXCOORD2;\n"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat2 uv0 : TEXCOORD0;\n\tfloat2 uv1 : TEXCOORD1;\n\tfloat2 lightmapUV : TEXCOORD2;\n\tfloat lerpFactor : TEXCOORD3;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o = (v2f)0;\n\to.pos = UnityObjectToClipPos(v.vertex);\n\to.uv0 = ((v.uv0.xy * _MainTex_ST.xy) + _MainTex_ST.zw);\n\to.uv1 = ((v.uv1.xy * _MainTex_ST.xy) + _MainTex_ST.zw);\n\to.lightmapUV = ((v.uv2.xy * _GluLightmapST.xy) + _GluLightmapST.zw);\n\to.lerpFactor = v.color.w;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = (lerp(tex2D(_MainTex"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 5,
+   "ins": [
+    "i.uv0"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 10,
+   "ins": [
+    ","
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "uv1), i.lerpFactor) * tex2D(_GluLightmap, i.lightmapUV).x"
+   ]
+  },
+  {
+   "at": 157,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 175,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

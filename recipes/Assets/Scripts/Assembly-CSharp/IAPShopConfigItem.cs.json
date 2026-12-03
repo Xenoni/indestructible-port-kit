@@ -1,0 +1,174 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/IAPShopConfigItem.cs",
+ "base": "2bc4ea53a5a6ccc4272bbae2ae8d09a23e0d6e1b4ca34afb7190ff3a83475f4e",
+ "result": "fb8da3fd91e2893b5cf744b2f9031061fd0f8c063c2a793608f0ce6bed23b2bf",
+ "ops": [
+  {
+   "at": 124,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     288,
+     296
+    ],
+    [
+     137,
+     144
+    ]
+   ]
+  },
+  {
+   "at": 137,
+   "del": 0,
+   "ins": [
+    "string defaultPrice_Xml",
+    [
+     198,
+     204
+    ],
+    " { return defaultPrice.HasValue ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(defaultPrice.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { ",
+    [
+     694,
+     698
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 139,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    ": (decimal?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToDecimal(value)"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 143,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 163,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     288,
+     296
+    ],
+    [
+     176,
+     183
+    ]
+   ]
+  },
+  {
+   "at": 176,
+   "del": 0,
+   "ins": [
+    "string defaultIsOnSale_Xml",
+    [
+     198,
+     204
+    ],
+    " { ",
+    [
+     1221,
+     1227
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(defaultIsOnSale.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { ",
+    [
+     755,
+     759
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 179,
+   "del": 1,
+   "ins": [
+    ": (bool?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToBoolean(value)"
+   ]
+  },
+  {
+   "at": 181,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 182,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

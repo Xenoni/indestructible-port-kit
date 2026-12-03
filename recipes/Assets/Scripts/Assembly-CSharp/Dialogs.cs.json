@@ -1,0 +1,153 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Dialogs.cs",
+ "base": "61a61542f8cb6f16f5fc96ef2f56e9cb0e89b3bb8da88a3bb3875b626d295e87",
+ "result": "36848344cf742185a14930c13f77a546e94cee2c4d41e7e42a2c33433a54133e",
+ "ops": [
+  {
+   "at": 540,
+   "del": 1,
+   "ins": [
+    "// Port: the shop used to need a connection"
+   ]
+  },
+  {
+   "at": 543,
+   "del": 3,
+   "ins": [
+    "otherwise"
+   ]
+  },
+  {
+   "at": 547,
+   "del": 2,
+   "ins": [
+    "IAPNoNetworkAvailable"
+   ]
+  },
+  {
+   "at": 550,
+   "del": 3,
+   "ins": [
+    "or NotEnoughCurrency"
+   ]
+  },
+  {
+   "at": 554,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 556,
+   "del": 1,
+   "ins": [
+    "// the free shop (Compat/CInAppPurchaseFree.cs) works offline."
+   ]
+  },
+  {
+   "at": 558,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 577,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 595,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 612,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 626,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 636,
+   "del": 43,
+   "ins": []
+  },
+  {
+   "at": 3741,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 3743,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  },
+  {
+   "at": 3895,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 3897,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  },
+  {
+   "at": 5796,
+   "del": 0,
+   "ins": [
+    [
+     91,
+     98
+    ],
+    "DisplaySettings(System.Action onClosed",
+    [
+     32,
+     51
+    ],
+    "DialogDisplay",
+    [
+     52,
+     75
+    ],
+    "DialogDisplaySettings",
+    [
+     465,
+     474
+    ],
+    "DialogDisplaySettings",
+    [
+     "Assets/Scripts/Assembly-CSharp/BundleItemStandard.cs",
+     484,
+     492
+    ],
+    "OnClosed = onClosed",
+    [
+     749,
+     769
+    ]
+   ]
+  }
+ ]
+}

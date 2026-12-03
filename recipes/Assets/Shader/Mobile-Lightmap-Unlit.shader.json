@@ -1,0 +1,347 @@
+{
+ "path": "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+ "base": "230d82774ecd2be340afc88e9c0ad4e97685cfddb28d4b6a0f449847adee85ce",
+ "result": "1ca34934f7628250b40dbc70ba3b76ce71fce523ae2bf3126e526fc0b987829a",
+ "ops": [
+  {
+   "at": 46,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 51,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 77,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     86
+    ]
+   ]
+  },
+  {
+   "at": 81,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 100,
+   "del": 2,
+   "ins": [
+    "\nCGPROGRAM\n#pragma"
+   ]
+  },
+  {
+   "at": 103,
+   "del": 1,
+   "ins": [
+    "vertex vert\n#pragma fragment frag",
+    [
+     "Assets/Resources/shaders/CellTexture.shader",
+     87,
+     95
+    ],
+    "#include \"UnityCG.cginc\"\n\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\nsampler2D "
+   ]
+  },
+  {
+   "at": 105,
+   "del": 1,
+   "ins": [
+    ";\nfloat4"
+   ]
+  },
+  {
+   "at": 107,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST;\n\nstruct"
+   ]
+  },
+  {
+   "at": 109,
+   "del": 5,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 123,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 128,
+   "del": 7,
+   "ins": [
+    ":"
+   ]
+  },
+  {
+   "at": 136,
+   "del": 7,
+   "ins": [
+    "POSITION;\n\tfloat4"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 0,
+   "ins": [
+    "uv0 : TEXCOORD0;\n\tfloat4 uv1 : TEXCOORD1;\n"
+   ]
+  },
+  {
+   "at": 145,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 149,
+   "del": 0,
+   "ins": [
+    "v2f\n"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 1,
+   "ins": [
+    "pos : SV_POSITION;\n\tfloat2 uv0 : TEXCOORD0;\n\tfloat2 uv1 : TEXCOORD1;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\to.pos = UnityObjectToClipPos(v."
+   ]
+  },
+  {
+   "at": 156,
+   "del": 2,
+   "ins": [
+    ");\n\to.uv0"
+   ]
+  },
+  {
+   "at": 159,
+   "del": 4,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 164,
+   "del": 53,
+   "ins": [
+    "v.uv0.xy"
+   ]
+  },
+  {
+   "at": 220,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.xy"
+   ]
+  },
+  {
+   "at": 222,
+   "del": 2,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 225,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.zw;\n\to.uv1"
+   ]
+  },
+  {
+   "at": 227,
+   "del": 1,
+   "ins": [
+    "= v.uv1.xy"
+   ]
+  },
+  {
+   "at": 231,
+   "del": 1,
+   "ins": [
+    "_GluLightmapST.xy"
+   ]
+  },
+  {
+   "at": 233,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 235,
+   "del": 0,
+   "ins": [
+    "_GluLightmapST.zw;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 237,
+   "del": 0,
+   "ins": [
+    "\nfloat4"
+   ]
+  },
+  {
+   "at": 238,
+   "del": 1,
+   "ins": [
+    "frag(v2f i) : SV_Target"
+   ]
+  },
+  {
+   "at": 240,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 245,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 248,
+   "del": 1,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 250,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 254,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 258,
+   "del": 21,
+   "ins": [
+    "tex2D(_MainTex"
+   ]
+  },
+  {
+   "at": 281,
+   "del": 43,
+   "ins": [
+    "i.uv0)"
+   ]
+  },
+  {
+   "at": 327,
+   "del": 1,
+   "ins": [
+    "tex2D(_GluLightmap,"
+   ]
+  },
+  {
+   "at": 329,
+   "del": 18,
+   "ins": [
+    "i.uv1)"
+   ]
+  },
+  {
+   "at": 350,
+   "del": 1,
+   "ins": [
+    "2.0;\n\tcol.a"
+   ]
+  },
+  {
+   "at": 352,
+   "del": 2,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 355,
+   "del": 1,
+   "ins": [
+    "1.0;\n\treturn"
+   ]
+  },
+  {
+   "at": 357,
+   "del": 8,
+   "ins": [
+    "col;\n"
+   ]
+  },
+  {
+   "at": 367,
+   "del": 0,
+   "ins": [
+    "ENDCG\n"
+   ]
+  },
+  {
+   "at": 373,
+   "del": 0,
+   "ins": [
+    "\n"
+   ]
+  }
+ ]
+}

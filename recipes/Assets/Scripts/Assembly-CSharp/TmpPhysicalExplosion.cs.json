@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/TmpPhysicalExplosion.cs",
+ "base": "7a3a4fe794da4f70d11b477fe3106d309ee14b78fc36c1fb818d0cb2e1a74b8e",
+ "result": "3526825810ee77bcf1d6128775603ea1a75fa3d397d1c25567d2e1f4671be0bc",
+ "ops": [
+  {
+   "at": 144,
+   "del": 3,
+   "ins": [
+    "childCount"
+   ]
+  },
+  {
+   "at": 419,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 483,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 620,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

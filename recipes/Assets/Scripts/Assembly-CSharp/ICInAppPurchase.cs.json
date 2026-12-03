@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ICInAppPurchase.cs",
+ "base": "2f6488f5ad28bdafd2208b951d58434ae634d7f9b1cddfee558e79026194e0e7",
+ "result": "cdd68cf7761a47a1cc333b73b0dceea1ebe7ef7ffa76a364c7aa60685f486e00",
+ "ops": [
+  {
+   "at": 386,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Port: StoreKit is gone; every product is free (Compat/CInAppPurchaseFree.cs).\n"
+   ]
+  },
+  {
+   "at": 393,
+   "del": 1,
+   "ins": [
+    "CInAppPurchaseFree"
+   ]
+  }
+ ]
+}

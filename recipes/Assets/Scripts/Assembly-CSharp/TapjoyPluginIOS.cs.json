@@ -1,0 +1,1141 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/TapjoyPluginIOS.cs",
+ "base": "b6a99427e226eb908e1bd8e793de685f7125b83f0901b4524ea277539f479b24",
+ "result": "6ac16a235549efafe15d8c41fb3048ecec5ad50d1cefb45d3c70ff4039d1e266",
+ "ops": [
+  {
+   "at": 37,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 40,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 44,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 50,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 61,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 63,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 65,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 68,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 72,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 78,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 94,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 96,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 98,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 101,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 105,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 111,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 129,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 131,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 134,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 138,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 144,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 155,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 157,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 159,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 162,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 166,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 172,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 183,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 185,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 187,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 190,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 194,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 200,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 211,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 213,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 215,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 218,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 222,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 229,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 236,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 238,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 240,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 243,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 247,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 253,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 269,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 271,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 273,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 276,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 280,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 287,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 294,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 296,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 298,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 301,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 305,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 311,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 322,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 324,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 326,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 329,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 333,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 339,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 350,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 352,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 354,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 357,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 361,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 368,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 375,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 377,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 379,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 382,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 386,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 393,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 400,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 402,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 404,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 407,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 411,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 417,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 428,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 430,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 432,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 435,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 439,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 446,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 453,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 455,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 457,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 460,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 464,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 471,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 478,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 480,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 482,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 485,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 489,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 496,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 503,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 505,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 507,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 510,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 514,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 520,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 531,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 533,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 535,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 538,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 542,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 548,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 559,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 561,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 563,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 566,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 570,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 577,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 584,
+   "del": 0,
+   "ins": [
+    [
+     1456,
+     1463
+    ],
+    "default(int)"
+   ]
+  },
+  {
+   "at": 586,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 588,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 591,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 595,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 602,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 609,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 611,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 613,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 616,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 620,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 627,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 634,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 636,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 638,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 641,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 645,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 652,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 659,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 661,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 663,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 666,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 670,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 676,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 687,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 689,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 691,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 694,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 698,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 704,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 715,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 717,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 719,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 722,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 726,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 732,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 743,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 745,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 747,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 750,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 754,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 760,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 776,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 778,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 780,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 783,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 787,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 793,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 804,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 806,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  },
+  {
+   "at": 808,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 811,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 815,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 821,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 847,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 849,
+   "del": 0,
+   "ins": [
+    [
+     1703,
+     1709
+    ]
+   ]
+  }
+ ]
+}

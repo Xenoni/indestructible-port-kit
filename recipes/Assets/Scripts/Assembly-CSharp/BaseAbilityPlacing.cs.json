@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/BaseAbilityPlacing.cs",
+ "base": "70f9796f9a4e5903c909f204dcb383a7a2d8f99d26ead8866ca0770990a34efe",
+ "result": "61a2444ed29c6ffc18755f21803298783d3acc40f908efccc353c922325b8745",
+ "ops": [
+  {
+   "at": 1023,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

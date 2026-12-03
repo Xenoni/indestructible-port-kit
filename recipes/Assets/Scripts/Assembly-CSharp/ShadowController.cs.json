@@ -1,0 +1,89 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+ "base": "88d00dad4b2353d6d9b1d8918305583f1984fc13cf3f81cd5f383fa507f50b41",
+ "result": "2289d4278070c6cbd9cead89cf41ac2118867b2e40549308b5f0af7a85fffcd6",
+ "ops": [
+  {
+   "at": 53,
+   "del": 0,
+   "ins": [
+    "\n\t// Port: the maps ask for 512 x 512, sized for 2012 phones. Raised to at least this on the longest side\n\t// (same area, sharper edges); every other value below is derived from shadowMapSize.",
+    [
+     "Assets/Scripts/Assembly-CSharp/BitConverter32.cs",
+     158,
+     166
+    ],
+    "MinShadowMapSize = 1024f;\n"
+   ]
+  },
+  {
+   "at": 296,
+   "del": 0,
+   "ins": [
+    "\t\tfloat longest",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3634,
+     3641
+    ],
+    [
+     1472,
+     1481
+    ],
+    [
+     647,
+     653
+    ],
+    "longest",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2393,
+     2401
+    ],
+    "longest < MinShadowMapSize",
+    [
+     661,
+     667
+    ],
+    "shadowMapSize",
+    [
+     965,
+     969
+    ],
+    "MinShadowMapSize / longest",
+    [
+     258,
+     263
+    ]
+   ]
+  },
+  {
+   "at": 392,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/GameplayObjectIndicator.cs",
+     322,
+     328
+    ]
+   ]
+  },
+  {
+   "at": 1257,
+   "del": 0,
+   "ins": [
+    "\t\t// No shadow outside the shadow map: with Repeat (the default), shadows near one edge reappear on the opposite one.",
+    [
+     1244,
+     1248
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/UITile.cs",
+     420,
+     426
+    ],
+    "Clamp;\n"
+   ]
+  }
+ ]
+}

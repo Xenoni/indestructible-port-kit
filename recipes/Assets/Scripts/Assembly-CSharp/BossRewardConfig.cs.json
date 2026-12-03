@@ -1,0 +1,130 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/BossRewardConfig.cs",
+ "base": "07cb51e946b7750ea81bc753c69d68c98eabd3f4bc0a6f94c36bbcefca15d46d",
+ "result": "cd73d032ea8509eebbcdb366ada662cbc2454acc756c89d21bf450054d1ea5b7",
+ "ops": [
+  {
+   "at": 20,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 38,
+   "del": 0,
+   "ins": [
+    [
+     18,
+     31
+    ],
+    "string MoneySoft_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return MoneySoft.HasValue ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(MoneySoft.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { MoneySoft = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     299
+    ],
+    [
+     54,
+     58
+    ]
+   ]
+  },
+  {
+   "at": 51,
+   "del": 0,
+   "ins": [
+    "string Experience_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return Experience.HasValue ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(Experience.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { Experience = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 53,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 56,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 57,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

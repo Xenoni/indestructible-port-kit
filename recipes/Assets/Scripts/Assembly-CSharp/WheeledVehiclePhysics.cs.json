@@ -1,0 +1,190 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/WheeledVehiclePhysics.cs",
+ "base": "616a6b2cf7ab62232c0f3514812305da6476cc15476f4d7da295147926ed9d52",
+ "result": "e446c93333ddb6dd32d25f399ab5dbce403dc224d8eb126c6fa993bbf8e7fbe4",
+ "ops": [
+  {
+   "at": 73,
+   "del": 0,
+   "ins": [
+    "\n\t// Unity 6 (PhysX 4): with the game's 0.05 s fixed timestep the wheels jitter unless their simulation is substepped.",
+    [
+     17,
+     25
+    ],
+    "SubstepSpeedThreshold",
+    [
+     "Assets/Scripts/Assembly-CSharp/Transmission4WD.cs",
+     50,
+     62
+    ],
+    "int SubstepsBelowThreshold",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+     2015,
+     2021
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     91,
+     99
+    ],
+    "SubstepsAboveThreshold",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+     2015,
+     2021
+    ]
+   ]
+  },
+  {
+   "at": 168,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     7727,
+     7733
+    ],
+    "_substepsPending",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4019,
+     4029
+    ],
+    "override bool isOnGround",
+    [
+     206,
+     220
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NativeUtils.cs",
+     127,
+     134
+    ],
+    [
+     193,
+     199
+    ]
+   ]
+  },
+  {
+   "at": 637,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Unity 3.5 didn't have these parameters; in Unity 6 the mirrored wheel must carry the same ones.",
+    [
+     459,
+     463
+    ],
+    "center",
+    [
+     399,
+     404
+    ],
+    "center;\n\t\t\t",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIListItem.cs",
+     2432,
+     2438
+    ],
+    [
+     479,
+     483
+    ],
+    "center",
+    [
+     484,
+     489
+    ],
+    "wheelCollider2",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIListItem.cs",
+     2468,
+     2476
+    ],
+    "\t\t\twheelCollider2.forceAppPointDistance",
+    [
+     399,
+     404
+    ],
+    "forceAppPointDistance",
+    [
+     563,
+     568
+    ],
+    "wheelDampingRate",
+    [
+     399,
+     404
+    ],
+    "wheelDampingRate;\n"
+   ]
+  },
+  {
+   "at": 704,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     6966,
+     6979
+    ],
+    "_substepsPending",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     11291,
+     11301
+    ]
+   ]
+  },
+  {
+   "at": 716,
+   "del": 0,
+   "ins": [
+    "\t\t// In Awake the PhysX vehicle doesn't exist yet and Unity ignores the configuration: it's applied on the first step.",
+    [
+     715,
+     720
+    ],
+    "_substepsPending",
+    [
+     1281,
+     1285
+    ],
+    "_wheelsPhysicsInfo",
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     996,
+     1008
+    ],
+    "_substepsPending",
+    [
+     1007,
+     1014
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SteeringControl.cs",
+     576,
+     583
+    ],
+    "ConfigureVehicleSubsteps(SubstepSpeedThreshold, SubstepsBelowThreshold, SubstepsAboveThreshold",
+    [
+     1600,
+     1606
+    ]
+   ]
+  },
+  {
+   "at": 1804,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Port: re-enabling the wheels rebuilds the PhysX vehicle with the default substeps, so the substeps\n\t\t\t// are configured again. Remote vehicles go through here every time they come on screen; without it\n\t\t\t// their wheels jittered and the copies on other players' screens shook (most of all the Thermodon).\n\t\t\t_substepsPending",
+    [
+     832,
+     838
+    ]
+   ]
+  }
+ ]
+}

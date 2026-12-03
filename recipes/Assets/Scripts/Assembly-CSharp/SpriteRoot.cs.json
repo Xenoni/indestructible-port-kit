@@ -1,0 +1,171 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+ "base": "757a4c19bc3906d4dd8d79f21926192c421963c70460a5fbb6c6b01259c83d42",
+ "result": "a5e6f1a7ab35c21d11dadf84b359881cc8755681b9818bdcec0d2d691b3efa50",
+ "ops": [
+  {
+   "at": 2349,
+   "del": 3,
+   "ins": [
+    "LegacyUtil"
+   ]
+  },
+  {
+   "at": 2553,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  },
+  {
+   "at": 3057,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 3065,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 3214,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 3456,
+   "del": 3,
+   "ins": [
+    "LegacyUtil"
+   ]
+  },
+  {
+   "at": 8407,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8419,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8433,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8453,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8497,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8512,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8572,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 8587,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 9194,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 9214,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

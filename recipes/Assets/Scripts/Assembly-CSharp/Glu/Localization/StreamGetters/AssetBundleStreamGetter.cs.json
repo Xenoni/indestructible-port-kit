@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Localization/StreamGetters/AssetBundleStreamGetter.cs",
+ "base": "d658ebf69ec04502834c676157aca92c035ab6c8f3afbfdcc1db31cefa5a72e3",
+ "result": "88858985e209573cbff560312eedcd33ba8e35163e442562530fc29373473be7",
+ "ops": [
+  {
+   "at": 195,
+   "del": 1,
+   "ins": [
+    "LoadAsset"
+   ]
+  }
+ ]
+}

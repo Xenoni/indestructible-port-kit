@@ -1,0 +1,42 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SuperSpriteAnimElement.cs",
+ "base": "459c00fb3fe02fcd5029341aea614b1ec0ef91e273c3bd04c9e8fc111716af95",
+ "result": "6df93e3c3710909879a5c07d947b904b73bc762d6021444fa9e5dd7e621d7d84",
+ "ops": [
+  {
+   "at": 101,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 120,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 125,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 272,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 277,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  }
+ ]
+}

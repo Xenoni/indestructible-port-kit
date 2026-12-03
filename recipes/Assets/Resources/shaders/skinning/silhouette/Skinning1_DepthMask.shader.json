@@ -1,0 +1,262 @@
+{
+ "path": "Assets/Resources/shaders/skinning/silhouette/Skinning1_DepthMask.shader",
+ "base": "8888e7d83ea3a9f68a443067b99d2bb9afbfab69e0c6885e82a184e44fcf098c",
+ "result": "4e0d6b46b9c9bd0727c7d6a5fb313b1e6ffc14c174b0c3971d44f4e938735992",
+ "ops": [
+  {
+   "at": 14,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 19,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 30,
+   "del": 1,
+   "ins": [
+    "QUEUE"
+   ]
+  },
+  {
+   "at": 32,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 34,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 36,
+   "del": 1,
+   "ins": [
+    "Overlay+1001"
+   ]
+  },
+  {
+   "at": 41,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 44,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 46,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     82,
+     92
+    ],
+    "Overlay+1001",
+    [
+     "Assets/Resources/shaders/UnlitTransparent.shader",
+     114,
+     124
+    ],
+    "Cull Front\n  ColorMask 0\n"
+   ]
+  },
+  {
+   "at": 52,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 56,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 65,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 68,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\n\nfloat4x4 _BoneToWorld0"
+   ]
+  },
+  {
+   "at": 71,
+   "del": 1,
+   "ins": [
+    "float4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\n\n"
+   ]
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 76,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 79,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 85,
+   "del": 1,
+   "ins": [
+    "\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 92,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 94,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 96,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 116,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 118,
+   "del": 1,
+   "ins": [
+    "v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld1, _BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\to"
+   ]
+  },
+  {
+   "at": 123,
+   "del": 1,
+   "ins": [
+    "pos = mul(UNITY_MATRIX_VP, mul(boneToWorldMatrices[int(v.uv1.x)], v.vertex)"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    "#if defined(UNITY_REVERSED_Z)\n\t"
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": [
+    "pos.z"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 3,
+   "ins": [
+    "0.0"
+   ]
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": [
+    "#else\n\to.pos.z = o.pos.w;\n#endif\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = float4(0.0, 0.0, 0.0, 0.0);\n\treturn col;\n}\n"
+   ]
+  },
+  {
+   "at": 145,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 149,
+   "del": 0,
+   "ins": [
+    "\n}\n"
+   ]
+  }
+ ]
+}

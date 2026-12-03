@@ -1,0 +1,25 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DC_KillVehiclesByMass.cs",
+ "base": "a743946b21ded977657d213e9d65fbe8c683b8d5e0de5f9ae94821724472fbd1",
+ "result": "b7559538420ed388f2214f559cee864557bfa93e30b388e5256d661e7bb99062",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "using UnityEngine;\n"
+   ]
+  },
+  {
+   "at": 418,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  }
+ ]
+}

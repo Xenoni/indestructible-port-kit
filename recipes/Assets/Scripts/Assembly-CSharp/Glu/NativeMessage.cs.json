@@ -1,0 +1,131 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/NativeMessage.cs",
+ "base": "e7afd40d604fbf58ad8ee03a724e087244b98ca377ce2d8a24b80a707bccb418",
+ "result": "71080f067e5b6328f3746a6429f81ce6d6d03909b6da256461e1b205c8dad50e",
+ "ops": [
+  {
+   "at": 389,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 392,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 397,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 399,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 401,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 405,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 411,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 455,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 457,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 459,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 462,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 467,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 469,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 471,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 475,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 481,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 509,
+   "del": 0,
+   "ins": [
+    [
+     286,
+     293
+    ],
+    "default(int)"
+   ]
+  },
+  {
+   "at": 511,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  }
+ ]
+}

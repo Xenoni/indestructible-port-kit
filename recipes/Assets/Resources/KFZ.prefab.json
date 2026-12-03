@@ -1,0 +1,209 @@
+{
+ "path": "Assets/Resources/KFZ.prefab",
+ "base": "8ed0369280221a8e4e22093b0180f804eaf3c817a8ef9e7d3875363fffe36193",
+ "result": "b6b17afe38edbc363de8c7c07669340e9a024dff0b1a4997530961cf69060eba",
+ "ops": [
+  {
+   "at": 5557,
+   "del": 1,
+   "ins": [
+    "75799"
+   ]
+  },
+  {
+   "at": 5563,
+   "del": 1,
+   "ins": [
+    "6786"
+   ]
+  },
+  {
+   "at": 5569,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 5575,
+   "del": 1,
+   "ins": [
+    "38"
+   ]
+  },
+  {
+   "at": 5577,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.4\n  m_WheelDampingRate",
+    [
+     364,
+     368
+    ]
+   ]
+  },
+  {
+   "at": 5582,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 5585,
+   "del": 1,
+   "ins": [
+    "0.4"
+   ]
+  },
+  {
+   "at": 5588,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 5591,
+   "del": 1,
+   "ins": [
+    "0.98"
+   ]
+  },
+  {
+   "at": 5594,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 5597,
+   "del": 1,
+   "ins": [
+    "0.8"
+   ]
+  },
+  {
+   "at": 5600,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 5603,
+   "del": 1,
+   "ins": [
+    "0.98"
+   ]
+  },
+  {
+   "at": 5606,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 5616,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3027,
+     3031
+    ],
+    "    m_ExtremumValue: 0.696\n    m_AsymptoteSlip",
+    [
+     7222,
+     7226
+    ],
+    "    m_AsymptoteValue: 0.348\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 5621,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 15447,
+   "del": 1,
+   "ins": [
+    "75799"
+   ]
+  },
+  {
+   "at": 15453,
+   "del": 1,
+   "ins": [
+    "6786"
+   ]
+  },
+  {
+   "at": 15459,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 15465,
+   "del": 1,
+   "ins": [
+    "38"
+   ]
+  },
+  {
+   "at": 15467,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.4\n  m_WheelDampingRate",
+    [
+     364,
+     368
+    ]
+   ]
+  },
+  {
+   "at": 15472,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 1.2\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 15477,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 15506,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3027,
+     3031
+    ],
+    "    m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     7222,
+     7226
+    ],
+    "    m_AsymptoteValue",
+    [
+     4132,
+     4137
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 15511,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

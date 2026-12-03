@@ -1,0 +1,24 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/MusicController.cs",
+ "base": "247a03bc17d41024d16e47a06a671ab401411d7d9e9a45575ed9c81cdf1da684",
+ "result": "fcaef6cc555cc607dd6303b7f4e2cdd8cef7bfcc343016b0a40449b46ddc012b",
+ "ops": [
+  {
+   "at": 170,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Music: 2D as in Unity 3.5 (the scene's AudioSource ended up 3D and was barely audible).",
+    [
+     159,
+     163
+    ],
+    "spatialBlend",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9779,
+     9785
+    ]
+   ]
+  }
+ ]
+}

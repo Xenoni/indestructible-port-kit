@@ -1,0 +1,421 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+ "base": "021853b6dc08cd94882556792e7277e313231bc51a4d31c8482c6920e40eacd2",
+ "result": "8775b2755195269264592f27e8ffac831ffce4b9906d305cd0fdcf1f912bf308",
+ "ops": [
+  {
+   "at": 2582,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2615,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2648,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4068,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 4096,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 4109,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 4148,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 4165,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5217,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5234,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5245,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5261,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5277,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5317,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5332,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5370,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5386,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5426,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5441,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5479,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5495,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5535,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5550,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5554,
+   "del": 0,
+   "ins": [
+    "// (API removed in modern Unity) "
+   ]
+  },
+  {
+   "at": 5600,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5616,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5656,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5671,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5731,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5745,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5753,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5787,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5923,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5945,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 5998,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 6020,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 6516,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 6943,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 7260,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 7671,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

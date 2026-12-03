@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/NotificationsQueue.cs",
+ "base": "99b1f5ae569747f898d2907283eae8fe9c59ed70a58ea18e07d88ec398167ae3",
+ "result": "95e304eda5c9895e79881c18d1ac4801359a5cef753a68fa633a6d9d3bddc125",
+ "ops": [
+  {
+   "at": 217,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 505,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

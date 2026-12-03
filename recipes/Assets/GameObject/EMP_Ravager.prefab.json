@@ -1,0 +1,14 @@
+{
+ "path": "Assets/GameObject/EMP_Ravager.prefab",
+ "base": "9cf05129522ae4b0fd732282a6222e180cef7fae56cadb2e16d0165b9656b72b",
+ "result": "0bfac775ff2f9d65886fea79ecdd08733ab13f4a5abd2d8de5eca78e897591e9",
+ "ops": [
+  {
+   "at": 7535,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/BootScene.cs",
+ "base": "bc6e0e89ad785526a722bfc8e79862001be4360c6da1a56ee85953aeef797cd2",
+ "result": "43f0b035efb177b46dab8ce33d346c8ca9c995e4e715cf2fc83781edf8c8064c",
+ "ops": [
+  {
+   "at": 414,
+   "del": 0,
+   "ins": [
+    "\t// Port: the splash art is 16:9 (359x200 units for a 200-unit-tall camera), so on wider phones it\n\t// left black bars at the sides with the art's grey border showing. Scale it to cover the screen,\n\t// a little past the edges so the border stays off screen.",
+    [
+     152,
+     158
+    ],
+    "FitSplashToScreen",
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraSettings.cs",
+     37,
+     46
+    ],
+    "camera",
+    [
+     456,
+     460
+    ],
+    "SplashCamera",
+    [
+     "Assets/Scripts/Assembly-CSharp/BossComparePanel.cs",
+     482,
+     491
+    ],
+    "SplashCamera",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameplayObjectIndicator.cs",
+     321,
+     328
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     321,
+     328
+    ],
+    "if (",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+     2236,
+     2242
+    ],
+    " || !camera.orthographic || SplashScreen",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3414,
+     3423
+    ],
+    "SplashScreen.width",
+    [
+     "Assets/Scripts/Assembly-CSharp/Buff.cs",
+     1266,
+     1275
+    ],
+    "SplashScreen.height",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIRoundAbilityUseHelper.cs",
+     103,
+     115
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9449,
+     9457
+    ],
+    "viewHeight = camera.orthographicSize",
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     528,
+     537
+    ],
+    "viewWidth = viewHeight * camera.aspect",
+    [
+     1353,
+     1358
+    ],
+    "scale",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3634,
+     3641
+    ],
+    "viewWidth / SplashScreen.width, viewHeight / SplashScreen.height) * 1.03f",
+    [
+     367,
+     373
+    ],
+    "scale",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIPageScrollList.cs",
+     6954,
+     6964
+    ],
+    "Transform splash = SplashScreen.transform;\n\t\t\tsplash",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     670,
+     679
+    ],
+    "splash",
+    [
+     "Assets/Scripts/Assembly-CSharp/UITextField.cs",
+     6743,
+     6750
+    ],
+    "scale, splash.localScale.y * scale, splash.localScale",
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+     10449,
+     10461
+    ]
+   ]
+  },
+  {
+   "at": 426,
+   "del": 0,
+   "ins": [
+    "\t\tFitSplashToScreen",
+    [
+     223,
+     227
+    ]
+   ]
+  },
+  {
+   "at": 535,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 544,
+   "del": 1,
+   "ins": [
+    " Offline mode: Glu's servers no longer exist; the data lives in Resources/BundlesData"
+   ]
+  },
+  {
+   "at": 546,
+   "del": 1,
+   "ins": [
+    "\n\t\tBootMeter"
+   ]
+  },
+  {
+   "at": 548,
+   "del": 9,
+   "ins": [
+    [
+     1327,
+     1332
+    ]
+   ]
+  },
+  {
+   "at": 560,
+   "del": 3,
+   "ins": [
+    "OnAssetBundlesLoaded"
+   ]
+  },
+  {
+   "at": 1161,
+   "del": 0,
+   "ins": [
+    [
+     246,
+     255
+    ],
+    "UpdateOnline",
+    [
+     159,
+     165
+    ]
+   ]
+  },
+  {
+   "at": 1241,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 1243,
+   "del": 1,
+   "ins": [
+    "LoadAdditive"
+   ]
+  }
+ ]
+}

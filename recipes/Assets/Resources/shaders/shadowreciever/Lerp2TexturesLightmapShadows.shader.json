@@ -1,0 +1,316 @@
+{
+ "path": "Assets/Resources/shaders/shadowreciever/Lerp2TexturesLightmapShadows.shader",
+ "base": "e09dbdc12a9b0b9584d86b6bc864c053610d0d6f64390345c43015874f195e04",
+ "result": "15582e656fc4da67db0eaed9e9018c5083d56bacdc154fe9952516df4c30dc73",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 16,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 44,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 49,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 60,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/shadowreciever/SilhouetteTextureLightmapShadows-QueG50.shader",
+     119,
+     134
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     80,
+     89
+    ]
+   ]
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 71,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 76,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/shadowreciever/SilhouetteTextureLightmapShadows-QueG50.shader",
+     119,
+     134
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     80,
+     98
+    ]
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\n\nfloat4x4 _ShadowMapMatrix;\nfloat4 _MainTex_ST;\nsampler2D _ShadowMap;\n"
+   ]
+  },
+  {
+   "at": 101,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 109,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 1,
+   "ins": [
+    "\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 color : COLOR;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat xlv_TEXCOORD4 : TEXCOORD0;\n\tfloat2 xlv_TEXCOORD3 : TEXCOORD1;\n\tfloat2 xlv_TEXCOORD1 : TEXCOORD2;\n\tfloat2 xlv_TEXCOORD2 : TEXCOORD3;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD4;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o = (v2f)0;\n\tfloat2 tmpvar_1;\n\tfloat2 tmpvar_2;\n\tfloat2 tmpvar_3;\n\tfloat tmpvar_4;\n\tfloat2 tmpvar_5;\n\ttmpvar_5 = ((((v.uv0.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\ttmpvar_1 = tmpvar_5;\n\tfloat2 tmpvar_6;\n\ttmpvar_6 = ((((v.color.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\ttmpvar_2 = tmpvar_6;\n\tfloat2 tmpvar_7;\n\ttmpvar_7 = (mul((mul(_ShadowMapMatrix"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 1,
+   "ins": [
+    "unity_ObjectToWorld)),"
+   ]
+  },
+  {
+   "at": 131,
+   "del": 1,
+   "ins": [
+    "v.vertex)).xy;\n\ttmpvar_3 = tmpvar_7;\n\tfloat tmpvar_8;\n\ttmpvar_8 = v.color.w;\n\ttmpvar_4 = tmpvar_8;\n\to.pos = (UnityObjectToClipPos(v.vertex));\n\to.xlv_TEXCOORD0 = tmpvar_1;\n\to.xlv_TEXCOORD2 = tmpvar_2;\n\to.xlv_TEXCOORD1 = ((((v.uv1.xy * _GluLightmapST.xy)) + _GluLightmapST.zw));\n\to.xlv_TEXCOORD3 = tmpvar_3;\n\to.xlv_TEXCOORD4 = tmpvar_4;\n\treturn"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 136,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 145,
+   "del": 0,
+   "ins": [
+    " (float4)0;\n\tcol = ((lerp(",
+    [
+     146,
+     151
+    ],
+    "i.xlv_TEXCOORD0),"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD2), ((float4)(i.xlv_TEXCOORD4))) * min(tex2D(_GluLightmap, i.xlv_TEXCOORD1).x, tex2D(_ShadowMap, i.xlv_TEXCOORD3).x))"
+   ]
+  },
+  {
+   "at": 157,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 175,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

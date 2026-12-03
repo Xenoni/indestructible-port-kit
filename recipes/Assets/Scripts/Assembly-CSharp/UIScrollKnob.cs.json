@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIScrollKnob.cs",
+ "base": "8312aad34f1e2edc2691379ee03155a2a994a0bef4c1caa5827663b8986a9fe5",
+ "result": "067bc8afd13bef7f2ccd10a839737e1e4ea18c2bbcf7a46e54ea0e23e00736d9",
+ "ops": [
+  {
+   "at": 739,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 769,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  }
+ ]
+}

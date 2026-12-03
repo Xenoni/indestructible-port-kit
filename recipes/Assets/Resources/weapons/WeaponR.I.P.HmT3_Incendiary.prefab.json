@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/weapons/WeaponR.I.P.HmT3_Incendiary.prefab",
+ "base": "5f5b277e51bcbee0f63cba5794e6e422049a9d25c33b28689a13acdf843a30b0",
+ "result": "00e9cff0564d09d7dae5b88ca1f3c25a96bafc2742b22854ec8e67c6f3a23cc1",
+ "ops": [
+  {
+   "at": 2447,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

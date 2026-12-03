@@ -1,0 +1,25 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SpriteMesh_Managed.cs",
+ "base": "8d8bad4e0b56aab0c60ad11997fcb2d822fcf1239c63c3bd4999f34b494f33ec",
+ "result": "ef9d4dfcf172504c58a722d4ab94aa77c9781e4ff50e84c93f779182d6b6d370",
+ "ops": [
+  {
+   "at": 372,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 1037,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  }
+ ]
+}

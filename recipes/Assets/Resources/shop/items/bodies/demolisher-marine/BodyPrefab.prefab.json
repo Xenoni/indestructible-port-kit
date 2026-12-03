@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/demolisher-marine/BodyPrefab.prefab",
+ "base": "0d53deeffe6759dade76057bd3d5c74e522e4cb8502b8fe9c4d8138d0d8fa785",
+ "result": "eee5491721190982b89475b28a3218e30d1871570bd85fa8f4480f6a04fa5859",
+ "ops": [
+  {
+   "at": 8091,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SuperSprite.cs",
+ "base": "6c8a23eea52624f6bd97407c332a96ba55898f679cfc7c81d8499e76a436e717",
+ "result": "b97ff92a7396ced9e9e8c13c44b4f3b11d919580d568f41fcda4e5891f097162",
+ "ops": [
+  {
+   "at": 1396,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIVirtualScreen.cs",
+ "base": "67a4e11ad4bc0c6377f44f4c102d4bebcf21b83936dfb23cb57aa4ac343b3fa3",
+ "result": "8f0ab2704606d8fcd18303c56cb17bca796d7c8d92b7c385a4f0beb3afa69185",
+ "ops": [
+  {
+   "at": 669,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 702,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 735,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1007,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 1012,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 1493,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AirStrike.cs",
+     482,
+     489
+    ]
+   ]
+  },
+  {
+   "at": 1516,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 1829,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 1978,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 1983,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2026,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2037,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2042,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2093,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2098,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2105,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2110,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2222,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2240,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2245,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 2402,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 2407,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  }
+ ]
+}

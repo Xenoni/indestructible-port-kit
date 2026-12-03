@@ -1,0 +1,572 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ParticleEffect.cs",
+ "base": "92b9b3f33c6602867731dff20b92677397a38823b3bc058c99ddd0ec546f2e04",
+ "result": "b20c8b2f858bf8f2d995d8bfeb3fcf5d17ffecb40f107dc7a35cc5d729db69b5",
+ "ops": [
+  {
+   "at": 44,
+   "del": 0,
+   "ins": [
+    "\t// Unity 6: the legacy ParticleEmitter doesn't exist; the emitters were converted to ParticleSystem.\n"
+   ]
+  },
+  {
+   "at": 47,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 405,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 462,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 476,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 529,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 545,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 593,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 607,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 635,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 649,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 725,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 747,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 775,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 797,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 874,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 888,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 939,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 953,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 1057,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 1079,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 1130,
+   "del": 3,
+   "ins": [
+    "EmitOne"
+   ]
+  },
+  {
+   "at": 1152,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 1335,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     916,
+     923
+    ],
+    "Range(ParticleSystem.MinMaxCurve c, out",
+    [
+     "Assets/Scripts/Assembly-CSharp/FloatConvert.cs",
+     133,
+     139
+    ],
+    "out ",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIScrollKnob.cs",
+     977,
+     986
+    ],
+    "if (c",
+    [
+     "Assets/Scripts/Assembly-CSharp/AnimatePosition.cs",
+     803,
+     809
+    ],
+    "ParticleSystemCurveMode.TwoConstants",
+    [
+     "Assets/Scripts/Assembly-CSharp/Player.cs",
+     11722,
+     11732
+    ],
+    "c.constantMin",
+    [
+     "Assets/Scripts/Assembly-CSharp/Player.cs",
+     11745,
+     11752
+    ],
+    "c.constantMax",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9293,
+     9304
+    ],
+    "c",
+    [
+     "Assets/Scripts/Assembly-CSharp/AnimatePosition.cs",
+     803,
+     809
+    ],
+    "ParticleSystemCurveMode.Constant",
+    [
+     "Assets/Scripts/Assembly-CSharp/Player.cs",
+     11722,
+     11732
+    ],
+    "(max = c.constant",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     10885,
+     10898
+    ],
+    "min",
+    [
+     1778,
+     1782
+    ],
+    "max = c.curveMultiplier",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     6259,
+     6274
+    ],
+    "EmitOne",
+    [
+     437,
+     462
+    ],
+    "if (_emitter",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5247,
+     5265
+    ],
+    "ParticleSystem.EmitParams emitParams = default(ParticleSystem.EmitParams",
+    [
+     203,
+     207
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/PackedSprite.cs",
+     1693,
+     1702
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/TmpPhysicalExplosion.cs",
+     482,
+     490
+    ],
+    "\t\temitParams.startSize",
+    [
+     "Assets/Scripts/Assembly-CSharp/SimpleSprite.cs",
+     889,
+     896
+    ],
+    "emitParams.startLifetime = lifetime;\n\t\temitParams.startColor",
+    [
+     "Assets/Scripts/Assembly-CSharp/DialogPlayerName.cs",
+     1056,
+     1065
+    ],
+    [
+     462,
+     466
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/CustomizeVehicleParameters.cs",
+     179,
+     190
+    ],
+    "private void EmitOne",
+    [
+     494,
+     529
+    ],
+    "if (_emitter",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5247,
+     5265
+    ],
+    "ParticleSystem.EmitParams emitParams = default(ParticleSystem.EmitParams",
+    [
+     203,
+     207
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/PackedSprite.cs",
+     1693,
+     1702
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/TmpPhysicalExplosion.cs",
+     482,
+     490
+    ],
+    "\t\temitParams.startSize",
+    [
+     "Assets/Scripts/Assembly-CSharp/SimpleSprite.cs",
+     889,
+     896
+    ],
+    "emitParams.startLifetime = lifetime;\n\t\temitParams.startColor",
+    [
+     "Assets/Scripts/Assembly-CSharp/DialogPlayerName.cs",
+     1056,
+     1065
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/PackedSprite.cs",
+     1780,
+     1789
+    ],
+    "emitParams.angularVelocity = angularVelocity",
+    [
+     632,
+     639
+    ],
+    "emitParams",
+    [
+     "Assets/Scripts/Assembly-CSharp/CustomizeVehicleParameters.cs",
+     179,
+     189
+    ]
+   ]
+  },
+  {
+   "at": 1354,
+   "del": 3,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilitiesFXDispatcher.cs",
+     913,
+     919
+    ]
+   ]
+  },
+  {
+   "at": 1360,
+   "del": 0,
+   "ins": [
+    [
+     1472,
+     1478
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+     6925,
+     6932
+    ],
+    "_emitter",
+    [
+     "Assets/Scripts/Assembly-CSharp/CRLoadingArea.cs",
+     196,
+     208
+    ],
+    ".EmissionModule emission = "
+   ]
+  },
+  {
+   "at": 1362,
+   "del": 1,
+   "ins": [
+    "emission;\n\t\t\temission.enabled"
+   ]
+  },
+  {
+   "at": 1369,
+   "del": 2,
+   "ins": [
+    "\t\t\tParticleSystem.MainModule main"
+   ]
+  },
+  {
+   "at": 1376,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  },
+  {
+   "at": 1379,
+   "del": 1,
+   "ins": [
+    "\t\t\tfloat max;\n\t\t\tRange(main.startSize, out _minSize",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIPackable.cs",
+     1607,
+     1615
+    ],
+    "\t\t\t"
+   ]
+  },
+  {
+   "at": 1384,
+   "del": 3,
+   "ins": [
+    "max"
+   ]
+  },
+  {
+   "at": 1393,
+   "del": 1,
+   "ins": [
+    "\t\t\tRange(main.startLifetime, out "
+   ]
+  },
+  {
+   "at": 1395,
+   "del": 0,
+   "ins": [
+    ","
+   ]
+  },
+  {
+   "at": 1396,
+   "del": 1,
+   "ins": [
+    "out"
+   ]
+  },
+  {
+   "at": 1398,
+   "del": 3,
+   "ins": [
+    "max)"
+   ]
+  },
+  {
+   "at": 1403,
+   "del": 1,
+   "ins": [
+    "\t\t\t"
+   ]
+  },
+  {
+   "at": 1408,
+   "del": 3,
+   "ins": [
+    "max"
+   ]
+  },
+  {
+   "at": 1417,
+   "del": 0,
+   "ins": [
+    "\t\t\tRange(emission.rateOverTime, out _minEmissionRate, out maxEmission",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2168,
+     2174
+    ],
+    "minRot",
+    [
+     1537,
+     1542
+    ],
+    "maxRot;\n\t\t\tRange(main.startRotation, out minRot, out maxRot",
+    [
+     612,
+     616
+    ],
+    [
+     1532,
+     1536
+    ],
+    "minRot",
+    [
+     1764,
+     1768
+    ],
+    "maxRot",
+    [
+     617,
+     623
+    ],
+    "// The legacy emitter velocities weren't kept in the conversion: neutral values.\n"
+   ]
+  },
+  {
+   "at": 1422,
+   "del": 1,
+   "ins": [
+    "Vector3"
+   ]
+  },
+  {
+   "at": 1424,
+   "del": 1,
+   "ins": [
+    "zero"
+   ]
+  },
+  {
+   "at": 1432,
+   "del": 1,
+   "ins": [
+    "Vector3"
+   ]
+  },
+  {
+   "at": 1434,
+   "del": 1,
+   "ins": [
+    "zero"
+   ]
+  },
+  {
+   "at": 1442,
+   "del": 3,
+   "ins": [
+    "0f"
+   ]
+  },
+  {
+   "at": 1448,
+   "del": 0,
+   "ins": [
+    "if (_minEmissionRate",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIRoundAbilityUseHelper.cs",
+     103,
+     114
+    ]
+   ]
+  },
+  {
+   "at": 1452,
+   "del": 3,
+   "ins": [
+    "1f"
+   ]
+  },
+  {
+   "at": 1457,
+   "del": 0,
+   "ins": [
+    [
+     1720,
+     1727
+    ],
+    "maxEmission < _minEmissionRate",
+    [
+     587,
+     593
+    ],
+    [
+     1474,
+     1478
+    ],
+    [
+     1468,
+     1472
+    ],
+    "}\n"
+   ]
+  },
+  {
+   "at": 1471,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 1519,
+   "del": 61,
+   "ins": []
+  }
+ ]
+}

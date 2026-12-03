@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/VisualFX.cs",
+ "base": "c4c095829b7ed0132e00734e6c69ebb0b885b1b053f0fc0f55500ec8d6354a7d",
+ "result": "4c8922e070fc4dca99a62302c989e2de9c59af3788b4fa41fb4a88f969d022cd",
+ "ops": [
+  {
+   "at": 1393,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  }
+ ]
+}

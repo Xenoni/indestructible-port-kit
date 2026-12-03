@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/zambezi-police/BodyPrefab.prefab",
+ "base": "981633f68bd50a30aada8ce19283e00d12e236c5ea21692580af41b26ce39d32",
+ "result": "11d0ca18ce44b484e06eaeb3f96bb33c1bb6723d7822dd2e5c6f6fc1ab922076",
+ "ops": [
+  {
+   "at": 3732,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

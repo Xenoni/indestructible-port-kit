@@ -1,0 +1,40 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UISlider.cs",
+ "base": "9e47e130c38b4be674a9a01f9d98bf438e922f192d571947050dd818b933c882",
+ "result": "b603e3dc4999033a49efb8f20ffea325157be4c10d525b6ab4076277c19528ce",
+ "ops": [
+  {
+   "at": 1967,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 2623,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 2631,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

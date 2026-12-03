@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/truck-blue/BodyPrefab.prefab",
+ "base": "1425f5036913adb2b6e237ecfed7854de8f3470912fea6e56e548d7101abbff1",
+ "result": "d72731d2c0c8fc4984eada2a74e1f36d3e91542e74ad72bbb3015e0520ccac09",
+ "ops": [
+  {
+   "at": 4595,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

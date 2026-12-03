@@ -1,0 +1,110 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AIMoveAndFireController.cs",
+ "base": "87935b07360cd92464a882b0bf08e359f03e17d945404046918350457366945e",
+ "result": "eaca68bda76fcc68bc3f9a6090e4a50b899d01a022fa26e7277635c0fc01857d",
+ "ops": [
+  {
+   "at": 233,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1272,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 1485,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1493,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1501,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1530,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1538,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1546,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1575,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1584,
+   "del": 0,
+   "ins": [
+    "UnityEngine.AI."
+   ]
+  },
+  {
+   "at": 1980,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy",
+    [
+     598,
+     603
+    ],
+    [
+     559,
+     564
+    ]
+   ]
+  },
+  {
+   "at": 3697,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  },
+  {
+   "at": 3699,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  }
+ ]
+}

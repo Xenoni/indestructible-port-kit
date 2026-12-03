@@ -1,0 +1,46 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/MultiplayerMatch.cs",
+ "base": "12121f27240b6a758ccec21c33432848bb9b91f730878b9a658f3dea4b10c5af",
+ "result": "394c339f7e6b01785188fa1184cb7f1f5b0652eb4eb19a37cb1c1046685ddd9f",
+ "ops": [
+  {
+   "at": 4999,
+   "del": 0,
+   "ins": [
+    "\t\t// Only regular loads (not additive ones like GameplayGUIScene): in an additive load the active scene is still another one.\n"
+   ]
+  },
+  {
+   "at": 5004,
+   "del": 0,
+   "ins": [
+    [
+     1840,
+     1844
+    ],
+    "level",
+    [
+     1482,
+     1486
+    ],
+    "UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex"
+   ]
+  },
+  {
+   "at": 5180,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 5206,
+   "del": 0,
+   "ins": [
+    "\t\t// Set after the yield: in Unity 6 our OnLevelWasLoaded can arrive after LoadingScene's\n\t\t// (which calls us here) in the SAME load, and with the flag already set we would destroy ourselves on reaching the map.",
+    [
+     5179,
+     5188
+    ]
+   ]
+  }
+ ]
+}

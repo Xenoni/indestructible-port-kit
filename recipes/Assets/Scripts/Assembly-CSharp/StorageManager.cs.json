@@ -1,0 +1,259 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/StorageManager.cs",
+ "base": "1d3b0a595323efcc9203f03cd9254a9972b9de9dd54866ddf4b90f8a0af23567",
+ "result": "625d9fdf88ea8f0d24650d5bb9b28822b649050b92acf453546eff74453bdbe5",
+ "ops": [
+  {
+   "at": 253,
+   "del": 36,
+   "ins": []
+  },
+  {
+   "at": 374,
+   "del": 1,
+   "ins": [
+    "WriteCheckFile(pathName,"
+   ]
+  },
+  {
+   "at": 376,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 388,
+   "del": 52,
+   "ins": []
+  },
+  {
+   "at": 479,
+   "del": 0,
+   "ins": [
+    [
+     112,
+     117
+    ],
+    "// Port: Glu kept each file's hash in the iOS keychain through a native plugin that no longer\n\t// exists, so every write failed ",
+    [
+     424,
+     435
+    ],
+    " and nothing was ever saved.\n\t// The hash now lives next to the file in \"<file>.check\", which the readers already fall back to.",
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     915,
+     923
+    ],
+    "WriteCheckFile",
+    [
+     232,
+     238
+    ],
+    [
+     243,
+     247
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/PlayHavenManager.cs",
+     4185,
+     4192
+    ],
+    "string checkPath",
+    [
+     257,
+     273
+    ],
+    "checkTemp = checkPath",
+    [
+     261,
+     266
+    ],
+    [
+     285,
+     290
+    ],
+    "File.WriteAllBytes(checkTemp, hash",
+    [
+     "Assets/Scripts/Assembly-CSharp/StartScene.cs",
+     94,
+     105
+    ],
+    "checkPath",
+    [
+     449,
+     460
+    ],
+    "checkPath",
+    [
+     461,
+     472
+    ],
+    "checkTemp, checkPath",
+    [
+     1903,
+     1915
+    ],
+    "string GetSafeData",
+    [
+     "Assets/Scripts/Assembly-CSharp/CStringUtils.cs",
+     906,
+     916
+    ],
+    "IntPtr data = ",
+    [
+     663,
+     667
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9635,
+     9641
+    ],
+    "data",
+    [
+     792,
+     796
+    ],
+    "IntPtr.Zero",
+    [
+     "Assets/Scripts/Assembly-CSharp/CampaignLinePanel.cs",
+     313,
+     323
+    ],
+    [
+     659,
+     663
+    ],
+    [
+     328,
+     332
+    ]
+   ]
+  },
+  {
+   "at": 659,
+   "del": 5,
+   "ins": [
+    "GetSafeData"
+   ]
+  },
+  {
+   "at": 667,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1131,
+   "del": 1,
+   "ins": [
+    "WriteCheckFile(pathName,"
+   ]
+  },
+  {
+   "at": 1133,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 1145,
+   "del": 52,
+   "ins": []
+  },
+  {
+   "at": 1493,
+   "del": 5,
+   "ins": [
+    "GetSafeData"
+   ]
+  },
+  {
+   "at": 1501,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2297,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 2300,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 2304,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2310,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2321,
+   "del": 0,
+   "ins": [
+    [
+     845,
+     852
+    ],
+    "default(IntPtr)"
+   ]
+  },
+  {
+   "at": 2323,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 2325,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 2328,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 2332,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2338,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2354,
+   "del": 0,
+   "ins": [
+    [
+     845,
+     852
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 2356,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/demolisher-nurse/BodyPrefab.prefab",
+ "base": "f78a55da2b4eb4f74ae669e72a8299356ad0c881e399b2001c252dc837274721",
+ "result": "45f11f6b674f8abf470a94ed8944308edfa48c28af802141a005536fa7e0ddbb",
+ "ops": [
+  {
+   "at": 2426,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

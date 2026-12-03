@@ -1,0 +1,604 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/PushNotifications/Impl/PushNotifications_Cocoa.cs",
+ "base": "28a0c2dec212969eccaeeddc3422d3da49df6aa6e441eefef4e12412ca0a28e2",
+ "result": "d6382c6f4cdd3f6dea1a6c82278d51b63dbbcd7c29e1e088410d2ba817252492",
+ "ops": [
+  {
+   "at": 21,
+   "del": 37,
+   "ins": []
+  },
+  {
+   "at": 67,
+   "del": 14,
+   "ins": []
+  },
+  {
+   "at": 92,
+   "del": 0,
+   "ins": [
+    "\t// No-op version: the 2013 iOS notifications (UnityEngine.LocalNotification/RemoteNotification,\n\t// Urban Airship and Glu's server) no longer exist. It keeps the interface so the rest of the game compiles.\n"
+   ]
+  },
+  {
+   "at": 111,
+   "del": 1,
+   "ins": [
+    "LocalNotification_Stub"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    "public"
+   ]
+  },
+  {
+   "at": 123,
+   "del": 1,
+   "ins": [
+    "DateTime"
+   ]
+  },
+  {
+   "at": 125,
+   "del": 1,
+   "ins": [
+    "fireDate { get"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 0,
+   "ins": [
+    " set; }"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": [
+    "string"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 3,
+   "ins": [
+    "timeZone "
+   ]
+  },
+  {
+   "at": 138,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 141,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 148,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 156,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 184,
+   "del": 3,
+   "ins": [
+    "alertBody "
+   ]
+  },
+  {
+   "at": 188,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 191,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 198,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 202,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 206,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 234,
+   "del": 3,
+   "ins": [
+    "alertAction "
+   ]
+  },
+  {
+   "at": 238,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 241,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 248,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 252,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 256,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 282,
+   "del": 1,
+   "ins": [
+    "bool"
+   ]
+  },
+  {
+   "at": 284,
+   "del": 3,
+   "ins": [
+    "hasAction "
+   ]
+  },
+  {
+   "at": 288,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 291,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 298,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 302,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 306,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 332,
+   "del": 1,
+   "ins": [
+    "string"
+   ]
+  },
+  {
+   "at": 334,
+   "del": 3,
+   "ins": [
+    "alertLaunchImage "
+   ]
+  },
+  {
+   "at": 338,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 341,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 348,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 352,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 356,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 382,
+   "del": 1,
+   "ins": [
+    "int"
+   ]
+  },
+  {
+   "at": 384,
+   "del": 3,
+   "ins": [
+    "applicationIconBadgeNumber "
+   ]
+  },
+  {
+   "at": 388,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 391,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 398,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 402,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 406,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 432,
+   "del": 1,
+   "ins": [
+    "string"
+   ]
+  },
+  {
+   "at": 434,
+   "del": 3,
+   "ins": [
+    "soundName "
+   ]
+  },
+  {
+   "at": 438,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 441,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 448,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 452,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 456,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 479,
+   "del": 50,
+   "ins": []
+  },
+  {
+   "at": 535,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 538,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 541,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 548,
+   "del": 3,
+   "ins": [
+    "set"
+   ]
+  },
+  {
+   "at": 552,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 556,
+   "del": 95,
+   "ins": []
+  },
+  {
+   "at": 658,
+   "del": 1,
+   "ins": [
+    "int"
+   ]
+  },
+  {
+   "at": 660,
+   "del": 15,
+   "ins": [
+    "_badge"
+   ]
+  },
+  {
+   "at": 677,
+   "del": 253,
+   "ins": []
+  },
+  {
+   "at": 950,
+   "del": 1,
+   "ins": [
+    "LocalNotification_Stub"
+   ]
+  },
+  {
+   "at": 955,
+   "del": 0,
+   "ins": [
+    [
+     1020,
+     1062
+    ]
+   ]
+  },
+  {
+   "at": 999,
+   "del": 115,
+   "ins": []
+  },
+  {
+   "at": 1163,
+   "del": 123,
+   "ins": []
+  },
+  {
+   "at": 1304,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 1333,
+   "del": 6,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 1362,
+   "del": 6,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 1391,
+   "del": 3,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 1417,
+   "del": 3,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 1446,
+   "del": 11,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 1480,
+   "del": 40,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 1523,
+   "del": 1,
+   "ins": [
+    "ILocalNotification"
+   ]
+  },
+  {
+   "at": 1525,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 1530,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1534,
+   "del": 72,
+   "ins": []
+  },
+  {
+   "at": 1627,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 1666,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 1705,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 1741,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 1767,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 1796,
+   "del": 3,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 1825,
+   "del": 11,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 1856,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 1885,
+   "del": 3,
+   "ins": [
+    "_badge"
+   ]
+  },
+  {
+   "at": 1912,
+   "del": 88,
+   "ins": [
+    "_badge"
+   ]
+  },
+  {
+   "at": 2003,
+   "del": 6,
+   "ins": [
+    "number"
+   ]
+  },
+  {
+   "at": 2011,
+   "del": 1468,
+   "ins": []
+  }
+ ]
+}

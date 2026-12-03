@@ -1,0 +1,358 @@
+{
+ "path": "Assets/Resources/shaders/UnlitTextureDetailLightmap.shader",
+ "base": "e24d3354d8720da0a2d40d1f1486d068d4c12c7ee92cc2b31ec6e46815be41eb",
+ "result": "3b20bd5ef1373ab9f1879eee2137a03f65f457fd7ca0d27092cfde1f4887071b",
+ "ops": [
+  {
+   "at": 66,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 71,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 105,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     86
+    ]
+   ]
+  },
+  {
+   "at": 109,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 136,
+   "del": 38,
+   "ins": []
+  },
+  {
+   "at": 185,
+   "del": 2,
+   "ins": [
+    "CGPROGRAM\n#pragma"
+   ]
+  },
+  {
+   "at": 188,
+   "del": 1,
+   "ins": [
+    "vertex vert\n#pragma fragment frag",
+    [
+     "Assets/Resources/shaders/CellTexture.shader",
+     87,
+     95
+    ],
+    "#include \"UnityCG.cginc\"\n\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\nsampler2D "
+   ]
+  },
+  {
+   "at": 190,
+   "del": 1,
+   "ins": [
+    ";\nfloat4"
+   ]
+  },
+  {
+   "at": 192,
+   "del": 0,
+   "ins": [
+    "_MainTex_ST;\nsampler2D _Detail;\nfloat4 _Detail_ST;\n\nstruct appdata\n"
+   ]
+  },
+  {
+   "at": 193,
+   "del": 0,
+   "ins": [
+    "\n\tfloat4"
+   ]
+  },
+  {
+   "at": 194,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 196,
+   "del": 1,
+   "ins": [
+    ":"
+   ]
+  },
+  {
+   "at": 198,
+   "del": 0,
+   "ins": [
+    "POSITION;\n\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 uv1 : TEXCOORD1;\n"
+   ]
+  },
+  {
+   "at": 199,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 200,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 203,
+   "del": 3,
+   "ins": [
+    "v2f\n{\n\tfloat4"
+   ]
+  },
+  {
+   "at": 207,
+   "del": 0,
+   "ins": [
+    "pos : SV_POSITION;\n\tfloat2 uv0 : TEXCOORD0;\n\tfloat2 uv1 : TEXCOORD1;\n};\n\nv2f vert(appdata v)\n"
+   ]
+  },
+  {
+   "at": 208,
+   "del": 0,
+   "ins": [
+    "\n\tv2f"
+   ]
+  },
+  {
+   "at": 209,
+   "del": 1,
+   "ins": [
+    "o"
+   ]
+  },
+  {
+   "at": 211,
+   "del": 1,
+   "ins": [
+    "= (v2f)0;\n\to.pos = UnityObjectToClipPos(v.vertex);\n\to.uv0 = v.uv0.xy"
+   ]
+  },
+  {
+   "at": 215,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.xy"
+   ]
+  },
+  {
+   "at": 217,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 219,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.zw;"
+   ]
+  },
+  {
+   "at": 221,
+   "del": 0,
+   "ins": [
+    "\to.uv1"
+   ]
+  },
+  {
+   "at": 222,
+   "del": 2,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 225,
+   "del": 102,
+   "ins": [
+    "v.uv1.xy"
+   ]
+  },
+  {
+   "at": 330,
+   "del": 1,
+   "ins": [
+    "_GluLightmapST.xy"
+   ]
+  },
+  {
+   "at": 332,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 334,
+   "del": 1,
+   "ins": [
+    "_GluLightmapST.zw;\n\treturn"
+   ]
+  },
+  {
+   "at": 336,
+   "del": 0,
+   "ins": [
+    "o;\n"
+   ]
+  },
+  {
+   "at": 338,
+   "del": 2,
+   "ins": [
+    "\nfloat4"
+   ]
+  },
+  {
+   "at": 341,
+   "del": 1,
+   "ins": [
+    "frag(v2f i) : SV_Target\n{\n\tfloat4 col = tex2D("
+   ]
+  },
+  {
+   "at": 343,
+   "del": 1,
+   "ins": [
+    ","
+   ]
+  },
+  {
+   "at": 345,
+   "del": 5,
+   "ins": [
+    "i.uv0)"
+   ]
+  },
+  {
+   "at": 353,
+   "del": 3,
+   "ins": [
+    "tex2D(_GluLightmap"
+   ]
+  },
+  {
+   "at": 358,
+   "del": 1,
+   "ins": [
+    "i.uv1);\n\t//"
+   ]
+  },
+  {
+   "at": 360,
+   "del": 1,
+   "ins": [
+    "Detail"
+   ]
+  },
+  {
+   "at": 362,
+   "del": 1,
+   "ins": [
+    "as is, not doubled: see TextureDetailLightmapShadows.shader (same near-white noise.png)."
+   ]
+  },
+  {
+   "at": 364,
+   "del": 2,
+   "ins": [
+    "\tcol.rgb"
+   ]
+  },
+  {
+   "at": 367,
+   "del": 1,
+   "ins": [
+    "*= tex2D("
+   ]
+  },
+  {
+   "at": 369,
+   "del": 1,
+   "ins": [
+    ","
+   ]
+  },
+  {
+   "at": 371,
+   "del": 5,
+   "ins": [
+    "i.uv0"
+   ]
+  },
+  {
+   "at": 379,
+   "del": 1,
+   "ins": [
+    "_Detail_ST.xy"
+   ]
+  },
+  {
+   "at": 381,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 383,
+   "del": 0,
+   "ins": [
+    "_Detail_ST.zw).rgb;\n\tcol.a = 1.0;\n\treturn col;\n"
+   ]
+  },
+  {
+   "at": 385,
+   "del": 2,
+   "ins": [
+    "ENDCG"
+   ]
+  },
+  {
+   "at": 388,
+   "del": 146,
+   "ins": []
+  },
+  {
+   "at": 540,
+   "del": 0,
+   "ins": [
+    "\n"
+   ]
+  }
+ ]
+}

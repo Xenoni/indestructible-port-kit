@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/thermodon-magic/BodyPrefab.prefab",
+ "base": "7ebea52c33dccf76ff3cb11b5131a2a3732728d8eaec3c0dcea25e3752e6b0d6",
+ "result": "1af9c1c1cb6c6d0b714aa4e8d48bb5d6be999e1f682d5e38ed2784cc2c783e8b",
+ "ops": [
+  {
+   "at": 1808,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

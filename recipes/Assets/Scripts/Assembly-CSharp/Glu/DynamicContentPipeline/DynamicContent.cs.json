@@ -1,0 +1,26 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/DynamicContentPipeline/DynamicContent.cs",
+ "base": "7cfbf70b2ff7a0ec442852f42e0d148a00d68c43884caa4fc28c052742a5dec7",
+ "result": "0c0a827a669bbb6b9b20402cb5eedd42889ad9d27f982c5d79608a9438e05fb4",
+ "ops": [
+  {
+   "at": 7757,
+   "del": 1,
+   "ins": [
+    "// Offline mode: there is no content server to query"
+   ]
+  },
+  {
+   "at": 7759,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 7767,
+   "del": 11,
+   "ins": [
+    "false"
+   ]
+  }
+ ]
+}

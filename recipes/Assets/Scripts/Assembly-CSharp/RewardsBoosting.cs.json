@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/RewardsBoosting.cs",
+ "base": "e842833ad4e722f5eaecb16784f1592607d1170b7fa6ecfdf4e6128e7c96b3af",
+ "result": "01995f4c0be463f5143d475711870dde394c41d0ef4e6f90fe83a6613e2035e9",
+ "ops": [
+  {
+   "at": 84,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

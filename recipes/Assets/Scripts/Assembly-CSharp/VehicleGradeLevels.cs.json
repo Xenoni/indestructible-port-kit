@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/VehicleGradeLevels.cs",
+ "base": "81fd4368ddf88499adfc6437189afa57963b1b96ffdc11a0509e93583d5921f2",
+ "result": "cd7db92796d96fd8a4d6da171407891006a2200cc147f1583ea88f7e7f210093",
+ "ops": [
+  {
+   "at": 85,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

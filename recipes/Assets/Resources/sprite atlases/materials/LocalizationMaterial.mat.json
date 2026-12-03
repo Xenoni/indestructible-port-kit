@@ -1,0 +1,151 @@
+{
+ "path": "Assets/Resources/sprite atlases/materials/LocalizationMaterial.mat",
+ "base": "550bf71a0c11e9721db64ae5dae89325749110e4329deb157e4b7f253b3539e7",
+ "result": "2f82f4781faefb74bb88cadb73514c8071880a36cd467be6799a351b88de90e0",
+ "ops": [
+  {
+   "at": 40,
+   "del": 1,
+   "ins": [
+    "8"
+   ]
+  },
+  {
+   "at": 49,
+   "del": 1,
+   "ins": [
+    "m_CorrespondingSourceObject"
+   ]
+  },
+  {
+   "at": 60,
+   "del": 1,
+   "ins": [
+    "m_PrefabInstance"
+   ]
+  },
+  {
+   "at": 70,
+   "del": 0,
+   "ins": [
+    "  m_PrefabAsset",
+    [
+     50,
+     59
+    ]
+   ]
+  },
+  {
+   "at": 97,
+   "del": 1,
+   "ins": [
+    "3"
+   ]
+  },
+  {
+   "at": 100,
+   "del": 0,
+   "ins": [
+    "  m_Parent",
+    [
+     50,
+     60
+    ],
+    "m_ModifiedSerializedProperties",
+    [
+     44,
+     49
+    ],
+    "m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants",
+    [
+     44,
+     49
+    ],
+    "m_DoubleSidedGI",
+    [
+     44,
+     49
+    ],
+    "m_CustomRenderQueue: -1\n  stringTagMap",
+    [
+     191,
+     196
+    ],
+    "  disabledShaderPasses: []\n  m_LockedProperties: \n"
+   ]
+  },
+  {
+   "at": 108,
+   "del": 1,
+   "ins": [
+    "3"
+   ]
+  },
+  {
+   "at": 114,
+   "del": 2,
+   "ins": [
+    "    - _MainTex"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 14,
+   "ins": []
+  },
+  {
+   "at": 152,
+   "del": 1,
+   "ins": [
+    "3"
+   ]
+  },
+  {
+   "at": 155,
+   "del": 1,
+   "ins": [
+    "        "
+   ]
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": [
+    "        "
+   ]
+  },
+  {
+   "at": 190,
+   "del": 0,
+   "ins": [
+    "m_Ints: []\n    "
+   ]
+  },
+  {
+   "at": 193,
+   "del": 2,
+   "ins": [
+    "[]"
+   ]
+  },
+  {
+   "at": 200,
+   "del": 11,
+   "ins": [
+    "    -"
+   ]
+  },
+  {
+   "at": 213,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 243,
+   "del": 0,
+   "ins": [
+    "  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+   ]
+  }
+ ]
+}

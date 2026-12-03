@@ -1,0 +1,23 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogGameRewards.cs",
+ "base": "841d5c73d864b88a45127fc31e0b48a63f891bef8ec2f5b1e2fb8ece58d2089e",
+ "result": "6678d9dfb32517f76a412628218e4e90968aa7f7913977449f62c82c562ea16c",
+ "ops": [
+  {
+   "at": 472,
+   "del": 0,
+   "ins": [
+    "\t\t// In the top league the dialog itself destroys LeagueNextSmall.",
+    [
+     "Assets/Scripts/Assembly-CSharp/FadeSprite.cs",
+     769,
+     787
+    ],
+    [
+     565,
+     570
+    ]
+   ]
+  }
+ ]
+}

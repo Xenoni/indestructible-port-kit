@@ -1,0 +1,37 @@
+{
+ "path": "Assets/Resources/dialogs/DialogPlayerName.prefab",
+ "base": "002b918055ff3f726687a3748ccdd92197fe2b37333847c17c8954bf3bc1bb3e",
+ "result": "0b982c92ece283ae82654f1886ae6f9ca3d7f4536f661e461f18e1e1ae108942",
+ "ops": [
+  {
+   "at": 151,
+   "del": 152,
+   "ins": []
+  },
+  {
+   "at": 1441,
+   "del": 317,
+   "ins": []
+  },
+  {
+   "at": 1891,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 1931,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 2666,
+   "del": 710,
+   "ins": []
+  },
+  {
+   "at": 10243,
+   "del": 2807,
+   "ins": []
+  }
+ ]
+}

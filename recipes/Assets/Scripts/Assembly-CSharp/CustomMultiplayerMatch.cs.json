@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CustomMultiplayerMatch.cs",
+ "base": "4b3fbe682c6654fd743c430ced346321f3ee51b7bfe8d0d489b10ebe98de2e4d",
+ "result": "87d903dbd39b2e057425e677c1b787dffbfc5fff61b9749260c632456c1dd991",
+ "ops": [
+  {
+   "at": 84,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

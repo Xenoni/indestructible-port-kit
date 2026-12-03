@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/ABTesting/Parameters.cs",
+ "base": "c3476e7b3b0749bb78528b3514a2cbf969cd9d65dcdeddb2dc7fae511483e878",
+ "result": "f796fc655a00b4b7e1e16b45221cb853a30294531577030585cca8b891aedf1a",
+ "ops": [
+  {
+   "at": 1326,
+   "del": 0,
+   "ins": [
+    "#if UNITY_IOS\n"
+   ]
+  },
+  {
+   "at": 1327,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 1336,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 1351,
+   "del": 0,
+   "ins": [
+    "#endif\n"
+   ]
+  }
+ ]
+}

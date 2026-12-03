@@ -1,0 +1,181 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/EnemyDirectionIndicator.cs",
+ "base": "adc289e50b7db543c92aa4861345a21ca5725e0830e9ad7b48aeda97ae2883db",
+ "result": "0683d6ac7c7c3de1b97c23a58dac15f1b2391e403aded734972c1310d8266874",
+ "ops": [
+  {
+   "at": 338,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 398,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 412,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 414,
+   "del": 1,
+   "ins": [
+    "The"
+   ]
+  },
+  {
+   "at": 416,
+   "del": 3,
+   "ins": [
+    "VehiclesManager"
+   ]
+  },
+  {
+   "at": 420,
+   "del": 8,
+   "ins": [
+    "is"
+   ]
+  },
+  {
+   "at": 429,
+   "del": 1,
+   "ins": [
+    "stored when subscribing: on a scene change "
+   ]
+  },
+  {
+   "at": 434,
+   "del": 2,
+   "ins": [
+    "may already be\n\t//"
+   ]
+  },
+  {
+   "at": 438,
+   "del": 1,
+   "ins": [
+    " in OnDestroy, and the subscriptions were left hanging on a destroyed indicator."
+   ]
+  },
+  {
+   "at": 440,
+   "del": 5,
+   "ins": [
+    "\tprivate"
+   ]
+  },
+  {
+   "at": 446,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 455,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 460,
+   "del": 4,
+   "ins": [
+    "_vehiclesManager"
+   ]
+  },
+  {
+   "at": 466,
+   "del": 57,
+   "ins": []
+  },
+  {
+   "at": 559,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 578,
+   "del": 0,
+   "ins": [
+    "\t\t_vehiclesManager",
+    [
+     "Assets/Scripts/Assembly-CSharp/PlayHavenManager.cs",
+     761,
+     767
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/MultiplayerGame.cs",
+     1055,
+     1067
+    ],
+    [
+     469,
+     479
+    ]
+   ]
+  },
+  {
+   "at": 749,
+   "del": 1,
+   "ins": [
+    "if "
+   ]
+  },
+  {
+   "at": 751,
+   "del": 1,
+   "ins": [
+    "_vehiclesManager",
+    [
+     371,
+     376
+    ]
+   ]
+  },
+  {
+   "at": 753,
+   "del": 0,
+   "ins": [
+    [
+     91,
+     96
+    ],
+    "_vehiclesManager",
+    [
+     492,
+     499
+    ]
+   ]
+  },
+  {
+   "at": 755,
+   "del": 0,
+   "ins": [
+    "\t\t\t_vehiclesManager",
+    [
+     505,
+     515
+    ],
+    "_vehiclesManager",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     253,
+     263
+    ],
+    "_vehiclesManager",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     264,
+     276
+    ]
+   ]
+  }
+ ]
+}

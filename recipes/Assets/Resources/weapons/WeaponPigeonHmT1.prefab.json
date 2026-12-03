@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/weapons/WeaponPigeonHmT1.prefab",
+ "base": "5e65053148f3f3a7afca39e33375d0aae17ad706ed4360c624df2bb6fac73b1f",
+ "result": "4239cc105107dec1dd31dddcebe82f6486c5068993e7a9548342efcece2d87c2",
+ "ops": [
+  {
+   "at": 1210,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

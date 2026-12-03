@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/ravager-grey/BodyPrefab.prefab",
+ "base": "1d322f3ef5ab124882dfdab9e54923ecca897c5fe467ade78325d240be29e209",
+ "result": "6e21e0e9151468d311e7b79a32d339a8aaf22a24bb1ddab22024bbd298aa8d31",
+ "ops": [
+  {
+   "at": 1873,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

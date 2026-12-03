@@ -1,0 +1,164 @@
+{
+ "path": "Assets/Resources/localization/de.txt",
+ "base": "fc0f806c7a68a9cfbe304920f72f7f04b9b747f24ce3a88554e6b27bd92b43d7",
+ "result": "dc9d7b2217fb29573a21ff69929c60d64da4ed3a285dadb04ff70c81594b45ea",
+ "ops": [
+  {
+   "at": 52891,
+   "del": 0,
+   "ins": [
+    "\r\n\r\n# Port addition",
+    [
+     9156,
+     9179
+    ],
+    "\r\nmsgid \"IDS_SETTINGS_DIALOG_DISPLAY\"\r\nmsgstr \"ANZEIGE\"\r\n\r\n# Port addition",
+    [
+     9156,
+     9179
+    ],
+    "\r\nmsgid \"IDS_DISPLAY_DIALOG_FPS_LIMIT\"\r\nmsgstr \"FPS-LIMIT\"\r\n\r\n# Port addition",
+    [
+     9156,
+     9179
+    ],
+    "\r\nmsgid \"IDS_DISPLAY_DIALOG_SHOW_FPS\"\r\nmsgstr \"FPS ANZEIGEN\"\r\n\r\n# Port addition. Test button: max money and level\r\nmsgid \"IDS_PROFILE_MAX_STATS\"\r\n",
+    [
+     12388,
+     12393
+    ],
+    "STATS\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_CHOICE_TEXT\"\r\nmsgstr \"Play with other devices on the same",
+    [
+     6537,
+     6542
+    ],
+    "network. One player hosts the match and the others join with the host's IP.\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_CHOICE_HOST\"\r\nmsgstr \"HOST\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_CHOICE_JOIN\"\r\nmsgstr \"JOIN\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_HOST_TITLE\"\r\nmsgstr \"LOCAL MATCH\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_HOST_TEXT\"\r\nmsgstr \"Ask the other players to join with this IP:\\n",
+    [
+     4958,
+     4963
+    ],
+    "\\nPlayers",
+    [
+     10355,
+     10360
+    ],
+    "/{2}\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_HOST_NO_NETWORK\"\r\nmsgstr \"You don't seem to be on a",
+    [
+     6537,
+     6542
+    ],
+    "network, so no one else can join.\\n\\nPlayers",
+    [
+     10355,
+     10360
+    ],
+    "/{2}\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_HOST_START\"\r\nmsgstr \"START\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_CANCEL\"\r\nmsgstr \"CANCEL\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_TITLE\"\r\nmsgstr \"JOIN MATCH\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_TEXT\"\r\nmsgstr \"Type the IP shown on the host's screen. Both devices must be on the same",
+    [
+     6537,
+     6542
+    ],
+    "network.\\n\\n",
+    [
+     8826,
+     8830
+    ],
+    "\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_EDIT\"\r\nmsgstr \"EDIT IP\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_CONNECT\"\r\nmsgstr \"CONNECT\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_CONNECTING\"\r\nmsgstr \"Connecting to",
+    [
+     419,
+     424
+    ],
+    "..\"\r\n\r\n# Port addition: local",
+    [
+     6537,
+     6542
+    ],
+    "multiplayer\r\nmsgid \"IDS_LAN_JOIN_WAITING\"\r\nmsgstr \"Connected to",
+    [
+     419,
+     424
+    ],
+    "\\n\\nWaiting for the host to start the match",
+    [
+     292,
+     296
+    ],
+    "\r\n\r\nmsgid \"IDS_LAN_JOIN_FAILED\"\r\nmsgstr \"Could not connect to",
+    [
+     419,
+     424
+    ],
+    "\\n\\nCheck that the host is still waiting and that both devices are on the same",
+    [
+     6537,
+     6542
+    ],
+    "network, behind the same router. If one of them is behind a second router (or a range extender in router mode), host the match on that one.\"\r\n\r\nmsgid \"IDS_LAN_WEB_UNAVAILABLE\"\r\nmsgstr \"Local multiplayer is not available in the browser version: a browser can't connect directly to other devices on the network.\\n\\nTo play together, use the app on iPhone, Android or a computer.\"\r\n\r\n"
+   ]
+  }
+ ]
+}

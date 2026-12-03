@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/weapons/WeaponPigeonHmT1_Incendiary.prefab",
+ "base": "ed5ebca65f7c707ae9553de6568439c48577405375c459656106bb53eac3b322",
+ "result": "081c9e89b4951b967fefbe155b2a1fae76cd5578bcaffa21772d20ecbf7a18eb",
+ "ops": [
+  {
+   "at": 1209,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

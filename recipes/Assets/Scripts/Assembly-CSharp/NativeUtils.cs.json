@@ -1,0 +1,63 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/NativeUtils.cs",
+ "base": "0232269d567e1d80ed48e0fd48318ce87d8fc49477c506d41ac2c6833da5a2ec",
+ "result": "1bff4529bdcd6d5f5866cffabeaf2e826d50b6529d0038dd622375dd2c7f1b3f",
+ "ops": [
+  {
+   "at": 138,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 152,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 160,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     2382,
+     2390
+    ]
+   ]
+  },
+  {
+   "at": 162,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 246,
+   "del": 19,
+   "ins": []
+  },
+  {
+   "at": 269,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 277,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     8768,
+     8776
+    ]
+   ]
+  },
+  {
+   "at": 279,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

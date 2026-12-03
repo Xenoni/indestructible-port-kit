@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/VehicleFueling.cs",
+ "base": "5ba9d5df52030fc2c27e6a521591ccdf4fdce92801ff677bc6f6274af0a20234",
+ "result": "a69c14f4615cf07730cc2506fc07c3d1502341cdc9438c7f8a408fd05180faf3",
+ "ops": [
+  {
+   "at": 84,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

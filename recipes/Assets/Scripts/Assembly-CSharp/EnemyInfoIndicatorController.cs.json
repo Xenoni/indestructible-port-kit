@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/EnemyInfoIndicatorController.cs",
+ "base": "fa1afe81feb16c4639affc073ec5d62ef11c0fa32ec8d5223a2aa56e89ef9f3c",
+ "result": "31c61d3496cfa4069e362b6b2c2b718e56a3c1d995fe27a4995f333ed33faaf7",
+ "ops": [
+  {
+   "at": 114,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 301,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 581,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

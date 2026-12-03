@@ -1,0 +1,28 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/BitConverter32.cs",
+ "base": "3de92b32eff6103299335d0c5cb15a371befb59870f6cbf5b39994e06fee9730",
+ "result": "2be1c07cb7ba0e74c1be289f5b284d2eb720748e7b7a37b08cf6bb320ac3f0d3",
+ "ops": [
+  {
+   "at": 97,
+   "del": 0,
+   "ins": [
+    "\t\tthis = default(BitConverter32);\n"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 0,
+   "ins": [
+    "\t\tthis = default(BitConverter32);\n"
+   ]
+  },
+  {
+   "at": 147,
+   "del": 0,
+   "ins": [
+    "\t\tthis = default(BitConverter32);\n"
+   ]
+  }
+ ]
+}

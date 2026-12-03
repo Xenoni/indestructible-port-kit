@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Localization/Utils/LanguageTable.cs",
+ "base": "cf4ea0bf413182fbe2d59d164f94b602cdbf3be705a243d09c643c8b374e6d9c",
+ "result": "db6e53ef125b350931b238e1a060e31e89500628e32bf96ba921796bb8f3f7e7",
+ "ops": [
+  {
+   "at": 592,
+   "del": 1,
+   "ins": [
+    "Hungarian"
+   ]
+  }
+ ]
+}

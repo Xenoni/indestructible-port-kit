@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/mantis-urban/BodyPrefab.prefab",
+ "base": "c3ebee4a386d6b5de597a936fb4c131fe34e1038c2650e4e7ab417b755651fef",
+ "result": "b18562bce12ddd75b7e60a35821436cbaad6ca7b9d5d004346e0b46c5da0a0ab",
+ "ops": [
+  {
+   "at": 2470,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

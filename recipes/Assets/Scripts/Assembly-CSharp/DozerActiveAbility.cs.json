@@ -1,0 +1,77 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DozerActiveAbility.cs",
+ "base": "305d23394fbb42ad1f0538bd1555dcd1a82fdda14caffefcd3529e29bfc72ccd",
+ "result": "761265f70cd4db7f82477da789255c88bc87ec292272c9fd3926c686d4cbc471",
+ "ops": [
+  {
+   "at": 291,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 301,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 311,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 328,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 338,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 597,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 733,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 750,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 767,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 796,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

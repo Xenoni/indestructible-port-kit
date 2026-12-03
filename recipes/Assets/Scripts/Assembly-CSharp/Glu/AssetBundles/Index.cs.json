@@ -1,0 +1,135 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/AssetBundles/Index.cs",
+ "base": "9d53f0b2e55a3399df2185148b40a152d48f5f88cf3c79ad462fc454ffc8a3e4",
+ "result": "b677bb803da61b28606258d64dd145a6e4460019e90774210eb73b988e5061d7",
+ "ops": [
+  {
+   "at": 297,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 315,
+   "del": 0,
+   "ins": [
+    [
+     295,
+     308
+    ],
+    "string m_isCompressed_Xml",
+    [
+     465,
+     471
+    ],
+    " { return m_isCompressed.HasValue ?",
+    [
+     36,
+     41
+    ],
+    "XmlConvert.ToString(m_isCompressed.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\t\t\tset { ",
+    [
+     583,
+     587
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (bool?)null : (bool?)",
+    [
+     37,
+     41
+    ],
+    "XmlConvert.ToBoolean(value); ",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopOverride.cs",
+     778,
+     786
+    ],
+    [
+     419,
+     425
+    ],
+    [
+     328,
+     335
+    ]
+   ]
+  },
+  {
+   "at": 328,
+   "del": 0,
+   "ins": [
+    "string m_size_Xml",
+    [
+     465,
+     471
+    ],
+    " { return m_size.HasValue ?",
+    [
+     36,
+     41
+    ],
+    "XmlConvert.ToString(m_size.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\t\t\tset { ",
+    [
+     591,
+     595
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 330,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 331,
+   "del": 1,
+   "ins": [
+    ": (long?)",
+    [
+     37,
+     41
+    ],
+    "XmlConvert.ToInt64(value)"
+   ]
+  },
+  {
+   "at": 333,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 334,
+   "del": 0,
+   "ins": [
+    "\t\t\t}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/RunAnimClip.cs",
+ "base": "48d7eeb81d8a3b3b5aebd60aeba7f25123aa3f43b48ff4a590256515dcedc764",
+ "result": "5e9f399e702c17a8c3a1a74cb8ecececa755d0e62616854b442b7050e6b7f8bd",
+ "ops": [
+  {
+   "at": 244,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 264,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 304,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 516,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  },
+  {
+   "at": 679,
+   "del": 1,
+   "ins": [
+    "GetComponent<Animation>()"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/FadeMaterial.cs",
+ "base": "e3cff470b426f27b697ff22dcd4ac3c289f19fe7741173629cfde1f9bb617296",
+ "result": "5565e21a2f8ca13de5e0e112d52522876a96392c7f8c9ef1ed672d7ccbd4997b",
+ "ops": [
+  {
+   "at": 759,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 785,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 861,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 926,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 938,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

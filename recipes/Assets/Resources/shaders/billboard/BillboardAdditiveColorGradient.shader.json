@@ -1,0 +1,271 @@
+{
+ "path": "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+ "base": "bea2e1644e684aeedf087cfd59da3639ddccde691ecb27c6cf8f36b881642c5f",
+ "result": "e40729299c21e76308c1654965d2921d3767b0d13432eaa6a88a0574f961d636",
+ "ops": [
+  {
+   "at": 92,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 97,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 108,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 110,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 114,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTransparent.shader",
+     87,
+     121
+    ],
+    "Less",
+    [
+     "Assets/Shader/Sprite Vertex Colored.shader",
+     161,
+     179
+    ]
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 143,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\n\nfloat4 _Scale"
+   ]
+  },
+  {
+   "at": 149,
+   "del": 1,
+   "ins": [
+    "float4 _GradientFactor;\nfloat4 _Color;\n\n"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 157,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": [
+    "vertex : POSITION"
+   ]
+  },
+  {
+   "at": 163,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 167,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 170,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat4 xlv_COLOR : TEXCOORD0;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 174,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 182,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 194,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 196,
+   "del": 2,
+   "ins": [
+    "v2f)0;\n\tfloat4"
+   ]
+  },
+  {
+   "at": 199,
+   "del": 1,
+   "ins": [
+    "tmpvar_1;\n\tfloat tmpvar_2;\n\ttmpvar_2",
+    [
+     27,
+     31
+    ],
+    "(v"
+   ]
+  },
+  {
+   "at": 201,
+   "del": 1,
+   "ins": [
+    "vertex.x * v.vertex.y)"
+   ]
+  },
+  {
+   "at": 205,
+   "del": 4,
+   "ins": [
+    "\tfloat4 tmpvar_3;\n\ttmpvar_3"
+   ]
+  },
+  {
+   "at": 212,
+   "del": 3,
+   "ins": [
+    "((_Color - ((((_GradientFactor * tmpvar_2)) * tmpvar_2))))"
+   ]
+  },
+  {
+   "at": 217,
+   "del": 1,
+   "ins": [
+    "\ttmpvar_1 = tmpvar_3;\n\to.pos",
+    [
+     27,
+     31
+    ],
+    "mul(UNITY_MATRIX_P, ((((v.vertex * _Scale)) + (mul(UNITY_MATRIX_MV, float4(0.0, 0.0, 0.0, 1.0)))))));\n\to.xlv_COLOR = tmpvar_1;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 220,
+   "del": 1,
+   "ins": [
+    "\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col",
+    [
+     27,
+     31
+    ],
+    "float4)0;\n\tcol = i.xlv_COLOR;\n\treturn col;\n}\n"
+   ]
+  },
+  {
+   "at": 223,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 226,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

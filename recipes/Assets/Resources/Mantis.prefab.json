@@ -1,0 +1,358 @@
+{
+ "path": "Assets/Resources/Mantis.prefab",
+ "base": "aa18360e33cbe4cd457aa1e555dd29b8bab5506219e343ebb48c7f99145a101d",
+ "result": "792b1141321f1000e718bda4c67a86310753e1fb8510b1aefdfebbf73d987dde",
+ "ops": [
+  {
+   "at": 3495,
+   "del": 1,
+   "ins": [
+    "448.5"
+   ]
+  },
+  {
+   "at": 3695,
+   "del": 1,
+   "ins": [
+    "0.5"
+   ]
+  },
+  {
+   "at": 5980,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 7095,
+   "del": 1,
+   "ins": [
+    "37899"
+   ]
+  },
+  {
+   "at": 7101,
+   "del": 1,
+   "ins": [
+    "3393"
+   ]
+  },
+  {
+   "at": 7107,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7113,
+   "del": 1,
+   "ins": [
+    "19"
+   ]
+  },
+  {
+   "at": 7115,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.36\n  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 7120,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 7123,
+   "del": 1,
+   "ins": [
+    "0.4"
+   ]
+  },
+  {
+   "at": 7126,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 7129,
+   "del": 1,
+   "ins": [
+    "1.2"
+   ]
+  },
+  {
+   "at": 7132,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 7135,
+   "del": 1,
+   "ins": [
+    "0.8"
+   ]
+  },
+  {
+   "at": 7138,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 7141,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7144,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 7154,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 7157,
+   "del": 1,
+   "ins": [
+    "0.25"
+   ]
+  },
+  {
+   "at": 7160,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 7163,
+   "del": 1,
+   "ins": [
+    "1.1"
+   ]
+  },
+  {
+   "at": 7166,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 7169,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7172,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 7175,
+   "del": 1,
+   "ins": [
+    "0.55"
+   ]
+  },
+  {
+   "at": 7178,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 8049,
+   "del": 1,
+   "ins": [
+    "37899"
+   ]
+  },
+  {
+   "at": 8055,
+   "del": 1,
+   "ins": [
+    "3393"
+   ]
+  },
+  {
+   "at": 8061,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8067,
+   "del": 1,
+   "ins": [
+    "19"
+   ]
+  },
+  {
+   "at": 8069,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.36\n  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 8074,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 8077,
+   "del": 1,
+   "ins": [
+    "0.4"
+   ]
+  },
+  {
+   "at": 8080,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 8083,
+   "del": 1,
+   "ins": [
+    "1.2"
+   ]
+  },
+  {
+   "at": 8086,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 8089,
+   "del": 1,
+   "ins": [
+    "0.8"
+   ]
+  },
+  {
+   "at": 8092,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 8095,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8098,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 8108,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 8111,
+   "del": 1,
+   "ins": [
+    "0.25"
+   ]
+  },
+  {
+   "at": 8114,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 8117,
+   "del": 1,
+   "ins": [
+    "1.1"
+   ]
+  },
+  {
+   "at": 8120,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 8123,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8126,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 8129,
+   "del": 1,
+   "ins": [
+    "0.55"
+   ]
+  },
+  {
+   "at": 8132,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  }
+ ]
+}

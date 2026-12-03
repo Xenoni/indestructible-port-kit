@@ -1,0 +1,55 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Localization/Strings.cs",
+ "base": "da4e7e294020ce380a2004c97afcb5a52c32d1449ad768075721f6f4e55ddc7e",
+ "result": "93b770f1f74b3fc3c2269b5c1eb32976954bea26363f810e565a30f288d1ecf3",
+ "ops": [
+  {
+   "at": 1531,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1534,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1538,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1544,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1556,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 1574,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1436,
+     1443
+    ],
+    "default(int)"
+   ]
+  },
+  {
+   "at": 1576,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  }
+ ]
+}

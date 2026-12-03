@@ -1,0 +1,277 @@
+{
+ "path": "Assets/Resources/Hurricane.prefab",
+ "base": "faf8102f49f4c997ae6a78051b409538207ddbae58b2cf28a6e4c22a769e704f",
+ "result": "cd4b53f6a92be264e4785337d3cb8ec0f19ee84507802b341afb8ab1aa0f7872",
+ "ops": [
+  {
+   "at": 2907,
+   "del": 1,
+   "ins": [
+    "0.1"
+   ]
+  },
+  {
+   "at": 3791,
+   "del": 1,
+   "ins": [
+    "3000"
+   ]
+  },
+  {
+   "at": 6358,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 7311,
+   "del": 1,
+   "ins": [
+    "505324"
+   ]
+  },
+  {
+   "at": 7317,
+   "del": 1,
+   "ins": [
+    "45239"
+   ]
+  },
+  {
+   "at": 7323,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7329,
+   "del": 1,
+   "ins": [
+    "250"
+   ]
+  },
+  {
+   "at": 7331,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.536\n  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 7336,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 0.98\n    m_AsymptoteSlip",
+    [
+     6562,
+     6566
+    ],
+    "    m_AsymptoteValue: 0.588\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7341,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7370,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3991,
+     3996
+    ],
+    "m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     6574,
+     6578
+    ],
+    "    m_AsymptoteValue",
+    [
+     5108,
+     5113
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 7375,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7950,
+   "del": 1,
+   "ins": [
+    "505324"
+   ]
+  },
+  {
+   "at": 7956,
+   "del": 1,
+   "ins": [
+    "45239"
+   ]
+  },
+  {
+   "at": 7962,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7968,
+   "del": 1,
+   "ins": [
+    "250"
+   ]
+  },
+  {
+   "at": 7970,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.536\n  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 7975,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     6562,
+     6566
+    ],
+    "    m_AsymptoteValue",
+    [
+     6574,
+     6578
+    ],
+    "    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7980,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8009,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3991,
+     3996
+    ],
+    "m_ExtremumValue: 0.492\n    m_AsymptoteSlip",
+    [
+     6574,
+     6578
+    ],
+    "    m_AsymptoteValue: 0.369\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8014,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8290,
+   "del": 1,
+   "ins": [
+    "505324"
+   ]
+  },
+  {
+   "at": 8296,
+   "del": 1,
+   "ins": [
+    "45239"
+   ]
+  },
+  {
+   "at": 8302,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8308,
+   "del": 1,
+   "ins": [
+    "250"
+   ]
+  },
+  {
+   "at": 8310,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.536\n  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 8315,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     6562,
+     6566
+    ],
+    "    m_AsymptoteValue",
+    [
+     6574,
+     6578
+    ],
+    "    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8320,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8349,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3991,
+     3996
+    ],
+    "m_ExtremumValue: 0.492\n    m_AsymptoteSlip",
+    [
+     6574,
+     6578
+    ],
+    "    m_AsymptoteValue: 0.369\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8354,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

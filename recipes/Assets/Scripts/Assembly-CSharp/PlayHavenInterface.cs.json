@@ -1,0 +1,75 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PlayHavenInterface.cs",
+ "base": "0e9239a93f16b961c674e5a3617bbecf05be5a9913c21ca55c52792cf46b5ef3",
+ "result": "347f93a8c4025d6e731c468d0c248944d42a6a3bb7201714bccb8eb71f1c3b67",
+ "ops": [
+  {
+   "at": 338,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 343,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 385,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 390,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 1909,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1912,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1916,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1922,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1938,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1940,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBaseAbilityUseHelper.cs",
+     58,
+     64
+    ]
+   ]
+  }
+ ]
+}

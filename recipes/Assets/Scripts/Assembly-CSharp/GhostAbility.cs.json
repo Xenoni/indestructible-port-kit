@@ -1,0 +1,40 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GhostAbility.cs",
+ "base": "7bb783e124fe3709aa3318270d97519a71cb7ca1e8e73dc303b46ff05192b9c3",
+ "result": "0089ffdca7de70205a558be4e854e0054486f7f49300c1c74115376c3b8919cb",
+ "ops": [
+  {
+   "at": 299,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 408,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 766,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

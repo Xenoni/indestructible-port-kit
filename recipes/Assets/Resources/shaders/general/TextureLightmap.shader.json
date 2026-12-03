@@ -1,0 +1,338 @@
+{
+ "path": "Assets/Resources/shaders/general/TextureLightmap.shader",
+ "base": "30ed670dc425f2f483a57d256b4f6d99e0f8673fd7d709b44a67f9a53acd1dc5",
+ "result": "4434f51ab6c6bafde7d2ac834684108997fb05c34d16b3b0ec37f4ce9073658f",
+ "ops": [
+  {
+   "at": 40,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 45,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 90,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 117,
+   "del": 38,
+   "ins": []
+  },
+  {
+   "at": 166,
+   "del": 2,
+   "ins": [
+    "CGPROGRAM\n#pragma"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": [
+    "vertex vert\n#pragma fragment frag",
+    [
+     "Assets/Resources/shaders/CellTexture.shader",
+     87,
+     95
+    ],
+    "#include \"UnityCG.cginc\"\n\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\nsampler2D "
+   ]
+  },
+  {
+   "at": 171,
+   "del": 1,
+   "ins": [
+    ";\nfloat4"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST;\n\nstruct"
+   ]
+  },
+  {
+   "at": 175,
+   "del": 5,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 181,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 189,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 192,
+   "del": 3,
+   "ins": [
+    "vertex : POSITION;"
+   ]
+  },
+  {
+   "at": 196,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 199,
+   "del": 1,
+   "ins": [
+    "uv0"
+   ]
+  },
+  {
+   "at": 201,
+   "del": 7,
+   "ins": [
+    ":"
+   ]
+  },
+  {
+   "at": 209,
+   "del": 7,
+   "ins": [
+    "TEXCOORD0;\n\tfloat4"
+   ]
+  },
+  {
+   "at": 217,
+   "del": 7,
+   "ins": [
+    "uv1"
+   ]
+  },
+  {
+   "at": 225,
+   "del": 0,
+   "ins": [
+    ": TEXCOORD1;\n"
+   ]
+  },
+  {
+   "at": 226,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 227,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 230,
+   "del": 0,
+   "ins": [
+    "v2f\n"
+   ]
+  },
+  {
+   "at": 232,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 235,
+   "del": 1,
+   "ins": [
+    "pos : SV_POSITION;\n\tfloat2 uv0 : TEXCOORD0;\n\tfloat2 uv1 : TEXCOORD1;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\to.pos = UnityObjectToClipPos(v."
+   ]
+  },
+  {
+   "at": 237,
+   "del": 2,
+   "ins": [
+    ");\n\to.uv0"
+   ]
+  },
+  {
+   "at": 240,
+   "del": 4,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 245,
+   "del": 49,
+   "ins": [
+    "v.uv0.xy"
+   ]
+  },
+  {
+   "at": 297,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.xy"
+   ]
+  },
+  {
+   "at": 299,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 301,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.zw;\n\to.uv1"
+   ]
+  },
+  {
+   "at": 303,
+   "del": 4,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 308,
+   "del": 9,
+   "ins": [
+    "v.uv1.xy"
+   ]
+  },
+  {
+   "at": 320,
+   "del": 1,
+   "ins": [
+    "_GluLightmapST.xy"
+   ]
+  },
+  {
+   "at": 322,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 324,
+   "del": 0,
+   "ins": [
+    "_GluLightmapST.zw;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 326,
+   "del": 0,
+   "ins": [
+    "\nfloat4"
+   ]
+  },
+  {
+   "at": 327,
+   "del": 1,
+   "ins": [
+    "frag(v2f i) : SV_Target"
+   ]
+  },
+  {
+   "at": 329,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 334,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 337,
+   "del": 6,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 344,
+   "del": 1,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 346,
+   "del": 37,
+   "ins": [
+    "tex2D(_MainTex"
+   ]
+  },
+  {
+   "at": 385,
+   "del": 69,
+   "ins": [
+    "i.uv0)"
+   ]
+  },
+  {
+   "at": 457,
+   "del": 1,
+   "ins": [
+    "tex2D(_GluLightmap,"
+   ]
+  },
+  {
+   "at": 459,
+   "del": 0,
+   "ins": [
+    "i.uv1);\n\tcol.a = 1.0;\n\treturn col;\n"
+   ]
+  },
+  {
+   "at": 461,
+   "del": 0,
+   "ins": [
+    "ENDCG\n"
+   ]
+  },
+  {
+   "at": 467,
+   "del": 0,
+   "ins": [
+    "\n"
+   ]
+  }
+ ]
+}

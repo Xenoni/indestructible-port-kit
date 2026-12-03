@@ -1,0 +1,495 @@
+{
+ "path": "Assets/Resources/shaders/shadowcollector/ShadowMap.shader",
+ "base": "b1efad6119e74079d059bc76759afad3130b304a30a6134825ca2a117a48ae87",
+ "result": "3c413834a7d987300d04ff396c0ac9e8a64a6249fda02586f464555ff0f259cb",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 12,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 17,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 28,
+   "del": 1,
+   "ins": [
+    "ShadowQuality0\"=\"Static"
+   ]
+  },
+  {
+   "at": 31,
+   "del": 0,
+   "ins": [
+    "\"ShadowQuality1\""
+   ]
+  },
+  {
+   "at": 32,
+   "del": 0,
+   "ins": [
+    "\"Static\""
+   ]
+  },
+  {
+   "at": 34,
+   "del": 1,
+   "ins": [
+    "QUEUE\"=\"Geometry"
+   ]
+  },
+  {
+   "at": 39,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 42,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 44,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     77,
+     83
+    ],
+    [
+     "Assets/Resources/shaders/shadowreciever/SilhouetteTextureLightmapShadows-QueG50.shader",
+     119,
+     134
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     80,
+     88
+    ],
+    "}\n  ZTest Less\n  ColorMask 0\n"
+   ]
+  },
+  {
+   "at": 50,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 52,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 63,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 66,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\n\n\nstruct appdata\n{\n\tfloat4 vertex : POSITION"
+   ]
+  },
+  {
+   "at": 69,
+   "del": 15,
+   "ins": []
+  },
+  {
+   "at": 87,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 90,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 92,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 94,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 114,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 116,
+   "del": 2,
+   "ins": [
+    "v2f)0;\n\tfloat4"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 1,
+   "ins": [
+    "p = UnityObjectToClipPos(v"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 125,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 128,
+   "del": 1,
+   "ins": [
+    "pos"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 3,
+   "ins": [
+    "p"
+   ]
+  },
+  {
+   "at": 137,
+   "del": 1,
+   "ins": [
+    "\treturn o;\n"
+   ]
+  },
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    "\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\n\treturn col;\n}\n"
+   ]
+  },
+  {
+   "at": 143,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 146,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     62,
+     79
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/SilhouetteTexture-QueG50-DSC.shader",
+     121,
+     136
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    "100",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     68,
+     83
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/SilhouetteTexture-QueG50-DSC.shader",
+     121,
+     136
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    "100",
+    [
+     "Assets/Resources/shaders/UnlitTransparent.shader",
+     114,
+     121
+    ],
+    "Less",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ],
+    [
+     45,
+     50
+    ],
+    "vertex vert",
+    [
+     46,
+     50
+    ],
+    "fragment frag",
+    [
+     55,
+     63
+    ],
+    "#include \"UnityCG.cginc\"\n\nfloat4 _ShadowmapOffsets;\nfloat4 _ShadowmapColors;\n\nstruct appdata\n{\n\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n};\n\nstruct v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\tfloat4 tmpvar_1;\n\tfloat4 tmpvar_2;\n\ttmpvar_2 = (UnityObjectToClipPos(v.vertex));\n\ttmpvar_1 = tmpvar_2;\n\tfloat4 tmpvar_3;\n\ttmpvar_3.w = 0.0;\n\ttmpvar_3.xyz = normalize(v.normal);\n\ttmpvar_1.xy = ((tmpvar_2.xy + (((mul(UNITY_MATRIX_VP, mul(unity_ObjectToWorld, tmpvar_3))).xy * _ShadowmapOffsets.x))));\n\to.pos = tmpvar_1;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = _ShadowmapColors.xxxx;\n\treturn col;\n}\nENDCG",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     366,
+     372
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     79
+    ],
+    [
+     "Assets/Resources/shaders/skinning/Skinning1_Tex_QueG101_DSC.shader",
+     77,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    "100",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     68,
+     83
+    ],
+    [
+     "Assets/Resources/shaders/skinning/Skinning1_Tex_QueG101_DSC.shader",
+     77,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    "100",
+    [
+     "Assets/Resources/shaders/UnlitTransparent.shader",
+     114,
+     121
+    ],
+    "Less",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ],
+    [
+     45,
+     50
+    ],
+    "vertex vert",
+    [
+     46,
+     50
+    ],
+    "fragment frag",
+    [
+     55,
+     63
+    ],
+    "#include \"UnityCG.cginc\"\n\nfloat4 _ShadowmapOffsets;\nfloat4x4 _BoneToWorld0;\nfloat4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\nfloat4 _ShadowmapColors;\n\nstruct appdata\n{\n\tfloat4 uv1 : TEXCOORD1;\n\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n};\n\nstruct v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0, _BoneToWorld1, _BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\tfloat4x4 boneToWorld = boneToWorldMatrices[int(v.uv1.x)];\n\to.pos = mul(UNITY_MATRIX_VP, mul(boneToWorld, v.vertex));\n\tfloat4 worldNormal = mul(boneToWorld, float4(normalize(v.normal), 0.0));\n\to.pos.xy += mul(UNITY_MATRIX_VP, worldNormal).xy * _ShadowmapOffsets.x;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = _ShadowmapColors.xxxx;\n\treturn col;\n}\nENDCG",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     366,
+     372
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     79
+    ],
+    "ShadowQuality0\"=\"Dynamic1",
+    [
+     "Assets/Resources/shaders/silhouette/SilhouetteTexture-QueG50-DSC.shader",
+     126,
+     133
+    ],
+    "Dynamic1",
+    [
+     "Assets/Resources/shaders/UnlitTextureDetailLightmap.shader",
+     116,
+     124
+    ],
+    "+",
+    [
+     "Assets/Resources/shaders/VertexAlphaTerrainLightmap.shader",
+     96,
+     112
+    ],
+    "ShadowQuality0\"=\"Dynamic1",
+    [
+     "Assets/Resources/shaders/silhouette/SilhouetteTexture-QueG50-DSC.shader",
+     126,
+     133
+    ],
+    "Dynamic1",
+    [
+     "Assets/Resources/shaders/UnlitTextureDetailLightmap.shader",
+     116,
+     124
+    ],
+    "+",
+    [
+     "Assets/Resources/shaders/VertexAlphaTerrainLightmap.shader",
+     126,
+     132
+    ],
+    "ZTest Less",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ],
+    [
+     45,
+     50
+    ],
+    "vertex vert",
+    [
+     46,
+     50
+    ],
+    "fragment frag",
+    [
+     55,
+     63
+    ],
+    "#include \"UnityCG.cginc\"\n\nfloat4 _ShadowmapOffsets;\nfloat4 _ShadowmapColors;\n\nstruct appdata\n{\n\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n};\n\nstruct v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\tfloat4 tmpvar_1;\n\tfloat4 tmpvar_2;\n\ttmpvar_2 = (UnityObjectToClipPos(v.vertex));\n\ttmpvar_1 = tmpvar_2;\n\tfloat4 tmpvar_3;\n\ttmpvar_3.w = 0.0;\n\ttmpvar_3.xyz = normalize(v.normal);\n\ttmpvar_1.xy = ((tmpvar_2.xy + (((mul(UNITY_MATRIX_VP, mul(unity_ObjectToWorld, tmpvar_3))).xy * _ShadowmapOffsets.y))));\n\to.pos = tmpvar_1;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = _ShadowmapColors.yyyy;\n\treturn col;\n}\nENDCG",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     366,
+     372
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     79
+    ],
+    [
+     "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette_DSC.shader",
+     89,
+     96
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    [
+     "Assets/Resources/shaders/VertexAlphaTerrainLightmap.shader",
+     96,
+     112
+    ],
+    [
+     "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette_DSC.shader",
+     89,
+     96
+    ],
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     78,
+     85
+    ],
+    [
+     "Assets/Resources/shaders/VertexAlphaTerrainLightmap.shader",
+     126,
+     132
+    ],
+    "ZTest Less",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ],
+    [
+     45,
+     50
+    ],
+    "vertex vert",
+    [
+     46,
+     50
+    ],
+    "fragment frag",
+    [
+     55,
+     63
+    ],
+    "#include \"UnityCG.cginc\"\n\nfloat4 _ShadowmapOffsets;\nfloat4x4 _BoneToWorld0;\nfloat4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\nfloat4 _ShadowmapColors;\n\nstruct appdata\n{\n\tfloat4 uv1 : TEXCOORD1;\n\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n};\n\nstruct v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert(appdata v)\n{\n\tv2f o = (v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0, _BoneToWorld1, _BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\tfloat4x4 boneToWorld = boneToWorldMatrices[int(v.uv1.x)];\n\to.pos = mul(UNITY_MATRIX_VP, mul(boneToWorld, v.vertex));\n\tfloat4 worldNormal = mul(boneToWorld, float4(normalize(v.normal), 0.0));\n\to.pos.xy += mul(UNITY_MATRIX_VP, worldNormal).xy * _ShadowmapOffsets.y;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = _ShadowmapColors.yyyy;\n\treturn col;\n}\nENDCG",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     366,
+     372
+    ]
+   ]
+  }
+ ]
+}

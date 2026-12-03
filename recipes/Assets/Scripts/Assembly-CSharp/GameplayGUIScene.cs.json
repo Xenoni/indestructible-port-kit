@@ -1,0 +1,66 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GameplayGUIScene.cs",
+ "base": "c4e95ace59a33687bc14b0e0a2a224b61565ab45feea9f65fb2c1da1a946d15e",
+ "result": "f28e9a3578414d99fd4b42dea97f5e0608a83ce5b6b6e3ff4007b5886e006bc3",
+ "ops": [
+  {
+   "at": 2604,
+   "del": 0,
+   "ins": [
+    [
+     2267,
+     2271
+    ],
+    ", ",
+    [
+     2276,
+     2280
+    ],
+    ", "
+   ]
+  },
+  {
+   "at": 2613,
+   "del": 0,
+   "ins": [
+    "\t// Port: whether",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     5346,
+     5353
+    ],
+    "online and custom is decided at game over. A LAN match is custom (it has a\n\t// GCMatchmaker, and custom matches give no rewards), but asked again after the delay the winner's game no\n\t// longer read as custom, and the rewards dialog opened with its placeholder texts.\n"
+   ]
+  },
+  {
+   "at": 2642,
+   "del": 0,
+   "ins": [
+    "bool online",
+    [
+     2630,
+     2634
+    ],
+    "custom, "
+   ]
+  },
+  {
+   "at": 2667,
+   "del": 0,
+   "ins": [
+    "online",
+    [
+     635,
+     639
+    ]
+   ]
+  },
+  {
+   "at": 2840,
+   "del": 4,
+   "ins": [
+    "custom"
+   ]
+  }
+ ]
+}

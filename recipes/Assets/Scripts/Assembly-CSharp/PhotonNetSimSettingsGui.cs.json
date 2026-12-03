@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PhotonNetSimSettingsGui.cs",
+ "base": "ef5d7b2e1319e354db733dbb2d21048059192640eb16327059575ae2ce2ce30f",
+ "result": "91af948035210b36e6fd59834857da911a25c1f82875c4c378de131a989249ba",
+ "ops": [
+  {
+   "at": 81,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 83,
+   "del": 1,
+   "ins": [
+    "Port: the peer is LanPhotonPeer now (Compat/Lan).\n\tinternal LanPhotonPeer"
+   ]
+  }
+ ]
+}

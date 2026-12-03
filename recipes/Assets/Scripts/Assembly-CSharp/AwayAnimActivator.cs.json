@@ -1,0 +1,28 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AwayAnimActivator.cs",
+ "base": "a4f5113165f92c13b1b20efc893aa2947861e6d5ae61c0f501a7be434fa67f11",
+ "result": "a07d86e9d501065c096a267f69e2f9d43db7c51a2d3a78dc3a68d4b87afd125c",
+ "ops": [
+  {
+   "at": 773,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  },
+  {
+   "at": 1048,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1082,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "path": "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette.shader",
+ "base": "385c2a49c4ce1c3372c80f4a7307941cdedd7391d1a2d24b9ac2a9e588b54ca1",
+ "result": "51235c2a8921e29f9356989f51edf4d145e22f79377b122e0f1537fc3739cd2c",
+ "ops": [
+  {
+   "at": 64,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 69,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 80,
+   "del": 1,
+   "ins": [
+    "ShadowQuality0\"=\"DynamicSkinned1"
+   ]
+  },
+  {
+   "at": 83,
+   "del": 0,
+   "ins": [
+    "\"QUEUE\""
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    "Overlay+1002"
+   ]
+  },
+  {
+   "at": 91,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 94,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 96,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette_DSC.shader",
+     89,
+     96
+    ],
+    [
+     "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette_DSC.shader",
+     78,
+     88
+    ],
+    "}\n  ZTest Greater",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ]
+   ]
+  },
+  {
+   "at": 102,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 118,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\n\nfloat _SilhouetteWidth"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    "float4x4 _BoneToWorld0;\nfloat4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\nfloat4 _SilhouetteColor;\n\n"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 129,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 1,
+   "ins": [
+    "\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 139,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 166,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 168,
+   "del": 1,
+   "ins": [
+    "v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0"
+   ]
+  },
+  {
+   "at": 171,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld1, _BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\tfloat4x4 boneToWorld = boneToWorldMatrices[int(v"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    "uv1.x)];\n\to.pos = mul(UNITY_MATRIX_VP, mul(boneToWorld, v.vertex)"
+   ]
+  },
+  {
+   "at": 177,
+   "del": 4,
+   "ins": [
+    "\tfloat4 worldNormal"
+   ]
+  },
+  {
+   "at": 184,
+   "del": 1,
+   "ins": [
+    "mul(boneToWorld, float4(normalize(v"
+   ]
+  },
+  {
+   "at": 186,
+   "del": 1,
+   "ins": [
+    "normal), 0.0))"
+   ]
+  },
+  {
+   "at": 189,
+   "del": 1,
+   "ins": [
+    "\to.pos.xy += mul(UNITY_MATRIX_VP, worldNormal).xy * _SilhouetteWidth;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 192,
+   "del": 1,
+   "ins": [
+    "\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col",
+    [
+     49,
+     53
+    ],
+    "float4)0;\n\tcol = _SilhouetteColor;\n\treturn col;\n}\n"
+   ]
+  },
+  {
+   "at": 195,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 198,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

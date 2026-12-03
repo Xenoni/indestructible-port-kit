@@ -1,0 +1,214 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SelectModePanel.cs",
+ "base": "be7269e035f3538daa00b4e7ee4c701e9819e07fe4994a3b5287c7fa61ed5664",
+ "result": "11772c39b4d33215822d5e5013f4a01fd32c2f740a5d41c764fe6ce26fcb8ea9",
+ "ops": [
+  {
+   "at": 86,
+   "del": 0,
+   "ins": [
+    "\t// Port: ranked matchmaking needed Glu's Photon Cloud. MULTIPLAYER now asks whether to host a local Wi-Fi\n\t// match (the custom match panels: map, mode, players) or to join one by the host's IP (Compat/Lan).\n"
+   ]
+  },
+  {
+   "at": 117,
+   "del": 1,
+   "ins": [
+    "if"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/TapjoyPlugin.cs",
+     1969,
+     1979
+    ],
+    "WebGLPlayer",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1139,
+     1145
+    ],
+    "LanDialogs.WebUnavailable",
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     902,
+     914
+    ],
+    "LanDialogs.Choice(OnCustomMatchButtonTap,",
+    [
+     "Assets/Scripts/Assembly-CSharp/BootScene.cs",
+     458,
+     469
+    ],
+    "LanDialogs.JoinEntry(JoinLanMatch",
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     896,
+     904
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     7693,
+     7704
+    ],
+    "JoinLanMatch(string hostAddress",
+    [
+     "Assets/Scripts/Assembly-CSharp/SelectManager.cs",
+     1083,
+     1091
+    ],
+    "JoinMatch(hostAddress",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     927,
+     987
+    ],
+    "game"
+   ]
+  },
+  {
+   "at": 123,
+   "del": 5,
+   "ins": [
+    "System.IO.",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     991,
+     999
+    ]
+   ]
+  },
+  {
+   "at": 130,
+   "del": 2,
+   "ins": [
+    "\t\t\t\tif (string"
+   ]
+  },
+  {
+   "at": 133,
+   "del": 1,
+   "ins": [
+    "IsNullOrEmpty(game",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3003,
+     3010
+    ],
+    "game",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     1018,
+     1038
+    ]
+   ]
+  },
+  {
+   "at": 138,
+   "del": 1,
+   "ins": [
+    "custom"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 2,
+   "ins": [
+    "\t\t\t\t",
+    [
+     67,
+     71
+    ]
+   ]
+  },
+  {
+   "at": 145,
+   "del": 1,
+   "ins": [
+    "Instance.LastPlayedType"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 2,
+   "ins": [
+    "\t\t\t\t",
+    [
+     67,
+     71
+    ]
+   ]
+  },
+  {
+   "at": 157,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     1069,
+     1092
+    ],
+    "game",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     1093,
+     1113
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SelectManager.cs",
+     825,
+     835
+    ]
+   ]
+  },
+  {
+   "at": 159,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 165,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     1112,
+     1143
+    ],
+    "LanDialogs.JoinFailed(hostAddress",
+    [
+     "Assets/Scripts/Assembly-CSharp/GameController.cs",
+     1147,
+     1162
+    ]
+   ]
+  },
+  {
+   "at": 199,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/TapjoyPlugin.cs",
+     1966,
+     1979
+    ],
+    "WebGLPlayer",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1139,
+     1145
+    ],
+    "LanDialogs.WebUnavailable",
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     902,
+     913
+    ]
+   ]
+  }
+ ]
+}

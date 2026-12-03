@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Plugins/Assembly-CSharp-firstpass/WaterSimple.cs",
+ "base": "3a681d37f27ec33917535dcddddb83144caac4bc8e9ee90e3f7ca8eb094a6ace",
+ "result": "20015ce9f806afdcaff5d9bc212161b6d3e20cfba70ed1262d7a2140408396da",
+ "ops": [
+  {
+   "at": 43,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 58,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

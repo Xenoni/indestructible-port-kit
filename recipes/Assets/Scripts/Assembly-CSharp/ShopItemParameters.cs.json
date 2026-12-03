@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItemParameters.cs",
+ "base": "a3d6d8b5fe0ea42d6d1f6ebbc0ebd85f3d8608e37f6ccd2cd40f72e2bb22f941",
+ "result": "2e5d9aca0cdc8b8cae1d1ac879f4ff76b749cb1a4aa4113d565215838bacbb1c",
+ "ops": [
+  {
+   "at": 335,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

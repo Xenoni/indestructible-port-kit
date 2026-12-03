@@ -1,0 +1,112 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelProfile.cs",
+ "base": "7ccead5fc146c3147652776f47f46a69624124781a707e554465b0b1e8b8da02",
+ "result": "9025876c43e5546863750feee8213d904edd6a978613cbc7255bff1e577efa1a",
+ "ops": [
+  {
+   "at": 234,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 236,
+   "del": 1,
+   "ins": [
+    "Port:"
+   ]
+  },
+  {
+   "at": 238,
+   "del": 3,
+   "ins": [
+    "the ACHIEVEMENTS, LEADERBOARDS, PRIVACY / TERMS and MORE GAMES buttons were removed"
+   ]
+  },
+  {
+   "at": 243,
+   "del": 22,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 267,
+   "del": 1,
+   "ins": [
+    "Game Center, glu"
+   ]
+  },
+  {
+   "at": 269,
+   "del": 1,
+   "ins": [
+    "com and PlayHaven are gone)"
+   ]
+  },
+  {
+   "at": 271,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 274,
+   "del": 142,
+   "ins": []
+  },
+  {
+   "at": 505,
+   "del": 19,
+   "ins": []
+  },
+  {
+   "at": 526,
+   "del": 1,
+   "ins": [
+    " \"MAX STATS\" test button: max money and level"
+   ]
+  },
+  {
+   "at": 528,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 546,
+   "del": 1,
+   "ins": [
+    "OnMaxProgressButtonTap"
+   ]
+  },
+  {
+   "at": 572,
+   "del": 1,
+   "ins": [
+    "LegacyCheat"
+   ]
+  },
+  {
+   "at": 574,
+   "del": 1,
+   "ins": [
+    "Apply"
+   ]
+  },
+  {
+   "at": 576,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 585,
+   "del": 0,
+   "ins": [
+    [
+     757,
+     765
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Facebook.cs",
+ "base": "bb2866dced5911b0f04523e84ac2a8fd2649fabb709c91beac203f711e49eabd",
+ "result": "ace8ae189f5102a3f6c8c1481184b4b828347c7939380281754e0cd8908cd9e3",
+ "ops": [
+  {
+   "at": 410,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 413,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 417,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 423,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 439,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 441,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 443,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 446,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 450,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 457,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 464,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/RuntimeDataProtection/Encrypted.cs",
+     465,
+     474
+    ],
+    "IntPtr)"
+   ]
+  },
+  {
+   "at": 466,
+   "del": 0,
+   "ins": [
+    "\t\t\t}\n"
+   ]
+  },
+  {
+   "at": 468,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 471,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 475,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 482,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 489,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/RuntimeDataProtection/Encrypted.cs",
+     465,
+     474
+    ],
+    "bool)"
+   ]
+  },
+  {
+   "at": 491,
+   "del": 0,
+   "ins": [
+    "\t\t\t}\n"
+   ]
+  },
+  {
+   "at": 493,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 496,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 500,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 506,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 517,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 519,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 521,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 524,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 528,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 535,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 542,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 544,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 546,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 549,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 553,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 560,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 567,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 569,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 571,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 574,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 579,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 581,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 583,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 587,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 593,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 604,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 606,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 608,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 611,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 616,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 618,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 620,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 624,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 630,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 661,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 663,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 665,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 668,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 673,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 675,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 677,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 681,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 687,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 703,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 705,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 707,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 710,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 714,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 720,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 731,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 733,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  }
+ ]
+}

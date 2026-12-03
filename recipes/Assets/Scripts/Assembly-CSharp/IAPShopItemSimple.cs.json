@@ -1,0 +1,214 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/IAPShopItemSimple.cs",
+ "base": "3bd1abba4b6b8d292ab60d056af5f3d3f20fa9a7ffff501fcf0f8b0819f7945c",
+ "result": "0780ae617eeeeece9733a4525c6531e3d9c12b7307c408ddfd4bfc40ca69fe62",
+ "ops": [
+  {
+   "at": 40,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 63,
+   "del": 1,
+   "ins": [
+    "priceSoft"
+   ]
+  },
+  {
+   "at": 68,
+   "del": 0,
+   "ins": [
+    "\tpublic string PriceSoft_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { ",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     1297,
+     1303
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString",
+    [
+     622,
+     627
+    ],
+    " : null; }\n\t\tset { PriceSoft = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 78,
+   "del": 0,
+   "ins": [
+    [
+     58,
+     71
+    ],
+    "string PriceHard_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { ",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     1259,
+     1265
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString",
+    [
+     548,
+     553
+    ],
+    " : null; }\n\t\tset { PriceHard = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     299
+    ],
+    [
+     94,
+     98
+    ]
+   ]
+  },
+  {
+   "at": 91,
+   "del": 0,
+   "ins": [
+    "string Discount_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return ",
+    [
+     704,
+     708
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString",
+    [
+     753,
+     758
+    ],
+    " : null; }\n\t\tset { Discount = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 93,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 94,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 96,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 97,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 700,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: every pack is free (Compat/CInAppPurchaseFree.cs), so a \"% off\" label means nothing.",
+    [
+     "Assets/Scripts/Assembly-CSharp/IAPShopConfigItem.cs",
+     1411,
+     1421
+    ],
+    " is CInAppPurchaseFree",
+    [
+     "Assets/Scripts/Assembly-CSharp/CStringUtils.cs",
+     158,
+     174
+    ]
+   ]
+  }
+ ]
+}

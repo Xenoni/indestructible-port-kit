@@ -1,0 +1,562 @@
+{
+ "path": "Assets/Resources/localization/es.txt",
+ "base": "b1eaa098a6a777f2f9b4f1133c973185c8dec673b698abe8ec92fb6fd99867d7",
+ "result": "aa99e390d334ac6e00f46e81d1405d5568d11058fec32ea2affbbe930365293d",
+ "ops": [
+  {
+   "at": 54061,
+   "del": 0,
+   "ins": [
+    "# Port addition",
+    [
+     9312,
+     9335
+    ],
+    [
+     151,
+     155
+    ],
+    "IDS_SETTINGS_DIALOG_DISPLAY",
+    [
+     3,
+     8
+    ],
+    "PANTALLA",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     9312,
+     9335
+    ],
+    [
+     151,
+     155
+    ],
+    "IDS_DISPLAY_DIALOG_FPS_LIMIT",
+    [
+     3,
+     8
+    ],
+    "LÍMITE DE FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     9312,
+     9335
+    ],
+    [
+     151,
+     155
+    ],
+    "IDS_DISPLAY_DIALOG_SHOW_FPS",
+    [
+     3,
+     8
+    ],
+    "MOSTRAR FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition. Test button: max money and level",
+    [
+     151,
+     155
+    ],
+    "IDS_PROFILE_MAX_STATS",
+    [
+     3,
+     8
+    ],
+    "MAX STATS",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_CHOICE_TEXT",
+    [
+     42734,
+     42741
+    ],
+    "con otros dispositivos conectados",
+    [
+     2864,
+     2869
+    ],
+    "misma red",
+    [
+     6633,
+     6638
+    ],
+    " Un jugador crea la partida y",
+    [
+     4804,
+     4811
+    ],
+    "se unen",
+    [
+     33627,
+     33632
+    ],
+    "IP",
+    [
+     210,
+     216
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_CHOICE_HOST",
+    [
+     3,
+     8
+    ],
+    "CREAR",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_CHOICE_JOIN",
+    [
+     3,
+     8
+    ],
+    "UNIRSE",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_HOST_TITLE",
+    [
+     18963,
+     18970
+    ],
+    "LOCAL",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_HOST_TEXT",
+    [
+     3,
+     8
+    ],
+    "Pide",
+    [
+     4802,
+     4813
+    ],
+    [
+     48514,
+     48518
+    ],
+    "unan con esta IP:\\n",
+    [
+     5030,
+     5035
+    ],
+    "\\nJugadores",
+    [
+     10550,
+     10555
+    ],
+    "/{2",
+    [
+     8328,
+     8334
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_HOST_NO_NETWORK",
+    [
+     3,
+     8
+    ],
+    [
+     46222,
+     46226
+    ],
+    [
+     6257,
+     6261
+    ],
+    "s conectado",
+    [
+     3626,
+     3631
+    ],
+    "red",
+    [
+     6633,
+     6637
+    ],
+    [
+     46619,
+     46626
+    ],
+    "nadie",
+    [
+     607,
+     612
+    ],
+    "podrá unirse.\\n\\nJugadores",
+    [
+     10550,
+     10555
+    ],
+    "/{2",
+    [
+     8328,
+     8334
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_HOST_START",
+    [
+     3,
+     8
+    ],
+    "EMPEZAR",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_CANCEL",
+    [
+     1554,
+     1565
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_TITLE",
+    [
+     3,
+     8
+    ],
+    "UNIRSE",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_TEXT",
+    [
+     3,
+     8
+    ],
+    "Escribe la IP que aparece",
+    [
+     4379,
+     4384
+    ],
+    "pantalla del anfitri",
+    [
+     51107,
+     51111
+    ],
+    "Los dos dispositivos deben",
+    [
+     25587,
+     25592
+    ],
+    "la misma red",
+    [
+     6633,
+     6638
+    ],
+    "\\n\\n",
+    [
+     8987,
+     8995
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_EDIT",
+    [
+     3,
+     8
+    ],
+    "EDITAR IP",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_CONNECT",
+    [
+     3,
+     8
+    ],
+    "CONECTAR",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_CONNECTING",
+    [
+     17764,
+     17770
+    ],
+    " a",
+    [
+     336,
+     341
+    ],
+    [
+     209,
+     216
+    ],
+    "Port addition: local",
+    [
+     10084,
+     10089
+    ],
+    "multiplayer",
+    [
+     151,
+     155
+    ],
+    "IDS_LAN_JOIN_WAITING",
+    [
+     3,
+     8
+    ],
+    "Conectado a",
+    [
+     336,
+     341
+    ],
+    "\\n\\nEsperando ",
+    [
+     50764,
+     50768
+    ],
+    "el anfitrión empiece la partida",
+    [
+     22118,
+     22127
+    ],
+    "IDS_LAN_JOIN_FAILED",
+    [
+     1365,
+     1372
+    ],
+    "se pudo",
+    [
+     1045,
+     1050
+    ],
+    [
+     337,
+     341
+    ],
+    "\\n\\nComprueba",
+    [
+     47148,
+     47153
+    ],
+    "anfitrión siga esperando y",
+    [
+     46223,
+     46228
+    ],
+    "dos dispositivos esté",
+    [
+     6927,
+     6931
+    ],
+    "la misma red",
+    [
+     6633,
+     6637
+    ],
+    ",",
+    [
+     23716,
+     23721
+    ],
+    "mismo router",
+    [
+     49873,
+     49877
+    ],
+    "uno",
+    [
+     6258,
+     6262
+    ],
+    [
+     3914,
+     3918
+    ],
+    "de otro router ",
+    [
+     31737,
+     31741
+    ],
+    "un repetidor en modo router, crea la",
+    [
+     42664,
+     42669
+    ],
+    "ese",
+    [
+     22120,
+     22127
+    ],
+    "IDS_LAN_WEB_UNAVAILABLE",
+    [
+     24212,
+     24219
+    ],
+    "multijugador local",
+    [
+     6256,
+     6262
+    ],
+    "disponible",
+    [
+     4379,
+     4384
+    ],
+    [
+     6249,
+     6253
+    ],
+    "para navegador: un navegador no puede conectarse directamente con otros dispositivos",
+    [
+     1848,
+     1853
+    ],
+    "red.\\n\\nPara jugar juntos, usa la app en iPhone, Android o un ordenador",
+    [
+     210,
+     214
+    ]
+   ]
+  }
+ ]
+}

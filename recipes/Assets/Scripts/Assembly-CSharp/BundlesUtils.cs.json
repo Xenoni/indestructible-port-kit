@@ -1,0 +1,159 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/BundlesUtils.cs",
+ "base": "45d818bdca1572bc2528e27681a1ccdc329b5f476dd12ec5948932c227dfd7dc",
+ "result": "2b7a7211d311e5f0aeb1986139a330e398d6a3d9e99dc6157d49e339abb53942",
+ "ops": [
+  {
+   "at": 2,
+   "del": 1,
+   "ins": [
+    "System"
+   ]
+  },
+  {
+   "at": 4,
+   "del": 1,
+   "ins": [
+    "Collections.Generic"
+   ]
+  },
+  {
+   "at": 7,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     5,
+     12
+    ]
+   ]
+  },
+  {
+   "at": 23,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     294,
+     301
+    ],
+    "DataFolder = \"BundlesData",
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     307,
+     316
+    ],
+    "Dictionary<string, Object>",
+    [
+     "Assets/Scripts/Assembly-CSharp/CachedObject.cs",
+     482,
+     488
+    ],
+    "// It used to load the resource from a downloaded AssetBundle; now it looks it up by name\n\t// in Resources/BundlesData (see menu Indestructible > Prepare Game Data).\n"
+   ]
+  },
+  {
+   "at": 40,
+   "del": 0,
+   "ins": [
+    [
+     110,
+     114
+    ],
+    "_cache",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5247,
+     5258
+    ],
+    "// 3.0.1: besides XML there are configurations (QualityManager, NetworkManager, GameModeConf...)",
+    [
+     "Assets/Scripts/Assembly-CSharp/CachedObject.cs",
+     517,
+     523
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilitiesFXDispatcher.cs",
+     1707,
+     1714
+    ],
+    "Object",
+    [
+     "Assets/Scripts/Assembly-CSharp/DetachChildrenAndDestroy.cs",
+     92,
+     101
+    ],
+    "Object asset in Resources.LoadAll<Object>(DataFolder",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2027,
+     2034
+    ],
+    "_cache[asset.name.ToLowerInvariant()] =",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/AssetMapping/IdAssetPair.cs",
+     161,
+     168
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AnimatedNotificationAchievement.cs",
+     288,
+     294
+    ],
+    "key = Path.GetFileNameWithoutExtension(path).ToLowerInvariant",
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageManager.cs",
+     479,
+     486
+    ],
+    "found",
+    [
+     108,
+     114
+    ],
+    "_cache",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Internal/StringManager.cs",
+     599,
+     607
+    ],
+    "found",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     8487,
+     8496
+    ],
+    "found",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopController.cs",
+     1133,
+     1144
+    ],
+    "BundlesUtils: no se encontro '",
+    [
+     "Assets/Scripts/Assembly-CSharp/StorageManager.cs",
+     2225,
+     2234
+    ],
+    "' en Resources/\" + DataFolder",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     7348,
+     7354
+    ],
+    "Ejecuta Indestructible > Preparar datos del juego",
+    [
+     105,
+     110
+    ]
+   ]
+  },
+  {
+   "at": 43,
+   "del": 6,
+   "ins": [
+    "null"
+   ]
+  }
+ ]
+}

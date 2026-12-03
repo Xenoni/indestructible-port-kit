@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/striker-heavy-metal/BodyPrefab.prefab",
+ "base": "024c9435918517f1d4d801a2798f8e18ae2fed3677b0cca95898991b505c0022",
+ "result": "cf6d3cce2ce5be1c07552a7563d9df4e1e67e7132c203d5fb826fabf407e887e",
+ "ops": [
+  {
+   "at": 2023,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

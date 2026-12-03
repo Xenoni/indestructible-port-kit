@@ -1,0 +1,221 @@
+{
+ "path": "Assets/Resources/DozerAIBoss2.prefab",
+ "base": "8404584ea8445055fb6e931a3e56faca416d93e0acab90d1048f5486d02fe9aa",
+ "result": "de54865441f1067ac969b5009c364e117b15a1bab005add6f8f2a31079505a82",
+ "ops": [
+  {
+   "at": 4107,
+   "del": 1,
+   "ins": [
+    "0.05"
+   ]
+  },
+  {
+   "at": 4519,
+   "del": 1,
+   "ins": [
+    "48000"
+   ]
+  },
+  {
+   "at": 4999,
+   "del": 1,
+   "ins": [
+    "15000"
+   ]
+  },
+  {
+   "at": 7477,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 24875,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 24881,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 24887,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 24893,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 24895,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     488,
+     493
+    ],
+    "m_WheelDampingRate",
+    [
+     416,
+     420
+    ]
+   ]
+  },
+  {
+   "at": 24900,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     40980,
+     40984
+    ],
+    "    m_ExtremumValue: 0.98\n    m_AsymptoteSlip",
+    [
+     42536,
+     42541
+    ],
+    "m_AsymptoteValue: 0.588\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 24905,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 24934,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     5196,
+     5201
+    ],
+    "m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     5061,
+     5065
+    ],
+    "    m_AsymptoteValue",
+    [
+     6208,
+     6213
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 24939,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 25215,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 25221,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 25227,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 25233,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 25235,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 1.36\n  m_WheelDampingRate",
+    [
+     416,
+     420
+    ]
+   ]
+  },
+  {
+   "at": 25240,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     40980,
+     40984
+    ],
+    "    m_ExtremumValue",
+    [
+     7792,
+     7796
+    ],
+    "    m_AsymptoteSlip",
+    [
+     42536,
+     42541
+    ],
+    "m_AsymptoteValue",
+    [
+     5061,
+     5065
+    ],
+    "    m_Stiffness"
+   ]
+  },
+  {
+   "at": 25245,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 25274,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     5196,
+     5201
+    ],
+    "m_ExtremumValue: 0.555\n    m_AsymptoteSlip",
+    [
+     5061,
+     5065
+    ],
+    "    m_AsymptoteValue: 0.396\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 25279,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

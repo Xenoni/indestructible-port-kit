@@ -1,0 +1,57 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIPanelBase.cs",
+ "base": "120a09db9980bfdf21015e1e1622201101581f9c1243992c97f31c6eb3284865",
+ "result": "b0dd3ba757f39399877b5bec68312f52122b55f867148932e4b7c5120ed30978",
+ "ops": [
+  {
+   "at": 989,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1022,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1055,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2701,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2710,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 3962,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 4212,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 4315,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

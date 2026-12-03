@@ -1,0 +1,335 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CInAppPurchaseCocoa.cs",
+ "base": "d530d5e0f2946504644f6a3f896c44f9c181a362af4294a4f6dfb5afcfb7bf44",
+ "result": "3ee73f2d429642215b966a068a52b99bfc79bfb14bf744ad1de99ed31839170d",
+ "ops": [
+  {
+   "at": 1862,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1865,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1869,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1875,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1903,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1905,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBaseAbilityUseHelper.cs",
+     58,
+     64
+    ]
+   ]
+  },
+  {
+   "at": 1907,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1910,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1914,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1921,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1928,
+   "del": 0,
+   "ins": [
+    [
+     583,
+     590
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 1930,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 1932,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1935,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1939,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1946,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1953,
+   "del": 0,
+   "ins": [
+    [
+     583,
+     590
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 1955,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 1957,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1960,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1964,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1970,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1981,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1983,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBaseAbilityUseHelper.cs",
+     58,
+     64
+    ]
+   ]
+  },
+  {
+   "at": 1985,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 1988,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 1992,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1999,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2006,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2008,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBaseAbilityUseHelper.cs",
+     58,
+     64
+    ]
+   ]
+  },
+  {
+   "at": 2010,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 2013,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 2017,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2023,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2034,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2036,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBaseAbilityUseHelper.cs",
+     58,
+     64
+    ]
+   ]
+  },
+  {
+   "at": 2038,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 2041,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 2045,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2051,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2062,
+   "del": 0,
+   "ins": [
+    [
+     583,
+     590
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 2064,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 2066,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 2069,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 2073,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2079,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2095,
+   "del": 0,
+   "ins": [
+    [
+     583,
+     590
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 2097,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

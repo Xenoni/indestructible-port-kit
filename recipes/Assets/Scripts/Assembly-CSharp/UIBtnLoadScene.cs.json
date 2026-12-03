@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIBtnLoadScene.cs",
+ "base": "41927ae45465ca17edc0c57863cf98ea133af5b6206b8d21fbc1634d0e1715d6",
+ "result": "edf2e3701353d7d70dd092a029dc68ca47bdaa570c3c1c6a90d46ad16d3c9372",
+ "ops": [
+  {
+   "at": 350,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 352,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "path": "Assets/Resources/sprite atlases/materials/TalentsMaterial.mat",
+ "base": "9b9a063c92da2c28aa4c1a3ce91b295fa4948df47a9e3b1cc9a1611044fa05c7",
+ "result": "29634a537689b6a0f6d5f928787505a260f21ad516d2ede16f5ef511e5621e12",
+ "ops": [
+  {
+   "at": 40,
+   "del": 1,
+   "ins": [
+    "8"
+   ]
+  },
+  {
+   "at": 49,
+   "del": 1,
+   "ins": [
+    "m_CorrespondingSourceObject"
+   ]
+  },
+  {
+   "at": 60,
+   "del": 1,
+   "ins": [
+    "m_PrefabInstance"
+   ]
+  },
+  {
+   "at": 70,
+   "del": 0,
+   "ins": [
+    "  m_PrefabAsset",
+    [
+     50,
+     59
+    ]
+   ]
+  },
+  {
+   "at": 97,
+   "del": 1,
+   "ins": [
+    "3"
+   ]
+  },
+  {
+   "at": 100,
+   "del": 0,
+   "ins": [
+    "  m_Parent",
+    [
+     50,
+     60
+    ],
+    "m_ModifiedSerializedProperties",
+    [
+     44,
+     49
+    ],
+    "m_ValidKeywords: []\n  m_InvalidKeywords: []\n  m_LightmapFlags: 4\n  m_EnableInstancingVariants",
+    [
+     44,
+     49
+    ],
+    "m_DoubleSidedGI",
+    [
+     44,
+     49
+    ],
+    "m_CustomRenderQueue: -1\n  stringTagMap",
+    [
+     179,
+     184
+    ],
+    "  disabledShaderPasses: []\n  m_LockedProperties: \n"
+   ]
+  },
+  {
+   "at": 108,
+   "del": 1,
+   "ins": [
+    "3"
+   ]
+  },
+  {
+   "at": 114,
+   "del": 2,
+   "ins": [
+    "    - _MainTex"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 14,
+   "ins": []
+  },
+  {
+   "at": 143,
+   "del": 1,
+   "ins": [
+    "        "
+   ]
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": [
+    "        "
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "m_Ints: []\n    "
+   ]
+  },
+  {
+   "at": 181,
+   "del": 2,
+   "ins": [
+    "[]"
+   ]
+  },
+  {
+   "at": 188,
+   "del": 11,
+   "ins": [
+    "    -"
+   ]
+  },
+  {
+   "at": 201,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 231,
+   "del": 0,
+   "ins": [
+    "  m_BuildTextureStacks: []\n  m_AllowLocking: 1\n"
+   ]
+  }
+ ]
+}

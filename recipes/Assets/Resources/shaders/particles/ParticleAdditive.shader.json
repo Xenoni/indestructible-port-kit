@@ -1,0 +1,273 @@
+{
+ "path": "Assets/Resources/shaders/particles/ParticleAdditive.shader",
+ "base": "6dc4de5ffaee1eb9ece5fc977360bf10e07444c503b5eb3cd5a375ac9c497168",
+ "result": "25eefaa1bc4ad1119c8f06afd2c578b3c13b53aedc660315227c3a686899584a",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Rewritten for Unity 6 (the original was exported as a dummy). Same as ParticleAdditive-ZTestOff but with normal ZTest.\n"
+   ]
+  },
+  {
+   "at": 42,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 50,
+   "del": 0,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 52,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 58,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 60,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 69,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 72,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Shader/Sprite Vertex Colored.shader",
+     162,
+     177
+    ],
+    "One\n"
+   ]
+  },
+  {
+   "at": 80,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 3,
+   "ins": [
+    "vert"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 1,
+   "ins": [
+    "fragment"
+   ]
+  },
+  {
+   "at": 91,
+   "del": 1,
+   "ins": [
+    "frag"
+   ]
+  },
+  {
+   "at": 93,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n"
+   ]
+  },
+  {
+   "at": 99,
+   "del": 1,
+   "ins": [
+    "float4 _MainTex_ST;\n"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 3,
+   "ins": [
+    "appdata "
+   ]
+  },
+  {
+   "at": 106,
+   "del": 2,
+   "ins": [
+    " float4 vertex : POSITION; float4 color : COLOR; "
+   ]
+  },
+  {
+   "at": 110,
+   "del": 1,
+   "ins": [
+    "uv : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 117,
+   "del": 2,
+   "ins": [
+    "struct"
+   ]
+  },
+  {
+   "at": 120,
+   "del": 1,
+   "ins": [
+    "v2f { float4 pos : SV_POSITION; float4 color : COLOR; float2 uv : TEXCOORD0; };\nv2f vert"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "v) { v2f o; o.pos = UnityObjectToClipPos(v.vertex); o.color = v.color; o.uv = TRANSFORM_TEX(v.uv"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    "_MainTex);"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 1,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": [
+    "; }"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    "frag(v2f"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "i) : SV_Target { return"
+   ]
+  },
+  {
+   "at": 149,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "uv"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 0,
+   "ins": [
+    " * i.color"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 160,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 170,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 177,
+   "del": 0,
+   "ins": [
+    "\n}\n"
+   ]
+  }
+ ]
+}

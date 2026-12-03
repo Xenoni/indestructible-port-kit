@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Explosive.cs",
+ "base": "4c874cd26f08d612c9be7f0918176817f8daada5f1f6a3ccef61872559fac33f",
+ "result": "d9bfbd389e43ab388cd75a7c548644a52083a829dce6e5d2174baaef1f02889d",
+ "ops": [
+  {
+   "at": 736,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

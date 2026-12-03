@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/zambezi-pimp/BodyPrefab.prefab",
+ "base": "c0e300961d93a9a8a211aed0ab3cda8aee6a90820189ea29ff6794aa8e1cb7e4",
+ "result": "ca79e8f4d661a529f4efcc94e5706f5f56e60117916b6754de7bfed5172f87a1",
+ "ops": [
+  {
+   "at": 4145,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

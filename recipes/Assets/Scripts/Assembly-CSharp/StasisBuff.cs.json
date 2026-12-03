@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/StasisBuff.cs",
+ "base": "c8e12c373e7fece28290ff3e5617019f02059c9324d9b4a3dead2670b74bf941",
+ "result": "1b405099f46666cc8f1c43b7dd39fb9617e76b65fb0bd519f5b0550ceb163af4",
+ "ops": [
+  {
+   "at": 79,
+   "del": 1,
+   "ins": [
+    "linearDamping"
+   ]
+  },
+  {
+   "at": 109,
+   "del": 1,
+   "ins": [
+    "linearDamping"
+   ]
+  }
+ ]
+}

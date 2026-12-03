@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/punisher-camouflage/BodyPrefab.prefab",
+ "base": "c1ed26cdf3bd756cec8846e288c14a7a1aac9141c7001f1ab767afbde00f8033",
+ "result": "4c9ed93fabd030afd5273d5902782a4047c6fa17be6398c888613f522f86875c",
+ "ops": [
+  {
+   "at": 1613,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

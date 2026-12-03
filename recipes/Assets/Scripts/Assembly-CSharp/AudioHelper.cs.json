@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AudioHelper.cs",
+ "base": "e07648b25e1c85b61863a9cba7cfbcda17370266a549034d429b320c9aa27d6b",
+ "result": "4daaf0038cfcd3d386333ed9ad599b45930d49ffc688731668b3d8db0147d94d",
+ "ops": [
+  {
+   "at": 126,
+   "del": 0,
+   "ins": [
+    "\t\t\t\tLegacyAudio.Apply(_audioSource);\n"
+   ]
+  },
+  {
+   "at": 236,
+   "del": 0,
+   "ins": [
+    "\t\tLegacyAudio.Apply(_audioSource);\n"
+   ]
+  }
+ ]
+}

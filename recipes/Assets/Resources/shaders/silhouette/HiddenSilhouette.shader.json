@@ -1,0 +1,281 @@
+{
+ "path": "Assets/Resources/shaders/silhouette/HiddenSilhouette.shader",
+ "base": "956bcdf435fa3e4b0bee422de0fc1a80f2d656c0314ed5ef109e89ab9917fbfa",
+ "result": "186dad25a535a2fc6bfbcf73f12f442c9b576f78ff2388161072120d64df2763",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 62,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 67,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 78,
+   "del": 1,
+   "ins": [
+    "QUEUE"
+   ]
+  },
+  {
+   "at": 80,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "Overlay+1002"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 92,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 94,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/skinning/silhouette/Skinning1_HiddenSilhouette_DSC.shader",
+     79,
+     88
+    ],
+    "}\n  ZTest Greater",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     150,
+     156
+    ]
+   ]
+  },
+  {
+   "at": 100,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 113,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 116,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\n\nfloat _SilhouetteWidth"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 1,
+   "ins": [
+    "float4 _SilhouetteColor;\n\n"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 127,
+   "del": 2,
+   "ins": [
+    "\tfloat3"
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": [
+    "normal : NORMAL"
+   ]
+  },
+  {
+   "at": 133,
+   "del": 1,
+   "ins": [
+    "\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 137,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 164,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 166,
+   "del": 2,
+   "ins": [
+    "v2f)0;\n\tfloat4"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": [
+    "tmpvar_1;\n\tfloat4 tmpvar_2;\n\ttmpvar_2",
+    [
+     47,
+     51
+    ],
+    "UnityObjectToClipPos(v"
+   ]
+  },
+  {
+   "at": 171,
+   "del": 1,
+   "ins": [
+    "vertex)"
+   ]
+  },
+  {
+   "at": 175,
+   "del": 4,
+   "ins": [
+    "\ttmpvar_1"
+   ]
+  },
+  {
+   "at": 182,
+   "del": 3,
+   "ins": [
+    "tmpvar_2"
+   ]
+  },
+  {
+   "at": 187,
+   "del": 1,
+   "ins": [
+    "\tfloat4 tmpvar_3;\n\ttmpvar_3.w = 0.0;\n\ttmpvar_3.xyz = normalize(v.normal);\n\ttmpvar_1.xy",
+    [
+     47,
+     51
+    ],
+    "(tmpvar_2.xy + (((mul(UNITY_MATRIX_VP, mul(unity_ObjectToWorld, tmpvar_3))).xy * _SilhouetteWidth))));\n\to.pos = tmpvar_1;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 190,
+   "del": 1,
+   "ins": [
+    "\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col",
+    [
+     47,
+     51
+    ],
+    "float4)0;\n\tcol = _SilhouetteColor;\n\treturn col;\n}\n"
+   ]
+  },
+  {
+   "at": 193,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 196,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

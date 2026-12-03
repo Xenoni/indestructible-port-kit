@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/LoadbalancingPeer.cs",
+ "base": "1fc324e46e6659d942aebbc9d6c1a82fb4906a7456ebcf1043bec57c91038c2b",
+ "result": "006e427d7e0d5aed7a74d3977e87f171da03619512f0cfa1f5c63efd4b58fa10",
+ "ops": [
+  {
+   "at": 37,
+   "del": 0,
+   "ins": [
+    "// Port: built on LanPhotonPeer (Compat/Lan) instead of Photon's PhotonPeer; Glu's Photon Cloud is gone.\n"
+   ]
+  },
+  {
+   "at": 45,
+   "del": 1,
+   "ins": [
+    "LanPhotonPeer"
+   ]
+  }
+ ]
+}

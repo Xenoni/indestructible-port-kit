@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/powerup_r.prefab",
+ "base": "43787edf595decd0acd8fb8d4048b6fc12a19d6b1af26feaed3c1ac099fcf7d3",
+ "result": "42f34d11aa2eee6f0971455c76b34f3fe30ec9ca2f8d92d64d666789cfa929ef",
+ "ops": [
+  {
+   "at": 1810,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

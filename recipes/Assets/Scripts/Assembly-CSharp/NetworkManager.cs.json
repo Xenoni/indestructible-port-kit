@@ -1,0 +1,70 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/NetworkManager.cs",
+ "base": "950f3ef73fdf51158a3e843d3b5444ddeedf42b26fb2c5204624cbc52b8f3d38",
+ "result": "940d8be814d0f23825cc42aa4b3cfca2fada2047d67db5b6d90579f7eb3bd5e8",
+ "ops": [
+  {
+   "at": 2422,
+   "del": 0,
+   "ins": [
+    "\t\t\t\t\t// Port: Glu's Photon Cloud regions are gone; only local Wi-Fi matches (Compat/Lan/LanSession).\n\t\t\t\t\tstring host;\n\t\t\t\t\tint port;\n\t\t\t\t\tbool gameRole",
+    [
+     "Assets/Scripts/Assembly-CSharp/Cannon.cs",
+     1134,
+     1141
+    ],
+    "LanWire.ParseAddress(LanSession.ServerAddress, out host, out port, out gameRole",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     9069,
+     9081
+    ],
+    [
+     2438,
+     2443
+    ],
+    "no LAN host to connect to",
+    [
+     641,
+     645
+    ],
+    [
+     3094,
+     3103
+    ],
+    "\t\t\t\t\t\t",
+    [
+     3424,
+     3429
+    ],
+    "\t\t\t\t\t}\n"
+   ]
+  },
+  {
+   "at": 2453,
+   "del": 4,
+   "ins": [
+    "host",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     3137,
+     3147
+    ]
+   ]
+  },
+  {
+   "at": 2465,
+   "del": 4,
+   "ins": [
+    "host"
+   ]
+  },
+  {
+   "at": 2471,
+   "del": 1,
+   "ins": [
+    "port"
+   ]
+  }
+ ]
+}

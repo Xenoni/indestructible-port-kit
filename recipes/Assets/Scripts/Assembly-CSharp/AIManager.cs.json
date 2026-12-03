@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+ "base": "ca7b9a886b56b1f3b4bf2352a6a5fdb478579d0963ff74e98f780477b3793b25",
+ "result": "d3c21dd26086060609d598c5822d2c219cb9b4842cc1615ac644b4c247dc32b1",
+ "ops": [
+  {
+   "at": 2405,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2601,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

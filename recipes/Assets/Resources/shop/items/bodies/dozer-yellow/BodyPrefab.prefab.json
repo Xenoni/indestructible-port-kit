@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/dozer-yellow/BodyPrefab.prefab",
+ "base": "b9a400bd44c13f7a4f1b47a20cd1cde30cc7bc3f4d0092d2957d3316949483ac",
+ "result": "c61dee5fa1f44ea0aa2abdee5aed74db80bff0dbd462bdc4adc56c391b792ac9",
+ "ops": [
+  {
+   "at": 54301,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

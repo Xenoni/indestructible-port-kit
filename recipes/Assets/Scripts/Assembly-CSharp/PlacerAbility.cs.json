@@ -1,0 +1,37 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PlacerAbility.cs",
+ "base": "6a62929d3acb0b623249f714737efb159901f6548b1203b379aa9a48280a808f",
+ "result": "3c8ec66948e5b0c0289a72b9ce96b07f0362571871045fb66f425d592e369fdf",
+ "ops": [
+  {
+   "at": 75,
+   "del": 8,
+   "ins": [
+    "-1"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 8,
+   "ins": [
+    "-1"
+   ]
+  },
+  {
+   "at": 139,
+   "del": 0,
+   "ins": [
+    "\t\t",
+    [
+     71,
+     85
+    ],
+    "\t\t",
+    [
+     91,
+     105
+    ]
+   ]
+  }
+ ]
+}

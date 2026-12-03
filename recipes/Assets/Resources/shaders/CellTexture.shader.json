@@ -1,0 +1,264 @@
+{
+ "path": "Assets/Resources/shaders/CellTexture.shader",
+ "base": "9dda3b59ee0589397004f748bfddc5f90a532bb2173169510706d0d7e901dda8",
+ "result": "a675e18cacc1862a49d9c9280bbc189ae4855b2573c797a352784ca004b2d2a9",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 44,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 49,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 71,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 76,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Shader/Unlit-Normal.shader",
+     71,
+     86
+    ]
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat4 _MainTex_ST;\n"
+   ]
+  },
+  {
+   "at": 101,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 109,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "uv0 : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 1,
+   "ins": [
+    "\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat3 xlv_ : TEXCOORD0;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD1;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o = (v2f)0;\n\tfloat3x3 tmpvar_1 = ((float3x3)UNITY_MATRIX_IT_MV);\n\to.pos = (UnityObjectToClipPos(v.vertex));\n\to.xlv_TEXCOORD0 = ((((v.uv0.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\to.xlv_ = (mul(tmpvar_1"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 3,
+   "ins": [
+    "normalize(v.normal)));\n\treturn"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 136,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": [
+    "\tfloat4 col = (float4)0;\n\tfloat4 tmpvar_1;\n\t"
+   ]
+  },
+  {
+   "at": 143,
+   "del": 0,
+   "ins": [
+    ";\n\tfloat4 tmpvar_2;\n\ttmpvar_2"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD0"
+   ]
+  },
+  {
+   "at": 157,
+   "del": 4,
+   "ins": [
+    "\tc"
+   ]
+  },
+  {
+   "at": 164,
+   "del": 3,
+   "ins": [
+    "tmpvar_2"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 2,
+   "ins": [
+    "\tfloat tmpvar_3;\n\ttmpvar_3 = dot(normalize(i.xlv_), float3(0.0, 0.0, 1.0));\n\tif (((tmpvar_3 < 0.1)))\n\t{"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    [
+     142,
+     146
+    ],
+    "float4(0.0, 0.0, 0.0, 0.0);"
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "\ttmpvar_1",
+    [
+     161,
+     165
+    ],
+    ";\n\tcol = tmpvar_1;\n\treturn col;\n}\nENDCG",
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     366,
+     372
+    ]
+   ]
+  }
+ ]
+}

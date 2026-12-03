@@ -1,0 +1,464 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+ "base": "3096211d33bcf9036ddde6b5e3e5ec0bf168765977e4136c9fec276fa7ea5082",
+ "result": "50b2b2f803903b33ca439651b658908a8521b56042e4d62781e8935b4a806c49",
+ "ops": [
+  {
+   "at": 47,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 65,
+   "del": 0,
+   "ins": [
+    [
+     45,
+     58
+    ],
+    "string PriceSoft_Xml",
+    [
+     344,
+     350
+    ],
+    " { ",
+    [
+     1297,
+     1303
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString",
+    [
+     2305,
+     2310
+    ],
+    " : null; }\n\t\tset { PriceSoft",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ],
+    "int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     287,
+     299
+    ],
+    [
+     81,
+     85
+    ]
+   ]
+  },
+  {
+   "at": 78,
+   "del": 0,
+   "ins": [
+    "string PriceHard_Xml",
+    [
+     344,
+     350
+    ],
+    " { ",
+    [
+     1259,
+     1265
+    ],
+    "?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString",
+    [
+     2166,
+     2171
+    ],
+    " : null; }\n\t\tset { PriceHard",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ]
+   ]
+  },
+  {
+   "at": 80,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 81,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 83,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 167,
+   "del": 1,
+   "ins": [
+    "gradeLevel"
+   ]
+  },
+  {
+   "at": 172,
+   "del": 0,
+   "ins": [
+    [
+     95,
+     100
+    ],
+    "GradeLevel_Xml",
+    [
+     344,
+     350
+    ],
+    " { return GradeLevel",
+    [
+     418,
+     423
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(GradeLevel.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { GradeLevel",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ],
+    "int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 187,
+   "del": 1,
+   "ins": [
+    "power"
+   ]
+  },
+  {
+   "at": 192,
+   "del": 0,
+   "ins": [
+    [
+     95,
+     100
+    ],
+    "Power_Xml",
+    [
+     344,
+     350
+    ],
+    " { return Power",
+    [
+     418,
+     423
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(Power.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { Power",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ],
+    "int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 207,
+   "del": 1,
+   "ins": [
+    "offense"
+   ]
+  },
+  {
+   "at": 212,
+   "del": 0,
+   "ins": [
+    [
+     95,
+     100
+    ],
+    "Offense_Xml",
+    [
+     344,
+     350
+    ],
+    " { return Offense",
+    [
+     418,
+     423
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(Offense.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { Offense",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ],
+    "int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 222,
+   "del": 0,
+   "ins": [
+    [
+     202,
+     215
+    ],
+    "string PackCount_Xml",
+    [
+     344,
+     350
+    ],
+    " { return PackCount",
+    [
+     418,
+     423
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(PackCount.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { PackCount",
+    [
+     329,
+     334
+    ],
+    "IsNullOrEmpty(value",
+    [
+     737,
+     742
+    ],
+    "int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     287,
+     299
+    ],
+    [
+     238,
+     242
+    ]
+   ]
+  },
+  {
+   "at": 235,
+   "del": 0,
+   "ins": [
+    "string Count_Xml",
+    [
+     344,
+     350
+    ],
+    " { return Count",
+    [
+     418,
+     423
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(Count.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { ",
+    [
+     2574,
+     2578
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 237,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 238,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 240,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 241,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

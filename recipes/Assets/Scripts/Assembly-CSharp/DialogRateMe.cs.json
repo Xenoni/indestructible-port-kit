@@ -1,0 +1,39 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogRateMe.cs",
+ "base": "43a1952daf6556726ba03e35f856e384a8c6f6475092c0c7a2a587e321917efc",
+ "result": "380976f0b48b378bca3f1c133cd4a4a59f1a19732b427e6f644843049c3d045b",
+ "ops": [
+  {
+   "at": 197,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 206,
+   "del": 2,
+   "ins": [
+    " Port: the review page was on "
+   ]
+  },
+  {
+   "at": 211,
+   "del": 6,
+   "ins": [
+    ", which no longer exists"
+   ]
+  },
+  {
+   "at": 218,
+   "del": 20,
+   "ins": [
+    " The dialog",
+    [
+     "Assets/Scripts/Assembly-CSharp/ErrorCode.cs",
+     154,
+     161
+    ],
+    "shown."
+   ]
+  }
+ ]
+}

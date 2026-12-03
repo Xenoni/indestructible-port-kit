@@ -1,0 +1,49 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/AssetBundles/IndexInfo.cs",
+ "base": "58964bf5f2edb55fd84c410dfbfd29f86e8a6eea643897718ba9ef575fa69d66",
+ "result": "b74c8a44ba44558298f4892e7354b7935cb1bdab2750465e1ce802838ca73eda",
+ "ops": [
+  {
+   "at": 1797,
+   "del": 1,
+   "ins": [
+    "LoadAsset"
+   ]
+  },
+  {
+   "at": 2040,
+   "del": 1,
+   "ins": [
+    "LoadAsset"
+   ]
+  },
+  {
+   "at": 3845,
+   "del": 0,
+   "ins": [
+    "#if UNITY_IOS\n"
+   ]
+  },
+  {
+   "at": 3846,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 3855,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 3870,
+   "del": 0,
+   "ins": [
+    "#endif\n"
+   ]
+  }
+ ]
+}

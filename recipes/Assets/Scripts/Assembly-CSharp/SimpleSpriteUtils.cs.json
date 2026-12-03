@@ -1,0 +1,17 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SimpleSpriteUtils.cs",
+ "base": "275f749925d140ea7f8700aed9be581a10cfacd355e42e8352b692bb082a1b7d",
+ "result": "8490b7e05fa1aa8aad2bec9938dad003dd554d65e62fe661f2f294a19a7177ec",
+ "ops": [
+  {
+   "at": 792,
+   "del": 1,
+   "ins": [
+    [
+     295,
+     301
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/striker-army/BodyPrefab.prefab",
+ "base": "d8bc2f32d967c1c445bbda0fff56e9489d70cbed1da36635f21f3cceb3d26d9a",
+ "result": "69ec72b1eace3b80108c033de625084391edccde7ab486073d9af09f947f176d",
+ "ops": [
+  {
+   "at": 21216,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

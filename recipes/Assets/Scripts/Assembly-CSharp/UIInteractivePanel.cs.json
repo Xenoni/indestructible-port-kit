@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIInteractivePanel.cs",
+ "base": "0b8d9f1c3b1991295fdeaba5fc170f9d4350378ba8e9c49c5ff0538ce0c5f80b",
+ "result": "e9bf554cfb23a10921959e8b5a41708902ef3ffd9b693797b966f24aea52282e",
+ "ops": [
+  {
+   "at": 803,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 827,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  }
+ ]
+}

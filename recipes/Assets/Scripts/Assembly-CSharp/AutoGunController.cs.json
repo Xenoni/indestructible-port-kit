@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AutoGunController.cs",
+ "base": "eb645cd1e48395bac2b10041d094c8c9d9dc9e4de920c56ce0062fbcf1bbbfcc",
+ "result": "533acbc7c1485f4c0f7063b7234dd344f329d5708a36f89365f92d181e0ec3ef",
+ "ops": [
+  {
+   "at": 551,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shaders/silhouette/SilhouetteTextureLightmap-QueG50-DSC.shader",
+ "base": "ae700d8ee350d7557f61a8e748d6b19e5f58df5064b0f1df972608684531de2d",
+ "result": "f1c802ced4d35435c1783e191a1572e76f9606e5f5be0daf30c2212ca207f9e7",
+ "ops": [
+  {
+   "at": 164,
+   "del": 0,
+   "ins": [
+    "/MAIN"
+   ]
+  }
+ ]
+}

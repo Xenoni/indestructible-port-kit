@@ -1,0 +1,215 @@
+{
+ "path": "Assets/Resources/Buggy.prefab",
+ "base": "ccc76cbd16eaa29132e74ee2ee2474fe635be5609803f74e7f5ed048a9b117f5",
+ "result": "577aefa8b557f0829ccecf5b62645d18375c886ece6cc94573969cdd9e5cdaac",
+ "ops": [
+  {
+   "at": 6136,
+   "del": 1,
+   "ins": [
+    "18950"
+   ]
+  },
+  {
+   "at": 6142,
+   "del": 1,
+   "ins": [
+    "1696"
+   ]
+  },
+  {
+   "at": 6148,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 6156,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.28\n  m_WheelDampingRate",
+    [
+     364,
+     368
+    ]
+   ]
+  },
+  {
+   "at": 6161,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip"
+   ]
+  },
+  {
+   "at": 6164,
+   "del": 1,
+   "ins": [
+    "0.4"
+   ]
+  },
+  {
+   "at": 6167,
+   "del": 1,
+   "ins": [
+    "m_ExtremumValue"
+   ]
+  },
+  {
+   "at": 6170,
+   "del": 1,
+   "ins": [
+    "1.2"
+   ]
+  },
+  {
+   "at": 6173,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteSlip"
+   ]
+  },
+  {
+   "at": 6176,
+   "del": 1,
+   "ins": [
+    "0.8"
+   ]
+  },
+  {
+   "at": 6179,
+   "del": 1,
+   "ins": [
+    "m_AsymptoteValue"
+   ]
+  },
+  {
+   "at": 6182,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 6185,
+   "del": 1,
+   "ins": [
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 6195,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3140,
+     3144
+    ],
+    "    m_ExtremumValue",
+    [
+     2387,
+     2391
+    ],
+    "    m_AsymptoteSlip",
+    [
+     7816,
+     7820
+    ],
+    "    m_AsymptoteValue",
+    [
+     4161,
+     4166
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 6200,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 6476,
+   "del": 1,
+   "ins": [
+    "18950"
+   ]
+  },
+  {
+   "at": 6482,
+   "del": 1,
+   "ins": [
+    "1696"
+   ]
+  },
+  {
+   "at": 6488,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 6496,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.28\n  m_WheelDampingRate",
+    [
+     364,
+     368
+    ]
+   ]
+  },
+  {
+   "at": 6501,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue",
+    [
+     7816,
+     7820
+    ],
+    "    m_Stiffness"
+   ]
+  },
+  {
+   "at": 6506,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 6535,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3140,
+     3144
+    ],
+    "    m_ExtremumValue",
+    [
+     2387,
+     2391
+    ],
+    "    m_AsymptoteSlip",
+    [
+     7816,
+     7820
+    ],
+    "    m_AsymptoteValue",
+    [
+     4161,
+     4166
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 6540,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

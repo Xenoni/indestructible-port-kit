@@ -1,0 +1,31 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIPackable.cs",
+ "base": "f5f64708bdf6eb4afef5f75aa3bcec3c6b5f52caf600bac98aa03f2814f2377f",
+ "result": "adf74c1aa036b14ca195c82522c97447b49dd82420c0d098ca2b78e2cb8faa86",
+ "ops": [
+  {
+   "at": 848,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 881,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 3488,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 3493,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  }
+ ]
+}

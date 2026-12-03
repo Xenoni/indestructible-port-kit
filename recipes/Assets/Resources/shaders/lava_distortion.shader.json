@@ -1,0 +1,272 @@
+{
+ "path": "Assets/Resources/shaders/lava_distortion.shader",
+ "base": "89cece377c5b115de6d9636f0ded5364d9634121d798bd7c4e3e2a92ef9e247e",
+ "result": "f8b049f79c46d5a9277427a6e62b3ac7cc13aed087a862d7471ce9eaaabeeb35",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Rewritten for Unity 6 (the original was exported as a dummy): scrolling lava (LavaEffect moves _UVOffset)\n// with a distortion read from _DistortionMap.\n"
+   ]
+  },
+  {
+   "at": 147,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 155,
+   "del": 0,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 157,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     68,
+     74
+    ]
+   ]
+  },
+  {
+   "at": 163,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     89
+    ]
+   ]
+  },
+  {
+   "at": 165,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 167,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 174,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 177,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 179,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 185,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 187,
+   "del": 3,
+   "ins": [
+    "vert"
+   ]
+  },
+  {
+   "at": 194,
+   "del": 1,
+   "ins": [
+    "fragment"
+   ]
+  },
+  {
+   "at": 196,
+   "del": 1,
+   "ins": [
+    "frag"
+   ]
+  },
+  {
+   "at": 198,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n"
+   ]
+  },
+  {
+   "at": 201,
+   "del": 1,
+   "ins": [
+    "_LavaTex"
+   ]
+  },
+  {
+   "at": 204,
+   "del": 1,
+   "ins": [
+    "sampler2D _DistortionMap;\nfloat _DistortionScale;\nfloat _DistortionOffset;\nfloat _UVOffset;\nfloat4 _LavaTile;\n"
+   ]
+  },
+  {
+   "at": 207,
+   "del": 3,
+   "ins": [
+    "appdata "
+   ]
+  },
+  {
+   "at": 211,
+   "del": 2,
+   "ins": [
+    " float4 vertex : POSITION; "
+   ]
+  },
+  {
+   "at": 215,
+   "del": 1,
+   "ins": [
+    "uv : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 217,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 222,
+   "del": 2,
+   "ins": [
+    "struct"
+   ]
+  },
+  {
+   "at": 225,
+   "del": 1,
+   "ins": [
+    "v2f { float4 pos : SV_POSITION; float2 uvLava : TEXCOORD0; float2 uvDist : TEXCOORD1; };\nv2f vert"
+   ]
+  },
+  {
+   "at": 227,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 229,
+   "del": 6,
+   "ins": [
+    "v)\n{\n\tv2f"
+   ]
+  },
+  {
+   "at": 237,
+   "del": 1,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 239,
+   "del": 7,
+   "ins": [
+    "\to.pos"
+   ]
+  },
+  {
+   "at": 249,
+   "del": 1,
+   "ins": [
+    "UnityObjectToClipPos"
+   ]
+  },
+  {
+   "at": 251,
+   "del": 4,
+   "ins": [
+    "v"
+   ]
+  },
+  {
+   "at": 256,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 260,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 263,
+   "del": 1,
+   "ins": [
+    "uvLava"
+   ]
+  },
+  {
+   "at": 267,
+   "del": 1,
+   "ins": [
+    "v.uv * _LavaTile.xy + float2(0.0, _UVOffset);\n\to.uvDist = v.uv * _LavaTile.xy + float2(_UVOffset * 0.5, _UVOffset * 0.25);\n\treturn o;\n}\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat2 d",
+    [
+     132,
+     136
+    ],
+    "tex2D(_DistortionMap, i.uvDist).rg - _DistortionOffset) * _DistortionScale * 10.0;\n\treturn float4(tex2D(_LavaTex, i.uvLava + d)"
+   ]
+  },
+  {
+   "at": 270,
+   "del": 0,
+   "ins": [
+    ", 1.0)"
+   ]
+  },
+  {
+   "at": 272,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 275,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 278,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 282,
+   "del": 0,
+   "ins": [
+    "\n}\n"
+   ]
+  }
+ ]
+}

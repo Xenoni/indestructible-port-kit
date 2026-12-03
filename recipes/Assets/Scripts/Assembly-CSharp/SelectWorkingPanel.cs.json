@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SelectWorkingPanel.cs",
+ "base": "3fcd9db839cde47750e3ce4b0e15c07b417fc7b01240eea7f8df57d961c19963",
+ "result": "91206981df587d155d9d9a7866a0af4237ae99bae7625d4e902390de57512797",
+ "ops": [
+  {
+   "at": 57,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

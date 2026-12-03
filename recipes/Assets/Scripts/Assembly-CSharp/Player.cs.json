@@ -1,0 +1,399 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Player.cs",
+ "base": "d595a0f7bf1d42345fc10856c7495b6976ba9a99f4720f408ce4b1f67f2c2abc",
+ "result": "79bba91178089ab4b04e3f855a946ba678b00fabd0b5f63731ad60e25c27529e",
+ "ops": [
+  {
+   "at": 4886,
+   "del": 0,
+   "ins": [
+    "\t// Port: tries the Restore folder, the save and its backups in turn (see Compat/SaveBackup.cs).\n"
+   ]
+  },
+  {
+   "at": 4898,
+   "del": 0,
+   "ins": [
+    "\t\tbool anyCandidate",
+    [
+     "Assets/Scripts/Assembly-CSharp/DailyChallenges.cs",
+     3118,
+     3128
+    ],
+    "SaveBackup.Candidate candidate in SaveBackup.LoadCandidates",
+    [
+     9279,
+     9287
+    ],
+    "anyCandidate",
+    [
+     9290,
+     9297
+    ],
+    "// LoadXml adds to these lists, so a half-loaded candidate mustn't leave anything behind.",
+    [
+     9754,
+     9758
+    ],
+    [
+     7672,
+     7678
+    ],
+    [
+     2053,
+     2060
+    ],
+    "\t\t\t",
+    [
+     2061,
+     2068
+    ],
+    [
+     7669,
+     7678
+    ],
+    [
+     2141,
+     2148
+    ],
+    [
+     2424,
+     2428
+    ],
+    "LoadFromBytes(candidate.Data",
+    [
+     3339,
+     3346
+    ],
+    "SaveBackup.Accept(candidate",
+    [
+     9040,
+     9053
+    ],
+    "SaveBackup.Reject(candidate",
+    [
+     5166,
+     5176
+    ],
+    "anyCandidate",
+    [
+     1931,
+     1937
+    ],
+    "SaveBackup.SetAsideUnreadable",
+    [
+     5165,
+     5173
+    ],
+    [
+     5222,
+     5228
+    ],
+    [
+     9238,
+     9252
+    ],
+    "LoadFromBytes(",
+    [
+     4913,
+     4918
+    ],
+    [
+     1807,
+     1812
+    ]
+   ]
+  },
+  {
+   "at": 4912,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 4931,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/AssetBundles/IndexInfo.cs",
+     5408,
+     5425
+    ]
+   ]
+  },
+  {
+   "at": 4934,
+   "del": 47,
+   "ins": []
+  },
+  {
+   "at": 4992,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 4994,
+   "del": 1,
+   "ins": [
+    "Closing"
+   ]
+  },
+  {
+   "at": 4996,
+   "del": 1,
+   "ins": [
+    "the"
+   ]
+  },
+  {
+   "at": 4998,
+   "del": 2,
+   "ins": [
+    "stream"
+   ]
+  },
+  {
+   "at": 5001,
+   "del": 8,
+   "ins": [
+    "checks"
+   ]
+  },
+  {
+   "at": 5010,
+   "del": 9,
+   "ins": [
+    "the"
+   ]
+  },
+  {
+   "at": 5020,
+   "del": 1,
+   "ins": [
+    "padding"
+   ]
+  },
+  {
+   "at": 5022,
+   "del": 3,
+   "ins": [
+    "and"
+   ]
+  },
+  {
+   "at": 5026,
+   "del": 1,
+   "ins": [
+    "throws"
+   ]
+  },
+  {
+   "at": 5028,
+   "del": 8,
+   "ins": [
+    "on"
+   ]
+  },
+  {
+   "at": 5037,
+   "del": 9,
+   "ins": [
+    "a"
+   ]
+  },
+  {
+   "at": 5047,
+   "del": 1,
+   "ins": [
+    "damaged"
+   ]
+  },
+  {
+   "at": 5049,
+   "del": 36,
+   "ins": [
+    "file"
+   ]
+  },
+  {
+   "at": 5087,
+   "del": 3,
+   "ins": [
+    "so it is inside the try too."
+   ]
+  },
+  {
+   "at": 5091,
+   "del": 23,
+   "ins": []
+  },
+  {
+   "at": 5121,
+   "del": 0,
+   "ins": [
+    "using (",
+    [
+     5045,
+     5057
+    ],
+    [
+     2566,
+     2572
+    ],
+    [
+     5060,
+     5073
+    ],
+    "\t\t\t\t\t",
+    [
+     5074,
+     5091
+    ],
+    "\t\t\t\t\tusing (",
+    [
+     5092,
+     5112
+    ],
+    [
+     2650,
+     2656
+    ]
+   ]
+  },
+  {
+   "at": 5129,
+   "del": 0,
+   "ins": [
+    [
+     9361,
+     9367
+    ]
+   ]
+  },
+  {
+   "at": 5153,
+   "del": 16,
+   "ins": []
+  },
+  {
+   "at": 5183,
+   "del": 9,
+   "ins": [
+    "try"
+   ]
+  },
+  {
+   "at": 5193,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 5204,
+   "del": 0,
+   "ins": [
+    [
+     5142,
+     5147
+    ],
+    [
+     5187,
+     5193
+    ]
+   ]
+  },
+  {
+   "at": 5207,
+   "del": 5,
+   "ins": [
+    "\t\t\tcatch"
+   ]
+  },
+  {
+   "at": 5214,
+   "del": 2,
+   "ins": [
+    "Exception ex"
+   ]
+  },
+  {
+   "at": 5218,
+   "del": 1,
+   "ins": [
+    "\t\t\t"
+   ]
+  },
+  {
+   "at": 5221,
+   "del": 2,
+   "ins": [
+    "\t\t\t\tDebug.LogWarning"
+   ]
+  },
+  {
+   "at": 5224,
+   "del": 0,
+   "ins": [
+    "\"[Player] save rejected",
+    [
+     "Assets/Scripts/Assembly-CSharp/UVAnimation.cs",
+     2152,
+     2161
+    ]
+   ]
+  },
+  {
+   "at": 5227,
+   "del": 0,
+   "ins": [
+    [
+     5142,
+     5153
+    ]
+   ]
+  },
+  {
+   "at": 7322,
+   "del": 2,
+   "ins": [
+    "SaveBackup"
+   ]
+  },
+  {
+   "at": 7325,
+   "del": 2,
+   "ins": [
+    "SaveFileName"
+   ]
+  },
+  {
+   "at": 7357,
+   "del": 0,
+   "ins": [
+    [
+     7271,
+     7285
+    ],
+    "SaveBackup.Store",
+    [
+     5054,
+     5059
+    ]
+   ]
+  },
+  {
+   "at": 10497,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 10499,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  }
+ ]
+}

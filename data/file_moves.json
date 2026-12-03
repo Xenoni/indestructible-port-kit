@@ -1,0 +1,26 @@
+{
+ "_comment": "Applied by tools/move_files.py before the recipes. Each file's .meta moves with it.",
+ "rename": {
+  "Assets/Material/bumper_1_Hi.mat": "Assets/Material/bumper_1_Hi_dup.mat",
+  "Assets/Material/bumper_1_Hi_0.mat": "Assets/Material/bumper_1_Hi_0_dup.mat",
+  "Assets/Material/bumper_1_Hi_1.mat": "Assets/Material/bumper_1_Hi_1_dup.mat",
+  "Assets/Material/bumper_4_HI.mat": "Assets/Material/bumper_4_HI_dup.mat",
+  "Assets/Material/bumper_4_HI_0.mat": "Assets/Material/bumper_4_HI_0_dup.mat",
+  "Assets/Material/bumper_4_HI_1.mat": "Assets/Material/bumper_4_HI_1_dup.mat",
+  "Assets/Texture2D/bumper_1_HI.png": "Assets/Texture2D/bumper_1_HI_dup.png",
+  "Assets/Texture2D/bumper_2_HI.png": "Assets/Texture2D/bumper_2_HI_dup.png",
+  "Assets/Texture2D/bumper_3_HI.png": "Assets/Texture2D/bumper_3_HI_dup.png",
+  "Assets/Texture2D/bumper_3_HI_0.png": "Assets/Texture2D/bumper_3_HI_0_dup.png",
+  "Assets/Texture2D/bumper_3_HI_1.png": "Assets/Texture2D/bumper_3_HI_1_dup.png",
+  "Assets/Texture2D/bumper_4_HI.png": "Assets/Texture2D/bumper_4_HI_dup.png",
+  "Assets/Texture2D/bumper_4_HI_0.png": "Assets/Texture2D/bumper_4_HI_0_dup.png",
+  "Assets/Texture2D/bumper_4_HI_1.png": "Assets/Texture2D/bumper_4_HI_1_dup.png"
+ },
+ "copy": {
+  "Assets/Resources/dialogs/DialogSettings.prefab": "Assets/Resources/dialogs/DialogDisplay.prefab",
+  "Assets/Scripts/Assembly-CSharp/DialogSettings.cs": "Assets/Scripts/Assembly-CSharp/DialogDisplaySettings.cs"
+ },
+ "delete": [
+  "Assets/Resources/shaders/IDInclude.asset"
+ ]
+}

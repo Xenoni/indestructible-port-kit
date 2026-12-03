@@ -1,0 +1,166 @@
+{
+ "path": "Assets/Resources/ZambeziAI.prefab",
+ "base": "9636fa45d7d2801a2e1a4ac2bee74665caec6df26877fbd0ce8b2b59a3dc2bdd",
+ "result": "87aa0afbfc1fa70e704b09e3ec01691a7bbac83ea12af3a72b9ca717098a4d89",
+ "ops": [
+  {
+   "at": 5713,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 7309,
+   "del": 1,
+   "ins": [
+    "50532"
+   ]
+  },
+  {
+   "at": 7315,
+   "del": 1,
+   "ins": [
+    "4524"
+   ]
+  },
+  {
+   "at": 7321,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7329,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     7297,
+     7302
+    ],
+    "m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 7334,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     7297,
+     7301
+    ],
+    "    m_ExtremumValue: 0.744\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 0.447\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7339,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7368,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3857,
+     3862
+    ],
+    "m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     9595,
+     9599
+    ],
+    "    m_AsymptoteValue: 0.611\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7373,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7796,
+   "del": 1,
+   "ins": [
+    "50532"
+   ]
+  },
+  {
+   "at": 7802,
+   "del": 1,
+   "ins": [
+    "4524"
+   ]
+  },
+  {
+   "at": 7808,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7816,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     7297,
+     7302
+    ],
+    "m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 7821,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     7297,
+     7301
+    ],
+    "    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 1.015\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7826,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7855,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3857,
+     3862
+    ],
+    "m_ExtremumValue: 1.004\n    m_AsymptoteSlip",
+    [
+     9595,
+     9599
+    ],
+    "    m_AsymptoteValue: 0.502\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7860,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

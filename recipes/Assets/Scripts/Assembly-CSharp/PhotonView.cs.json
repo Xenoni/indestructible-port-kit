@@ -1,0 +1,26 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PhotonView.cs",
+ "base": "b1cc8c057d7c66b7d424c998da6400edbe7dcf9c8e75f60114c8eae4b9eeec23",
+ "result": "cae9f6eb78f8c36e3ff61c7dabe50b3186ff2bcba56a8ff0d72675a2a5ec618f",
+ "ops": [
+  {
+   "at": 988,
+   "del": 0,
+   "ins": [
+    "?"
+   ]
+  },
+  {
+   "at": 989,
+   "del": 1,
+   "ins": [
+    "OnPhotonViewDestroyed"
+   ]
+  },
+  {
+   "at": 992,
+   "del": 3,
+   "ins": []
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Mine.cs",
+ "base": "f6e543c9bbbf55b7e029fdbcce3281fcd15a18be48affbdbda29280d0bcbc9fa",
+ "result": "fffc4f5a6e796369f7b6b2b0ffa175d26632869fb21f8ff3425c60c5cd996565",
+ "ops": [
+  {
+   "at": 394,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  },
+  {
+   "at": 403,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  },
+  {
+   "at": 405,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 417,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  },
+  {
+   "at": 878,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

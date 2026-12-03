@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SimpleSpawner.cs",
+ "base": "b3ba80ef0bb0e8c68d446c0658cb5f7ddbfd6440d884e7cde43a7b8fbfef9674",
+ "result": "9802c8ff78b5988cd24504b0cfff1b328eb2898bf348d9360eb4aafb3f5de928",
+ "ops": [
+  {
+   "at": 290,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 394,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

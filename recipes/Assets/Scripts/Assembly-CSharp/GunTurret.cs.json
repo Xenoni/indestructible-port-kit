@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GunTurret.cs",
+ "base": "f06369c403b1936f14d071fbab05c2e24c5e9afb3078e2a322f7222791e810eb",
+ "result": "ae9ad17458302c42d47946f91450598aa8e5ea22d4f48ab5435aff0a865997fb",
+ "ops": [
+  {
+   "at": 2087,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  }
+ ]
+}

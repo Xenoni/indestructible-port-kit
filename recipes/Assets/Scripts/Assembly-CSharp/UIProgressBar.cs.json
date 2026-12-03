@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIProgressBar.cs",
+ "base": "24c17c674632f431ceec8434edca4c0cd2dfedffe60191c4437bd4d58ec8bae6",
+ "result": "a9824433ee40209a82e09c0cc08862b3cc965b137fb40ba6f514945bba7857cc",
+ "ops": [
+  {
+   "at": 1338,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 1346,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelShop.cs",
+ "base": "62987cbf1afbc1f6c34aadeecce79fc4e7837f5bd2bc72843a42833ab754a85f",
+ "result": "1fc9be720a969970133f064c5185db1f6bccc54ee4714af1d1e926156fb230a7",
+ "ops": [
+  {
+   "at": 219,
+   "del": 48,
+   "ins": []
+  }
+ ]
+}

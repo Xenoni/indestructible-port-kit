@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GarageScrollList.cs",
+ "base": "9d5d2a2a92fe0e9a0efa8e91ef5863f4ffdf005839e930063505183334324d86",
+ "result": "c94feafd4b29a55e74428eed31fbcfa3e774d76596c0481d0bf1694cc06b7b79",
+ "ops": [
+  {
+   "at": 681,
+   "del": 0,
+   "ins": [
+    "\t\t// PanelGarage.OnActivate can call this before our Start (Start order is not guaranteed).",
+    [
+     245,
+     250
+    ],
+    "_scrollList",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5247,
+     5258
+    ],
+    [
+     444,
+     457
+    ],
+    "}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "path": "Assets/Resources/shaders/billboard/BillboardTexture.shader",
+ "base": "8e317674abbb3683a8465a7f030c879558f2f39500eb22d5894404e9d9900ae4",
+ "result": "a4e1408a927ef3c12cddad83aa92343ce5906de1b77c3aa48325411d19e7b702",
+ "ops": [
+  {
+   "at": 68,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 73,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 84,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTextureNoFog.shader",
+     61,
+     77
+    ]
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 88,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 95,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 98,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 100,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureNoFog.shader",
+     97,
+     123
+    ],
+    "ZTest Less",
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     155,
+     161
+    ]
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 108,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 110,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat4 _Scale;\nfloat4 _MainTex_ST;\n"
+   ]
+  },
+  {
+   "at": 125,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 128,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 133,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 136,
+   "del": 1,
+   "ins": [
+    "uv0 : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": [
+    "\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 143,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD0;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 148,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 150,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o",
+    [
+     53,
+     57
+    ],
+    "v2f)0;\n\to.pos",
+    [
+     53,
+     57
+    ],
+    "mul(UNITY_MATRIX_P"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "((((v.vertex"
+   ]
+  },
+  {
+   "at": 155,
+   "del": 1,
+   "ins": [
+    "* _Scale)) + (mul(UNITY_MATRIX_MV, float4(0.0, 0.0, 0.0, 1.0)))))));\n\to.xlv_TEXCOORD0",
+    [
+     53,
+     57
+    ],
+    "(((v.uv0.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\treturn"
+   ]
+  },
+  {
+   "at": 158,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 159,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 163,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 166,
+   "del": 1,
+   "ins": [
+    "col",
+    [
+     53,
+     57
+    ],
+    "float4)0;\n\tcol"
+   ]
+  },
+  {
+   "at": 175,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 177,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD0"
+   ]
+  },
+  {
+   "at": 181,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 186,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 193,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 196,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 199,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 202,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

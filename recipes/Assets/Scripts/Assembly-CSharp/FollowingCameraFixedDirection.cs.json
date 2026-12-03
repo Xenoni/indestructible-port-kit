@@ -1,0 +1,71 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/FollowingCameraFixedDirection.cs",
+ "base": "76515e3af10f41280995363f8e40081781ef327bb61120127c16da0a07c91a73",
+ "result": "ad9d4aa8605f1c3860320bbd4d043a7bea8a945133ef0fa4359b4fc5c1066683",
+ "ops": [
+  {
+   "at": 735,
+   "del": 0,
+   "ins": [
+    "\t\t// The original smoothing applied fixed factors once per frame, which tightens the camera at higher\n\t\t// frame rates. These factors give the same result at any frame rate, identical to the original at 60 FPS\n\t\t// (unscaled time, like the original per-frame step, so pausing doesn't change it).",
+    [
+     442,
+     446
+    ],
+    "frames = Time.unscaledDeltaTime",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     701,
+     707
+    ],
+    "\t\tfloat h",
+    [
+     447,
+     454
+    ],
+    "Mathf.Pow(_fromLerpFactors",
+    [
+     549,
+     553
+    ],
+    "frames",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9151,
+     9157
+    ],
+    "v",
+    [
+     447,
+     454
+    ],
+    "Mathf.Pow(_fromLerpFactors.y, frames",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     8971,
+     8977
+    ],
+    "to",
+    [
+     45,
+     52
+    ],
+    "h, v, h);\n"
+   ]
+  },
+  {
+   "at": 747,
+   "del": 1,
+   "ins": [
+    "Vector3.one - to"
+   ]
+  },
+  {
+   "at": 763,
+   "del": 1,
+   "ins": [
+    "to"
+   ]
+  }
+ ]
+}

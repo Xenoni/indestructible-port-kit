@@ -1,0 +1,131 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/LaserGun.cs",
+ "base": "2e53ad657c0b7406cf00f5fd8b1fb924079daa5156002bd3895efc77bf5c8612",
+ "result": "326bd143b874a0d525d183181e177c187c80dad707e4570df1403fe2e73cd6ec",
+ "ops": [
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 391,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 395,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 403,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilitiesFXDispatcher.cs",
+     913,
+     919
+    ]
+   ]
+  },
+  {
+   "at": 422,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 433,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 471,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilitiesFXDispatcher.cs",
+     913,
+     919
+    ]
+   ]
+  },
+  {
+   "at": 530,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 1061,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 1076,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 1089,
+   "del": 0,
+   "ins": [
+    "ParticleSystem.EmissionModule emission = "
+   ]
+  },
+  {
+   "at": 1091,
+   "del": 1,
+   "ins": [
+    "emission;\n\t\t\temission.enabled"
+   ]
+  },
+  {
+   "at": 1189,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 1204,
+   "del": 1,
+   "ins": [
+    "ParticleSystem"
+   ]
+  },
+  {
+   "at": 1217,
+   "del": 0,
+   "ins": [
+    "ParticleSystem.EmissionModule emission = "
+   ]
+  },
+  {
+   "at": 1219,
+   "del": 1,
+   "ins": [
+    "emission;\n\t\t\temission.enabled"
+   ]
+  }
+ ]
+}

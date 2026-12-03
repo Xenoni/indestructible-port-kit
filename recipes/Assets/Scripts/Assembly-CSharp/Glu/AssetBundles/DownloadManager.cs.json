@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/AssetBundles/DownloadManager.cs",
+ "base": "2be946ab30375dc3357fc23c39218c43a9a78f0d245eb65fdfdede68af068646",
+ "result": "bbaff631da3e3ead2faa60b7dae692457c54651ef953b4ca58503e921f17baf9",
+ "ops": [
+  {
+   "at": 3957,
+   "del": 1,
+   "ins": [
+    "LoadFromFile"
+   ]
+  }
+ ]
+}

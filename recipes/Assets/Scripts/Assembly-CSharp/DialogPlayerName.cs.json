@@ -1,0 +1,34 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogPlayerName.cs",
+ "base": "f2bf21589672aa0189417ab6f7f656a155bab7a982c329b006fbabf8d9b15f2e",
+ "result": "cb0a1b86c3b212d4f66578d0cc7ee9767c7278d1e86bc946b0655c45372589ad",
+ "ops": [
+  {
+   "at": 25,
+   "del": 0,
+   "ins": [
+    "// Port: the \"Login with Facebook\" button and its flow were removed (Facebook SDK gone).\n"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 18,
+   "ins": []
+  },
+  {
+   "at": 122,
+   "del": 38,
+   "ins": []
+  },
+  {
+   "at": 354,
+   "del": 23,
+   "ins": []
+  },
+  {
+   "at": 786,
+   "del": 502,
+   "ins": []
+  }
+ ]
+}

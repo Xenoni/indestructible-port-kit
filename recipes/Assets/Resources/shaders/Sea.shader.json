@@ -1,0 +1,304 @@
+{
+ "path": "Assets/Resources/shaders/Sea.shader",
+ "base": "3860e7c151afa5a14efe94f6addf96c3a3f39d4683d4e661a8c9468ca06518df",
+ "result": "75a5aeffa5ab041daf0092a332352df676102c82da0ad44605ce336cd8221f20",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Rewritten for Unity 6 (the original was exported as a dummy): sea texture scrolling over time,\n// alpha blending and a fixed specular highlight. The original _ModConst/_AddConst parameters are unused.\n"
+   ]
+  },
+  {
+   "at": 140,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 148,
+   "del": 0,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 150,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     68,
+     74
+    ]
+   ]
+  },
+  {
+   "at": 156,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 158,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 162,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 167,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 170,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/VertexAlpha.shader",
+     117,
+     129
+    ]
+   ]
+  },
+  {
+   "at": 178,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 180,
+   "del": 3,
+   "ins": [
+    "vert"
+   ]
+  },
+  {
+   "at": 187,
+   "del": 1,
+   "ins": [
+    "fragment"
+   ]
+  },
+  {
+   "at": 189,
+   "del": 1,
+   "ins": [
+    "frag"
+   ]
+  },
+  {
+   "at": 191,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n"
+   ]
+  },
+  {
+   "at": 197,
+   "del": 1,
+   "ins": [
+    "float4 _MainTex_ST;\nfloat _Diffuse;\nfloat _Specular;\nfloat _Shininess;\n"
+   ]
+  },
+  {
+   "at": 200,
+   "del": 3,
+   "ins": [
+    "appdata "
+   ]
+  },
+  {
+   "at": 204,
+   "del": 2,
+   "ins": [
+    " float4 vertex : POSITION; float3 normal : NORMAL; "
+   ]
+  },
+  {
+   "at": 208,
+   "del": 1,
+   "ins": [
+    "uv : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 210,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 215,
+   "del": 2,
+   "ins": [
+    "struct"
+   ]
+  },
+  {
+   "at": 218,
+   "del": 1,
+   "ins": [
+    "v2f { float4 pos : SV_POSITION; float2 uv : TEXCOORD0; float2 uv2 : TEXCOORD1; float3 n : TEXCOORD2; float3 v : TEXCOORD3; };\nv2f vert"
+   ]
+  },
+  {
+   "at": 220,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 222,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o;\n\to.pos = UnityObjectToClipPos(v.vertex);\n\tfloat2 uv = TRANSFORM_TEX(v.uv"
+   ]
+  },
+  {
+   "at": 225,
+   "del": 1,
+   "ins": [
+    "_MainTex);\n\to.uv"
+   ]
+  },
+  {
+   "at": 227,
+   "del": 1,
+   "ins": [
+    "= uv + _Time.x * float2(0.15, 0.05);\n\to.uv2 = uv * 1.37 - _Time.x * float2(0.1, 0.08);\n\to.n = UnityObjectToWorldNormal(v.normal);\n\to.v = UnityWorldSpaceViewDir(mul(unity_ObjectToWorld, v.vertex).xyz);\n\treturn"
+   ]
+  },
+  {
+   "at": 230,
+   "del": 0,
+   "ins": [
+    ";\n}\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 231,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 232,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 235,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 238,
+   "del": 1,
+   "ins": [
+    "tex"
+   ]
+  },
+  {
+   "at": 241,
+   "del": 0,
+   "ins": [
+    " (",
+    [
+     242,
+     247
+    ],
+    "i.uv) +"
+   ]
+  },
+  {
+   "at": 247,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 249,
+   "del": 1,
+   "ins": [
+    "uv2)) * 0.5;\n\tfloat3 l = normalize(float3(0.3, 0.8, 0.5)"
+   ]
+  },
+  {
+   "at": 253,
+   "del": 4,
+   "ins": [
+    "\tfloat3 h"
+   ]
+  },
+  {
+   "at": 260,
+   "del": 1,
+   "ins": [
+    "normalize(l + normalize(i.v));\n\tfloat spec = pow(saturate(dot(normalize(i.n), h)), _Shininess) * _Specular;\n\treturn float4(tex"
+   ]
+  },
+  {
+   "at": 263,
+   "del": 0,
+   "ins": [
+    " * _Diffuse + spec, saturate(tex.a + spec))"
+   ]
+  },
+  {
+   "at": 265,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 268,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 271,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 275,
+   "del": 0,
+   "ins": [
+    "\n}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CustomSinglePlayStarter.cs",
+ "base": "696e584ee7b0665018803997a20e4b4271fb8f901215710fd01120022dfe5afc",
+ "result": "eb4abf5a8f099f599e7dbd91fdc7dd479618d5d7f641638998573772b15f4663",
+ "ops": [
+  {
+   "at": 576,
+   "del": 0,
+   "ins": [
+    "\t\t// Ignore additive loads (GameplayGUIScene): the active scene is still the map.",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonHandler.cs",
+     712,
+     719
+    ],
+    "!= UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5252,
+     5264
+    ]
+   ]
+  }
+ ]
+}

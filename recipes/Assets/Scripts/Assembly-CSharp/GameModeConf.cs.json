@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GameModeConf.cs",
+ "base": "d146c7c32cc23df92a29d5f55cc1830cc52c48019fae14657fcb06a2a23cc448",
+ "result": "0b5b6ff940b4949a83c82eee35a7b412bfdcf7be8643fc45fe3dc3fb591b661d",
+ "ops": [
+  {
+   "at": 245,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 424,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

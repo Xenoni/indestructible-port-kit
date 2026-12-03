@@ -1,0 +1,171 @@
+{
+ "path": "Assets/Resources/MantisAI.prefab",
+ "base": "a7d527d270044fd96ef5383b0973e6ba79bd2ae7c9ef3b808ac35b55bdfcbe4f",
+ "result": "21dfa0e1533a5b2af1a9f1b770741eada6d61d4107619cf3ef4a3652a4624632",
+ "ops": [
+  {
+   "at": 5983,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 6810,
+   "del": 1,
+   "ins": [
+    "37899"
+   ]
+  },
+  {
+   "at": 6816,
+   "del": 1,
+   "ins": [
+    "3393"
+   ]
+  },
+  {
+   "at": 6822,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 6830,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.36\n  m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 6835,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     5803,
+     5807
+    ],
+    "    m_AsymptoteValue: 0.771\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 6840,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 6869,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     4101,
+     4106
+    ],
+    "m_ExtremumValue",
+    [
+     3034,
+     3038
+    ],
+    "    m_AsymptoteSlip",
+    [
+     11110,
+     11114
+    ],
+    "    m_AsymptoteValue: 0.587\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 6874,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8075,
+   "del": 1,
+   "ins": [
+    "37899"
+   ]
+  },
+  {
+   "at": 8081,
+   "del": 1,
+   "ins": [
+    "3393"
+   ]
+  },
+  {
+   "at": 8087,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8095,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.36\n  m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 8100,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     5803,
+     5807
+    ],
+    "    m_AsymptoteValue: 0.686\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8105,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8134,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     4101,
+     4106
+    ],
+    "m_ExtremumValue",
+    [
+     3034,
+     3038
+    ],
+    "    m_AsymptoteSlip",
+    [
+     11110,
+     11114
+    ],
+    "    m_AsymptoteValue",
+    [
+     4809,
+     4814
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 8139,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

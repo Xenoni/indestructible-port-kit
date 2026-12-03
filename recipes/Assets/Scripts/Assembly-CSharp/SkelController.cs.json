@@ -1,0 +1,334 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SkelController.cs",
+ "base": "50c03747ab7060c99c6d8c180076044162471a7e82bad38ebc7affb3a25bfd7f",
+ "result": "057868da0f167380b62abfe94aff3beae1b62d39e779caef57ed20338a708c19",
+ "ops": [
+  {
+   "at": 56,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 79,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 81,
+   "del": 1,
+   "ins": [
+    "The"
+   ]
+  },
+  {
+   "at": 83,
+   "del": 2,
+   "ins": [
+    "ported skinning shaders get the bone->world matrix and apply view/projection themselves"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 0,
+   "ins": [
+    "\t// (the original sent a hand-computed MVP, which doesn't match on Unity 6 / Metal)."
+   ]
+  },
+  {
+   "at": 91,
+   "del": 0,
+   "ins": [
+    " readonly"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld0"
+   ]
+  },
+  {
+   "at": 117,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld1"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld2"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld3"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld4"
+   ]
+  },
+  {
+   "at": 137,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld5"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld6"
+   ]
+  },
+  {
+   "at": 147,
+   "del": 11,
+   "ins": [
+    "_BoneToWorld7"
+   ]
+  },
+  {
+   "at": 163,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld8"
+   ]
+  },
+  {
+   "at": 168,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld9"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld10"
+   ]
+  },
+  {
+   "at": 178,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld11"
+   ]
+  },
+  {
+   "at": 183,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld12"
+   ]
+  },
+  {
+   "at": 188,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld13",
+    [
+     113,
+     117
+    ],
+    "_BoneToWorld14",
+    [
+     113,
+     117
+    ],
+    "_BoneToWorld15"
+   ]
+  },
+  {
+   "at": 237,
+   "del": 0,
+   "ins": [
+    "\t\t\t",
+    [
+     36,
+     44
+    ]
+   ]
+  },
+  {
+   "at": 345,
+   "del": 15,
+   "ins": []
+  },
+  {
+   "at": 379,
+   "del": 22,
+   "ins": []
+  },
+  {
+   "at": 410,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  },
+  {
+   "at": 423,
+   "del": 0,
+   "ins": [
+    [
+     808,
+     813
+    ],
+    [
+     40,
+     44
+    ]
+   ]
+  },
+  {
+   "at": 445,
+   "del": 12,
+   "ins": []
+  },
+  {
+   "at": 469,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 497,
+   "del": 1,
+   "ins": [
+    "_lastFrame == frameCount || _bones",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3414,
+     3423
+    ],
+    "_materials == null"
+   ]
+  },
+  {
+   "at": 504,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     2996,
+     3004
+    ]
+   ]
+  },
+  {
+   "at": 507,
+   "del": 3,
+   "ins": [
+    "int"
+   ]
+  },
+  {
+   "at": 511,
+   "del": 1,
+   "ins": [
+    "boneIndex "
+   ]
+  },
+  {
+   "at": 514,
+   "del": 1,
+   "ins": [
+    "0; boneIndex <",
+    [
+     682,
+     688
+    ],
+    "boneIndex++"
+   ]
+  },
+  {
+   "at": 517,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     7040,
+     7046
+    ],
+    "boneToWorld",
+    [
+     724,
+     729
+    ],
+    "boneIndex",
+    [
+     730,
+     736
+    ],
+    "foreach (Material material in _materials)\n"
+   ]
+  },
+  {
+   "at": 521,
+   "del": 1,
+   "ins": [
+    "if"
+   ]
+  },
+  {
+   "at": 524,
+   "del": 10,
+   "ins": [
+    "material"
+   ]
+  },
+  {
+   "at": 538,
+   "del": 6,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 550,
+   "del": 1,
+   "ins": [
+    "material",
+    [
+     789,
+     793
+    ]
+   ]
+  },
+  {
+   "at": 552,
+   "del": 1,
+   "ins": [
+    "boneIndex]"
+   ]
+  },
+  {
+   "at": 555,
+   "del": 16,
+   "ins": [
+    "boneToWorld)"
+   ]
+  },
+  {
+   "at": 576,
+   "del": 226,
+   "ins": []
+  }
+ ]
+}

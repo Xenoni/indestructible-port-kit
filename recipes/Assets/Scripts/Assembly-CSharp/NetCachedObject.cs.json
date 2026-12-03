@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/NetCachedObject.cs",
+ "base": "c43dfe7e4378982c61f9b8e21f326849f0eefc014166385bf56524c8f6c4fafd",
+ "result": "6e239d6f27c08351802d1345123b5484fc215de9bad0cfeaeb458aa371783b44",
+ "ops": [
+  {
+   "at": 443,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 477,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

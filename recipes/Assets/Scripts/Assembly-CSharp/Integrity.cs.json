@@ -1,0 +1,63 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Integrity.cs",
+ "base": "1155c494f5dd43c570591e639578642d58dec88536f267d6c580b177ea114188",
+ "result": "572d9d039e1c0bf67a97b8a0e1c0603e05e7cb3439b81bdc2576a0f599fb06c7",
+ "ops": [
+  {
+   "at": 240,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 254,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 262,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     8040,
+     8048
+    ]
+   ]
+  },
+  {
+   "at": 264,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 265,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 279,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 287,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CInAppPurchaseEditor.cs",
+     477,
+     485
+    ]
+   ]
+  },
+  {
+   "at": 289,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/demolisher-shark/BodyPrefab.prefab",
+ "base": "0561302dc897b0cbf8a345322874a9ce6a0d48543739dda7850a131f41c9f5fd",
+ "result": "8d50d212de639881366b6792e2c04cea3b0a05c22e3f169bf1a38afdc1c326af",
+ "ops": [
+  {
+   "at": 1725,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

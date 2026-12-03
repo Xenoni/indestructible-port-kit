@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/truck-sand/BodyPrefab.prefab",
+ "base": "d2999b0af2f15d96558811d89bf0c83d4a95ed8c84146e43e854364cb14d7c49",
+ "result": "e10cac5f111c4d6c9602dd7dc35e93a216b68058051ddfea12070efd3704761c",
+ "ops": [
+  {
+   "at": 4594,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

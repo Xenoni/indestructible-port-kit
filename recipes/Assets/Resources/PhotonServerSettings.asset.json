@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/PhotonServerSettings.asset",
+ "base": "cfc95c6c5048a8614e656becc70eb10f4700e7b4b9f258d3243eb9701354fdf0",
+ "result": "29749f225ab1a4cbf40c2519892e0e1979e44e6365bf7e6fc0ad5832ca39d906",
+ "ops": [
+  {
+   "at": 143,
+   "del": 1,
+   "ins": [
+    "indestructible-lan"
+   ]
+  }
+ ]
+}

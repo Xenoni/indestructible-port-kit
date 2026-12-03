@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/ravager-samurai/BodyPrefab.prefab",
+ "base": "ba9e1e7fc1c64a591f2dec01d3e0514e0bd6c7836c6a2257f5adb4bc9ae8f1d5",
+ "result": "c3389a0ca7c2e0add40e0c561604f6b4031abae917c43e8968b0917aba046b36",
+ "ops": [
+  {
+   "at": 1875,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

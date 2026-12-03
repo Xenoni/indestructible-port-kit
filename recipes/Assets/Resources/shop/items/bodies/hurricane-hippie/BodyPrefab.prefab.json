@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/hurricane-hippie/BodyPrefab.prefab",
+ "base": "1ebfc881744d5e100d65d25bccdabcd841e6f3769da25e5c0d34359c9dc39979",
+ "result": "72089afcf51f2304251cd141f6ee8b8a36776ac01943b65765f89f5cddfdf20d",
+ "ops": [
+  {
+   "at": 2474,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

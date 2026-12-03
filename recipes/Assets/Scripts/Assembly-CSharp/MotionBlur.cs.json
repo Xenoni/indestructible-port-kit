@@ -1,0 +1,1109 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/MotionBlur.cs",
+ "base": "7cadaece82b45db877792ae710be840af8bbba15241df3dee75ffaf22c9da635",
+ "result": "143dacb2de23cd160649a750b9c7563e2971ac4e29a9fcb8f76ed7ca41a839a4",
+ "ops": [
+  {
+   "at": 36,
+   "del": 1,
+   "ins": [
+    "static"
+   ]
+  },
+  {
+   "at": 38,
+   "del": 7,
+   "ins": [
+    "readonly"
+   ]
+  },
+  {
+   "at": 46,
+   "del": 1,
+   "ins": [
+    "int"
+   ]
+  },
+  {
+   "at": 48,
+   "del": 6,
+   "ins": [
+    "HistoryTexture"
+   ]
+  },
+  {
+   "at": 55,
+   "del": 1,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 57,
+   "del": 1,
+   "ins": [
+    "Shader.PropertyToID(\"_HistoryTex\")"
+   ]
+  },
+  {
+   "at": 61,
+   "del": 1,
+   "ins": [
+    "private",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     118,
+     125
+    ],
+    "AccumulateFactor = Shader.PropertyToID",
+    [
+     316,
+     320
+    ],
+    ");"
+   ]
+  },
+  {
+   "at": 113,
+   "del": 1,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 1,
+   "ins": [
+    "3.0.1:"
+   ]
+  },
+  {
+   "at": 117,
+   "del": 2,
+   "ins": [
+    "the blur is only enabled at graphics quality",
+    [
+     469,
+     474
+    ]
+   ]
+  },
+  {
+   "at": 120,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 133,
+   "del": 1,
+   "ins": [
+    "Material"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 1,
+   "ins": [
+    "_material"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "RenderTexture"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 1,
+   "ins": [
+    "_history"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "RenderTexture"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "_nextHistory"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": [
+    "bool"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 1,
+   "ins": [
+    "_hasHistory"
+   ]
+  },
+  {
+   "at": 167,
+   "del": 1,
+   "ins": [
+    "public"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": [
+    "float"
+   ]
+  },
+  {
+   "at": 171,
+   "del": 1,
+   "ins": [
+    "normalAccumulateFactor { get"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 0,
+   "ins": [
+    " set; }"
+   ]
+  },
+  {
+   "at": 176,
+   "del": 1,
+   "ins": [
+    "public"
+   ]
+  },
+  {
+   "at": 178,
+   "del": 1,
+   "ins": [
+    "float"
+   ]
+  },
+  {
+   "at": 180,
+   "del": 1,
+   "ins": [
+    "downscaledAccumulateFactor { get"
+   ]
+  },
+  {
+   "at": 182,
+   "del": 0,
+   "ins": [
+    " set; }"
+   ]
+  },
+  {
+   "at": 184,
+   "del": 229,
+   "ins": []
+  },
+  {
+   "at": 419,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 422,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 425,
+   "del": 6,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 432,
+   "del": 1,
+   "ins": [
+    "private set"
+   ]
+  },
+  {
+   "at": 434,
+   "del": 2,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 438,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 455,
+   "del": 1,
+   "ins": [
+    "usageCount"
+   ]
+  },
+  {
+   "at": 480,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 512,
+   "del": 0,
+   "ins": [
+    "usageCount",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2011,
+     2019
+    ]
+   ]
+  },
+  {
+   "at": 514,
+   "del": 1,
+   "ins": [
+    "usageCount"
+   ]
+  },
+  {
+   "at": 516,
+   "del": 1,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 526,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 555,
+   "del": 1,
+   "ins": [
+    "normalAccumulateFactor"
+   ]
+  },
+  {
+   "at": 559,
+   "del": 6,
+   "ins": [
+    "baseNormalAccumulateFactor;\n\t\t",
+    [
+     704,
+     709
+    ]
+   ]
+  },
+  {
+   "at": 571,
+   "del": 1,
+   "ins": [
+    "accumulateShader"
+   ]
+  },
+  {
+   "at": 577,
+   "del": 0,
+   "ins": [
+    " && accumulateShader.isSupported"
+   ]
+  },
+  {
+   "at": 583,
+   "del": 15,
+   "ins": [
+    "_material"
+   ]
+  },
+  {
+   "at": 607,
+   "del": 7,
+   "ins": [
+    " { "
+   ]
+  },
+  {
+   "at": 621,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 623,
+   "del": 122,
+   "ins": []
+  },
+  {
+   "at": 765,
+   "del": 0,
+   "ins": [
+    [
+     949,
+     977
+    ],
+    "usageCount",
+    [
+     474,
+     480
+    ],
+    [
+     986,
+     1005
+    ]
+   ]
+  },
+  {
+   "at": 778,
+   "del": 1,
+   "ins": [
+    "_hasHistory"
+   ]
+  },
+  {
+   "at": 786,
+   "del": 9,
+   "ins": [
+    "usageCount"
+   ]
+  },
+  {
+   "at": 801,
+   "del": 38,
+   "ins": []
+  },
+  {
+   "at": 884,
+   "del": 3,
+   "ins": [
+    "ReleaseHistory"
+   ]
+  },
+  {
+   "at": 888,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 893,
+   "del": 3,
+   "ins": [
+    "Destroy"
+   ]
+  },
+  {
+   "at": 897,
+   "del": 3,
+   "ins": [
+    "_material"
+   ]
+  },
+  {
+   "at": 903,
+   "del": 42,
+   "ins": []
+  },
+  {
+   "at": 954,
+   "del": 1,
+   "ins": [
+    "OnRenderImage"
+   ]
+  },
+  {
+   "at": 956,
+   "del": 1,
+   "ins": [
+    "RenderTexture"
+   ]
+  },
+  {
+   "at": 958,
+   "del": 1,
+   "ins": [
+    "source"
+   ]
+  },
+  {
+   "at": 961,
+   "del": 1,
+   "ins": [
+    "RenderTexture"
+   ]
+  },
+  {
+   "at": 963,
+   "del": 1,
+   "ins": [
+    "destination"
+   ]
+  },
+  {
+   "at": 973,
+   "del": 1,
+   "ins": [
+    "_material"
+   ]
+  },
+  {
+   "at": 975,
+   "del": 1,
+   "ins": [
+    "=="
+   ]
+  },
+  {
+   "at": 977,
+   "del": 1,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 984,
+   "del": 1,
+   "ins": [
+    "Graphics"
+   ]
+  },
+  {
+   "at": 986,
+   "del": 1,
+   "ins": [
+    "Blit(source,"
+   ]
+  },
+  {
+   "at": 988,
+   "del": 8,
+   "ins": [
+    "destination)"
+   ]
+  },
+  {
+   "at": 998,
+   "del": 0,
+   "ins": [
+    "\t\t\treturn;\n"
+   ]
+  },
+  {
+   "at": 1001,
+   "del": 0,
+   "ins": [
+    "\n\t\tEnsureHistory(source",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4748,
+     4756
+    ],
+    "_hasHistory",
+    [
+     474,
+     480
+    ],
+    [
+     1467,
+     1471
+    ],
+    "source, _history",
+    [
+     400,
+     404
+    ],
+    [
+     1467,
+     1471
+    ],
+    "source, destination",
+    [
+     400,
+     404
+    ],
+    "_hasHistory",
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteText.cs",
+     5000,
+     5013
+    ],
+    "\n\t\t_material.SetTexture(HistoryTexture, _history",
+    [
+     323,
+     327
+    ],
+    "_material.SetFloat(AccumulateFactor, downscale > 1 ? downscaledAccumulateFactor : normalAccumulateFactor",
+    [
+     323,
+     327
+    ],
+    [
+     1467,
+     1471
+    ],
+    "source, _nextHistory, _material",
+    [
+     323,
+     327
+    ],
+    "_material.SetFloat(AccumulateFactor, normalAccumulateFactor",
+    [
+     323,
+     327
+    ],
+    [
+     1467,
+     1471
+    ],
+    "source, destination, _material",
+    [
+     323,
+     327
+    ],
+    "(_history, _nextHistory)",
+    [
+     1031,
+     1035
+    ],
+    "_nextHistory, _history);\n"
+   ]
+  },
+  {
+   "at": 1010,
+   "del": 1,
+   "ins": [
+    "EnsureHistory"
+   ]
+  },
+  {
+   "at": 1012,
+   "del": 0,
+   "ins": [
+    "RenderTexture source"
+   ]
+  },
+  {
+   "at": 1018,
+   "del": 1,
+   "ins": [
+    "int scale"
+   ]
+  },
+  {
+   "at": 1022,
+   "del": 1,
+   "ins": [
+    "Mathf"
+   ]
+  },
+  {
+   "at": 1024,
+   "del": 1,
+   "ins": [
+    "Max(1, downscale)"
+   ]
+  },
+  {
+   "at": 1030,
+   "del": 1,
+   "ins": [
+    "width"
+   ]
+  },
+  {
+   "at": 1034,
+   "del": 0,
+   "ins": [
+    "Mathf.Max"
+   ]
+  },
+  {
+   "at": 1035,
+   "del": 3,
+   "ins": [
+    "1, source"
+   ]
+  },
+  {
+   "at": 1040,
+   "del": 0,
+   "ins": [
+    " / scale)"
+   ]
+  },
+  {
+   "at": 1045,
+   "del": 1,
+   "ins": [
+    "height"
+   ]
+  },
+  {
+   "at": 1049,
+   "del": 0,
+   "ins": [
+    "Mathf.Max"
+   ]
+  },
+  {
+   "at": 1050,
+   "del": 3,
+   "ins": [
+    "1, source"
+   ]
+  },
+  {
+   "at": 1055,
+   "del": 0,
+   "ins": [
+    " / scale)"
+   ]
+  },
+  {
+   "at": 1061,
+   "del": 1,
+   "ins": [
+    "_history",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2982,
+     2991
+    ],
+    "_history.width"
+   ]
+  },
+  {
+   "at": 1066,
+   "del": 1,
+   "ins": [
+    "width"
+   ]
+  },
+  {
+   "at": 1068,
+   "del": 2,
+   "ins": [
+    "&&"
+   ]
+  },
+  {
+   "at": 1071,
+   "del": 1,
+   "ins": [
+    "_history"
+   ]
+  },
+  {
+   "at": 1073,
+   "del": 1,
+   "ins": [
+    "height"
+   ]
+  },
+  {
+   "at": 1078,
+   "del": 1,
+   "ins": [
+    "height\n\t\t\t&&"
+   ]
+  },
+  {
+   "at": 1080,
+   "del": 4,
+   "ins": [
+    "_history"
+   ]
+  },
+  {
+   "at": 1085,
+   "del": 1,
+   "ins": [
+    "graphicsFormat"
+   ]
+  },
+  {
+   "at": 1090,
+   "del": 1,
+   "ins": [
+    "source.graphicsFormat"
+   ]
+  },
+  {
+   "at": 1092,
+   "del": 2,
+   "ins": [
+    "&&"
+   ]
+  },
+  {
+   "at": 1095,
+   "del": 1,
+   "ins": [
+    "_history"
+   ]
+  },
+  {
+   "at": 1097,
+   "del": 1,
+   "ins": [
+    "IsCreated()"
+   ]
+  },
+  {
+   "at": 1099,
+   "del": 2,
+   "ins": [
+    "&&"
+   ]
+  },
+  {
+   "at": 1102,
+   "del": 6,
+   "ins": [
+    "_nextHistory"
+   ]
+  },
+  {
+   "at": 1109,
+   "del": 6,
+   "ins": [
+    "IsCreated()"
+   ]
+  },
+  {
+   "at": 1121,
+   "del": 6,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 1129,
+   "del": 217,
+   "ins": []
+  },
+  {
+   "at": 1349,
+   "del": 0,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 1350,
+   "del": 1,
+   "ins": [
+    "ReleaseHistory",
+    [
+     563,
+     568
+    ],
+    "var descriptor"
+   ]
+  },
+  {
+   "at": 1354,
+   "del": 1,
+   "ins": [
+    "source.descriptor"
+   ]
+  },
+  {
+   "at": 1358,
+   "del": 1,
+   "ins": [
+    "descriptor.width"
+   ]
+  },
+  {
+   "at": 1362,
+   "del": 1,
+   "ins": [
+    "width"
+   ]
+  },
+  {
+   "at": 1366,
+   "del": 1,
+   "ins": [
+    "descriptor"
+   ]
+  },
+  {
+   "at": 1368,
+   "del": 1,
+   "ins": [
+    "height"
+   ]
+  },
+  {
+   "at": 1372,
+   "del": 3,
+   "ins": [
+    "height"
+   ]
+  },
+  {
+   "at": 1378,
+   "del": 1,
+   "ins": [
+    "descriptor.depthBufferBits"
+   ]
+  },
+  {
+   "at": 1382,
+   "del": 3,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 1388,
+   "del": 1,
+   "ins": [
+    "descriptor"
+   ]
+  },
+  {
+   "at": 1390,
+   "del": 1,
+   "ins": [
+    "msaaSamples"
+   ]
+  },
+  {
+   "at": 1394,
+   "del": 3,
+   "ins": [
+    "1"
+   ]
+  },
+  {
+   "at": 1400,
+   "del": 1,
+   "ins": [
+    "descriptor.bindMS"
+   ]
+  },
+  {
+   "at": 1404,
+   "del": 1,
+   "ins": [
+    "false"
+   ]
+  },
+  {
+   "at": 1407,
+   "del": 0,
+   "ins": [
+    "\t\tdescriptor.useMipMap",
+    [
+     529,
+     536
+    ],
+    "descriptor.autoGenerateMips",
+    [
+     529,
+     536
+    ],
+    "descriptor.useDynamicScale",
+    [
+     529,
+     536
+    ],
+    "descriptor.memoryless = RenderTextureMemoryless.None;\n\t\t_history = CreateHistoryTexture(descriptor",
+    [
+     323,
+     327
+    ],
+    "_nextHistory = CreateHistoryTexture(descriptor);\n"
+   ]
+  },
+  {
+   "at": 1414,
+   "del": 1,
+   "ins": [
+    "static"
+   ]
+  },
+  {
+   "at": 1416,
+   "del": 1,
+   "ins": [
+    "RenderTexture CreateHistoryTexture"
+   ]
+  },
+  {
+   "at": 1418,
+   "del": 0,
+   "ins": [
+    "RenderTextureDescriptor descriptor"
+   ]
+  },
+  {
+   "at": 1424,
+   "del": 1,
+   "ins": [
+    "var"
+   ]
+  },
+  {
+   "at": 1426,
+   "del": 0,
+   "ins": [
+    [
+     1202,
+     1209
+    ]
+   ]
+  },
+  {
+   "at": 1427,
+   "del": 2,
+   "ins": [
+    "descriptor"
+   ]
+  },
+  {
+   "at": 1435,
+   "del": 25,
+   "ins": [
+    "filterMode"
+   ]
+  },
+  {
+   "at": 1463,
+   "del": 2,
+   "ins": [
+    "FilterMode.Bilinear,"
+   ]
+  },
+  {
+   "at": 1467,
+   "del": 1,
+   "ins": [
+    "wrapMode = TextureWrapMode"
+   ]
+  },
+  {
+   "at": 1469,
+   "del": 3,
+   "ins": [
+    "Clamp,\n\t\t\t",
+    [
+     614,
+     619
+    ]
+   ]
+  },
+  {
+   "at": 1473,
+   "del": 5,
+   "ins": [
+    "HideAndDontSave\n\t\t}"
+   ]
+  },
+  {
+   "at": 1481,
+   "del": 10,
+   "ins": [
+    "texture"
+   ]
+  },
+  {
+   "at": 1492,
+   "del": 33,
+   "ins": [
+    "Create"
+   ]
+  },
+  {
+   "at": 1530,
+   "del": 3,
+   "ins": [
+    "return texture"
+   ]
+  },
+  {
+   "at": 1544,
+   "del": 1,
+   "ins": [
+    "ReleaseHistory"
+   ]
+  },
+  {
+   "at": 1552,
+   "del": 7,
+   "ins": [
+    "Destroy(_history)"
+   ]
+  },
+  {
+   "at": 1562,
+   "del": 5,
+   "ins": [
+    "Destroy(_nextHistory)"
+   ]
+  },
+  {
+   "at": 1570,
+   "del": 27,
+   "ins": [
+    "_history"
+   ]
+  },
+  {
+   "at": 1604,
+   "del": 6,
+   "ins": [
+    "_nextHistory",
+    [
+     820,
+     824
+    ]
+   ]
+  },
+  {
+   "at": 1613,
+   "del": 6,
+   "ins": [
+    "_hasHistory"
+   ]
+  },
+  {
+   "at": 1620,
+   "del": 2,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 1623,
+   "del": 2,
+   "ins": [
+    "false"
+   ]
+  },
+  {
+   "at": 1627,
+   "del": 102,
+   "ins": []
+  }
+ ]
+}

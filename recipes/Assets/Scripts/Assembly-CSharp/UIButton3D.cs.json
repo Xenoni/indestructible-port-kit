@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIButton3D.cs",
+ "base": "da0f4112de9715f843ba8127b47102ed32029e34840bfbdc5cd89f80f03631d8",
+ "result": "3c12d0896f0bd818f9bf8526d766c69601674605d96cca4f7340e991166025d1",
+ "ops": [
+  {
+   "at": 1490,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 1941,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelCustomization.cs",
+ "base": "08901515bc88be63e2a47af5bab3c127a57892c2fcbc479c2b57baf15b0ec57a",
+ "result": "216666d1d97a832f9ffa69909cf6e1e224cfe41b4b4b6dba23a3e346ba4cf7f3",
+ "ops": [
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "LayoutSlots"
+   ]
+  },
+  {
+   "at": 1436,
+   "del": 0,
+   "ins": [
+    "\t\tLayoutSlots",
+    [
+     95,
+     99
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/LoadingScene.cs",
+ "base": "4795545d2cc1cf030af04a03c4b17ef3a6d364062a8a9a88029f7f3a938d6c84",
+ "result": "aa570e39882b82acc4b3e4a76fe39326348b396fc06f3d657e02ac32d3fc7bcc",
+ "ops": [
+  {
+   "at": 719,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 721,
+   "del": 1,
+   "ins": [
+    "LoadAsync"
+   ]
+  }
+ ]
+}

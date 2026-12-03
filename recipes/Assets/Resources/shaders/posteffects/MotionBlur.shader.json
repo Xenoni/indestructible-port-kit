@@ -1,0 +1,123 @@
+{
+ "path": "Assets/Resources/shaders/posteffects/MotionBlur.shader",
+ "base": "cbfc2d3cfe414635090149c18e42d8c3c5affe351bf04ed29a7c081ff2449b1f",
+ "result": "debed0a724d2469bb25f1ab3648ccd8b32d9243300f1847b34832c7a8611432b",
+ "ops": [
+  {
+   "at": 9,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 12,
+   "del": 0,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 13,
+   "del": 1,
+   "ins": [
+    "\n\t"
+   ]
+  },
+  {
+   "at": 16,
+   "del": 1,
+   "ins": [
+    "\t\t"
+   ]
+  },
+  {
+   "at": 21,
+   "del": 1,
+   "ins": [
+    "Current"
+   ]
+  },
+  {
+   "at": 23,
+   "del": 3,
+   "ins": [
+    "Frame"
+   ]
+  },
+  {
+   "at": 42,
+   "del": 0,
+   "ins": [
+    "\t\t_HistoryTex"
+   ]
+  },
+  {
+   "at": 43,
+   "del": 0,
+   "ins": [
+    "(\"Previous Frame",
+    [
+     "Assets/Resources/shaders/DoubleTexture.shader",
+     50,
+     66
+    ],
+    "\t\t"
+   ]
+  },
+  {
+   "at": 47,
+   "del": 1,
+   "ins": [
+    "Accumulation"
+   ]
+  },
+  {
+   "at": 58,
+   "del": 0,
+   "ins": [
+    "\t}\n\tSubShader\n\t{\n\t\tPass",
+    [
+     121,
+     126
+    ],
+    "Cull Off ZWrite Off ZTest Always\n\n\t\t\tCGPROGRAM\n\t\t\t#pragma vertex vert_img\n\t\t\t#pragma fragment frag\n\t\t\t#include \"UnityCG.cginc\"\n\n\t\t\t",
+    [
+     112,
+     117
+    ],
+    "\t\t\tsampler2D _HistoryTex;",
+    [
+     154,
+     158
+    ],
+    "_MainTex_TexelSize;\n\t\t\thalf _AccumFactor;\n\n\t\t\thalf4 frag(v2f_img input) : SV_Target\n\t\t\t{\n\t\t\t\tfloat2 historyUV = input.uv;\n\t\t\t\t#if UNITY_UV_STARTS_AT_TOP\n\t\t\t\tif (_MainTex_TexelSize.y < 0)\n\t\t\t\t\thistoryUV.y = 1 - historyUV.y;\n\t\t\t\t#endif\n\t\t\t\thalf4 current",
+    [
+     159,
+     167
+    ],
+    "input.uv);\n\t\t\t\thalf3 history",
+    [
+     159,
+     164
+    ],
+    "_HistoryTex, historyUV)",
+    [
+     181,
+     185
+    ],
+    "\t\t\t\tcurrent.rgb = lerp(current.rgb, history, saturate(_AccumFactor));\n\t\t\t\treturn current;\n\t\t\t}\n\t\t\tENDCG",
+    [
+     184,
+     188
+    ],
+    "\t}\n"
+   ]
+  },
+  {
+   "at": 60,
+   "del": 135,
+   "ins": []
+  }
+ ]
+}

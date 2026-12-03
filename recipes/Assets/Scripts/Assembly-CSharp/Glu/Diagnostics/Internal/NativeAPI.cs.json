@@ -1,0 +1,47 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Diagnostics/Internal/NativeAPI.cs",
+ "base": "7ecdc5e5a6b795004829ff0151118595994819a2a944844c15ead7ac366f6d92",
+ "result": "d63813f5b115ce35e45cb7abe2026441d78de0faaa8ce0ac7939b05a80bbd32c",
+ "ops": [
+  {
+   "at": 50,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 53,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 57,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 71,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 73,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  }
+ ]
+}

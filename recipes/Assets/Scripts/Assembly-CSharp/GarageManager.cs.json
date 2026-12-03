@@ -1,0 +1,41 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GarageManager.cs",
+ "base": "3ac5a4da4144bfbf83096fcc65c3c2b945acb76ee96fcad5eabd488f053defa2",
+ "result": "2a24f4909eafda19f37019b2b50e1b3ca6c6a757b9986a6dfce584222c4f2274",
+ "ops": [
+  {
+   "at": 233,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: back in the garage, a local Wi-Fi match is over; stop hosting (Compat/Lan/LanSession).",
+    [
+     232,
+     237
+    ],
+    "LanSession.HostAddress",
+    [
+     505,
+     516
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/GCMatchmaker.cs",
+     703,
+     714
+    ],
+    "LanSession",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimator.cs",
+     2771,
+     2780
+    ]
+   ]
+  },
+  {
+   "at": 1932,
+   "del": 1,
+   "ins": [
+    "Find"
+   ]
+  }
+ ]
+}

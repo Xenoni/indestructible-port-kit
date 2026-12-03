@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CustomizeSlot.cs",
+ "base": "c0a6ccf0f504a20ec122b427e1cbf7807eafef3d75d176e35e5cf97ee1a86d2c",
+ "result": "fd275189ec7e2da44dc6a91ad65b625cbba9884363a3ef37896c2ae2b426bcdb",
+ "ops": [
+  {
+   "at": 743,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/ButtonInputAdapter.cs",
+     182,
+     188
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5248,
+     5258
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ButtonInputAdapter.cs",
+     937,
+     950
+    ],
+    "}\n"
+   ]
+  }
+ ]
+}

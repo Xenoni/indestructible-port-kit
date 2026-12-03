@@ -1,0 +1,243 @@
+{
+ "path": "Assets/Resources/shaders/Interpolate2Textures.shader",
+ "base": "2aa7dddf4e3e8cc315329a5827674ec5b1c82fc9bc8d8ed0eb30f1a14124401c",
+ "result": "0bf63bee91c254c4bd2c4d71abe6d5648ed7266bf43ab6b25df10db73439928b",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 42,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 47,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 58,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     89
+    ]
+   ]
+  },
+  {
+   "at": 60,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 69,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 72,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     98
+    ]
+   ]
+  },
+  {
+   "at": 80,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 93,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat4 _MainTex_ST;\n"
+   ]
+  },
+  {
+   "at": 99,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 107,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 110,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 113,
+   "del": 1,
+   "ins": [
+    "\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 color : COLOR;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 117,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 120,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat xlv_TEXCOORD2 : TEXCOORD0;\n\tfloat2 xlv_TEXCOORD1 : TEXCOORD1;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD2;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o = (v2f)0;\n\tfloat2 tmpvar_1;\n\tfloat2 tmpvar_2;\n\tfloat2 tmpvar_3;\n\ttmpvar_3 = ((((v.uv0.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\ttmpvar_1 = tmpvar_3;\n\tfloat2 tmpvar_4;\n\ttmpvar_4 = ((((v.uv1.xy * _MainTex_ST.xy)) + _MainTex_ST.zw));\n\ttmpvar_2 = tmpvar_4;\n\to.pos = (UnityObjectToClipPos(v.vertex));\n\to.xlv_TEXCOORD0 = tmpvar_1;\n\to.xlv_TEXCOORD1 = tmpvar_2;\n\to.xlv_TEXCOORD2 = v.color.w;\n\treturn o;\n}\n\nfloat4 frag(v2f i) : SV_Target\n{\n\tfloat4 col = (float4)0;\n\tcol = lerp(tex2D(_MainTex"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 5,
+   "ins": [
+    "i.xlv_TEXCOORD0"
+   ]
+  },
+  {
+   "at": 133,
+   "del": 10,
+   "ins": [
+    ","
+   ]
+  },
+  {
+   "at": 149,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD1), ((float4)(i.xlv_TEXCOORD2))"
+   ]
+  },
+  {
+   "at": 155,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 167,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 170,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 176,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

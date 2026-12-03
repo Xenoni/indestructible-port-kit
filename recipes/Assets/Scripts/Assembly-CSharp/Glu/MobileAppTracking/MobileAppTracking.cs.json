@@ -1,0 +1,190 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/MobileAppTracking/MobileAppTracking.cs",
+ "base": "550daf323e316118fe0c54c5fbe2f4f0e4386803537bd7f5fdb9b82f73f25535",
+ "result": "ce6a05e35fc55d0ea1156c0ffed7c2349b60dc266ba57a63271df05804cef828",
+ "ops": [
+  {
+   "at": 46,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 49,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 56,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 58,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 68,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 86,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 88,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 91,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 96,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 98,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 100,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 110,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 136,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 138,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 140,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 143,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 148,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 150,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 156,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 162,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 193,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 195,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  }
+ ]
+}

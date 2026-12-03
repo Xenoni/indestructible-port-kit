@@ -1,0 +1,42 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Sprite.cs",
+ "base": "7399f27e84141bb02d46623564df40da43f68e928a653cf8a664a5e84cfca92c",
+ "result": "12a34af5dc180c8a7bdfeab36bea54742b260dd75896b7968088f3e706cc96c9",
+ "ops": [
+  {
+   "at": 1466,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 1471,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 1972,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2462,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3272,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

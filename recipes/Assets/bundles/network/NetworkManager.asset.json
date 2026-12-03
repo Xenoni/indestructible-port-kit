@@ -1,0 +1,14 @@
+{
+ "path": "Assets/bundles/network/NetworkManager.asset",
+ "base": "857bd4721874e5106e037a456ac8e9e6a84fa931ca07bae24a1e85b7ab7678ae",
+ "result": "8ad649fb494ec90335046f47ae518a73e32a8987f2f2bc8608883e3a7387b7b9",
+ "ops": [
+  {
+   "at": 157,
+   "del": 1,
+   "ins": [
+    "indestructible-lan"
+   ]
+  }
+ ]
+}

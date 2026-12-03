@@ -1,0 +1,191 @@
+{
+ "path": "Assets/Resources/shaders/general/AdditiveColor.shader",
+ "base": "dcce041133bf0a22b98c9c6cb23df4096a67516ac5dfe3bf1ef15b943816888f",
+ "result": "dde891e53ddef4ba7c3ba36951cf49a0e0899698cbd7cc7db8bccaaff4e61507",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Rewritten for Unity 6 (the original was exported as a dummy): flat additive colour.\n"
+   ]
+  },
+  {
+   "at": 42,
+   "del": 7,
+   "ins": []
+  },
+  {
+   "at": 50,
+   "del": 0,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 52,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 58,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 60,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 69,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 72,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/VertexAlpha.shader",
+     117,
+     125
+    ],
+    "One One\n"
+   ]
+  },
+  {
+   "at": 80,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 3,
+   "ins": [
+    "vert"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 1,
+   "ins": [
+    "fragment"
+   ]
+  },
+  {
+   "at": 91,
+   "del": 1,
+   "ins": [
+    "frag"
+   ]
+  },
+  {
+   "at": 93,
+   "del": 2,
+   "ins": [
+    "#include"
+   ]
+  },
+  {
+   "at": 96,
+   "del": 1,
+   "ins": [
+    "\"UnityCG.cginc\"\nfloat4 _Color"
+   ]
+  },
+  {
+   "at": 99,
+   "del": 39,
+   "ins": []
+  },
+  {
+   "at": 140,
+   "del": 1,
+   "ins": [
+    "vert(float4"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 144,
+   "del": 1,
+   "ins": [
+    ": POSITION) : SV_POSITION { return UnityObjectToClipPos"
+   ]
+  },
+  {
+   "at": 146,
+   "del": 6,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 154,
+   "del": 5,
+   "ins": []
+  },
+  {
+   "at": 160,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 170,
+   "del": 1,
+   "ins": [
+    "float4 frag() : SV_Target { return _Color; }\n"
+   ]
+  },
+  {
+   "at": 173,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 177,
+   "del": 0,
+   "ins": [
+    "\n}\n"
+   ]
+  }
+ ]
+}

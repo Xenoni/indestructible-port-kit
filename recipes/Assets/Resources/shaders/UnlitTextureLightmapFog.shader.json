@@ -1,0 +1,410 @@
+{
+ "path": "Assets/Resources/shaders/UnlitTextureLightmapFog.shader",
+ "base": "c37795e5cb65398c070bc971781cd79a6b3bcb1d890264264063b4cd40b959f9",
+ "result": "8f6d76c5a1a1e161d625fa7df50f312b9c828a6d8968262858660fbce93b3245",
+ "ops": [
+  {
+   "at": 44,
+   "del": 0,
+   "ins": [
+    " [HideInInspector] _GluLightmap",
+    [
+     "Assets/Resources/shaders/VertexAlphaColorLightmap.shader",
+     72,
+     92
+    ],
+    " [HideInInspector] _GluLightmapST (\"Lightmap ST",
+    [
+     "Assets/Resources/shaders/billboard/BillboardAdditiveColorGradient.shader",
+     22,
+     41
+    ],
+    "[HideInInspector] _GluLmGain (\"Lightmap Gain",
+    [
+     "Assets/Resources/shaders/Sea.shader",
+     44,
+     54
+    ]
+   ]
+  },
+  {
+   "at": 49,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 83,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     86
+    ]
+   ]
+  },
+  {
+   "at": 87,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 114,
+   "del": 2,
+   "ins": [
+    "\nCGPROGRAM\n#pragma"
+   ]
+  },
+  {
+   "at": 117,
+   "del": 0,
+   "ins": [
+    "vertex vert\n#pragma fragment frag",
+    [
+     "Assets/Resources/shaders/CellTexture.shader",
+     87,
+     95
+    ],
+    "#include \"UnityCG.cginc\"\n\nsampler2D _GluLightmap;\nfloat4 _GluLightmapST;\nfloat _GluLmGain;\nsampler2D _MainTex;\nfloat4 _MainTex_ST;\n\nstruct appdata\n"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 124,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    ": POSITION;"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 4,
+   "ins": [
+    "uv0"
+   ]
+  },
+  {
+   "at": 137,
+   "del": 1,
+   "ins": [
+    ": TEXCOORD0;"
+   ]
+  },
+  {
+   "at": 139,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 4,
+   "ins": [
+    "uv1"
+   ]
+  },
+  {
+   "at": 147,
+   "del": 1,
+   "ins": [
+    ": TEXCOORD1;"
+   ]
+  },
+  {
+   "at": 149,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 151,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 155,
+   "del": 11,
+   "ins": [
+    "v2f"
+   ]
+  },
+  {
+   "at": 167,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 175,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 178,
+   "del": 1,
+   "ins": [
+    "pos"
+   ]
+  },
+  {
+   "at": 180,
+   "del": 7,
+   "ins": [
+    ":"
+   ]
+  },
+  {
+   "at": 188,
+   "del": 7,
+   "ins": [
+    "SV_POSITION;\n\tfloat2"
+   ]
+  },
+  {
+   "at": 196,
+   "del": 7,
+   "ins": [
+    "uv0"
+   ]
+  },
+  {
+   "at": 204,
+   "del": 0,
+   "ins": [
+    ": TEXCOORD0;\n\tfloat2 uv1 : TEXCOORD1;\n"
+   ]
+  },
+  {
+   "at": 205,
+   "del": 0,
+   "ins": [
+    ";"
+   ]
+  },
+  {
+   "at": 206,
+   "del": 2,
+   "ins": [
+    "\nv2f"
+   ]
+  },
+  {
+   "at": 209,
+   "del": 0,
+   "ins": [
+    "vert(appdata v)\n"
+   ]
+  },
+  {
+   "at": 211,
+   "del": 2,
+   "ins": [
+    "\tv2f"
+   ]
+  },
+  {
+   "at": 214,
+   "del": 1,
+   "ins": [
+    "o = (v2f)0;\n\to.pos = UnityObjectToClipPos(v."
+   ]
+  },
+  {
+   "at": 216,
+   "del": 2,
+   "ins": [
+    ");\n\to.uv0"
+   ]
+  },
+  {
+   "at": 219,
+   "del": 4,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 224,
+   "del": 38,
+   "ins": [
+    "v.uv0.xy"
+   ]
+  },
+  {
+   "at": 265,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.xy"
+   ]
+  },
+  {
+   "at": 267,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 269,
+   "del": 1,
+   "ins": [
+    "_MainTex_ST.zw;\n\to.uv1"
+   ]
+  },
+  {
+   "at": 271,
+   "del": 4,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 276,
+   "del": 9,
+   "ins": [
+    "v.uv1.xy"
+   ]
+  },
+  {
+   "at": 288,
+   "del": 1,
+   "ins": [
+    "_GluLightmapST.xy"
+   ]
+  },
+  {
+   "at": 290,
+   "del": 1,
+   "ins": [
+    "+"
+   ]
+  },
+  {
+   "at": 292,
+   "del": 0,
+   "ins": [
+    "_GluLightmapST.zw;\n\treturn o;\n"
+   ]
+  },
+  {
+   "at": 294,
+   "del": 0,
+   "ins": [
+    "\nfloat4"
+   ]
+  },
+  {
+   "at": 295,
+   "del": 1,
+   "ins": [
+    "frag(v2f i) : SV_Target"
+   ]
+  },
+  {
+   "at": 297,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 302,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 305,
+   "del": 1,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 307,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 311,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 315,
+   "del": 29,
+   "ins": [
+    "tex2D(_MainTex"
+   ]
+  },
+  {
+   "at": 346,
+   "del": 58,
+   "ins": [
+    "i.uv0)"
+   ]
+  },
+  {
+   "at": 407,
+   "del": 1,
+   "ins": [
+    "tex2D(_GluLightmap,"
+   ]
+  },
+  {
+   "at": 409,
+   "del": 0,
+   "ins": [
+    "i.uv1) * _GluLmGain;\n\tcol.a = 1.0;\n\treturn col;\n"
+   ]
+  },
+  {
+   "at": 411,
+   "del": 0,
+   "ins": [
+    "ENDCG\n"
+   ]
+  },
+  {
+   "at": 417,
+   "del": 0,
+   "ins": [
+    "\n"
+   ]
+  }
+ ]
+}

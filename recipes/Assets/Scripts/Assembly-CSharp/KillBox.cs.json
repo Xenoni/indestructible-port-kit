@@ -1,0 +1,36 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/KillBox.cs",
+ "base": "a5af34cceac8defc8ed72b361c4f302329518f762410aa9cc1f053df9209a4e3",
+ "result": "019f920ab3129e18658b73938792958cfc04597f66c49ba80df1669d9b07078e",
+ "ops": [
+  {
+   "at": 66,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  },
+  {
+   "at": 370,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 391,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  }
+ ]
+}

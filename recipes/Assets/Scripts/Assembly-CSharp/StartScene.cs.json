@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/StartScene.cs",
+ "base": "41c2596f9b82b85eb5ace5123f865a362d02f869aec4bce09290e6f656133b46",
+ "result": "a8998798a5ecfb6c96f84e7b81d3a085e0e3556bea3d15c608a6ce028a2df02f",
+ "ops": [
+  {
+   "at": 431,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 433,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  }
+ ]
+}

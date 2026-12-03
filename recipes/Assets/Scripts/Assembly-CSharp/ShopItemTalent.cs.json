@@ -1,0 +1,138 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItemTalent.cs",
+ "base": "bf5a40ed71b1e9059d23babc7c2dd15308287e9c6371a31b6e2dbd6d99c6886a",
+ "result": "a6b7d60dda9c74b8deb8abc3b726ac9b0f6d82e172345e89da8c66ebffe4c28c",
+ "ops": [
+  {
+   "at": 52,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 70,
+   "del": 0,
+   "ins": [
+    [
+     50,
+     63
+    ],
+    "string UnlockPoints_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return UnlockPoints",
+    [
+     141,
+     146
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(UnlockPoints.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { UnlockPoints = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     299
+    ],
+    [
+     86,
+     90
+    ]
+   ]
+  },
+  {
+   "at": 83,
+   "del": 0,
+   "ins": [
+    "string LevelsCount_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return LevelsCount",
+    [
+     141,
+     146
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(LevelsCount.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { LevelsCount = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 85,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 88,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 89,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

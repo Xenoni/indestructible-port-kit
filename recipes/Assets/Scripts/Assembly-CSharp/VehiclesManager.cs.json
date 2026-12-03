@@ -1,0 +1,33 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/VehiclesManager.cs",
+ "base": "fb93146e8225a7db6de3463de303841abbb118d2f1122bff34bc6191f779d08f",
+ "result": "268de8f285c11542dbdfec14f4f0e138474f1ba24803041461b5894046226b65",
+ "ops": [
+  {
+   "at": 1286,
+   "del": 0,
+   "ins": [
+    "\t\t// Don't respawn after the match ends (the defeat screen is already open).",
+    [
+     1186,
+     1195
+    ],
+    [
+     945,
+     953
+    ],
+    "IDTGame.Instance",
+    [
+     "Assets/Scripts/Assembly-CSharp/KOHGame.cs",
+     1887,
+     1895
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     10839,
+     10847
+    ]
+   ]
+  }
+ ]
+}

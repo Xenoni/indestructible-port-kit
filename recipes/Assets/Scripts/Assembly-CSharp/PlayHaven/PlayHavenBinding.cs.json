@@ -1,0 +1,253 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PlayHaven/PlayHavenBinding.cs",
+ "base": "f756b1ace4413c501970de04574b0c0c78d878b090c8b45104337f139f867d18",
+ "result": "1a8756c22a5cb104ed3a057f9954614352c81daf53bfe3efea7f194ab835b450",
+ "ops": [
+  {
+   "at": 475,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 489,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 515,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 517,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 1255,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 1269,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1295,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1297,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 2204,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 2218,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2249,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 2251,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 3265,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 3268,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 3272,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 3278,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 3304,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 3306,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     619,
+     625
+    ]
+   ]
+  },
+  {
+   "at": 4126,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4140,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4151,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4153,
+   "del": 0,
+   "ins": [
+    [
+     4292,
+     4298
+    ]
+   ]
+  },
+  {
+   "at": 4154,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4168,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4179,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4181,
+   "del": 0,
+   "ins": [
+    [
+     4292,
+     4298
+    ]
+   ]
+  },
+  {
+   "at": 4182,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4196,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4227,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4229,
+   "del": 0,
+   "ins": [
+    [
+     4292,
+     4298
+    ]
+   ]
+  },
+  {
+   "at": 4230,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4244,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4252,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1436,
+     1444
+    ]
+   ]
+  },
+  {
+   "at": 4254,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 4255,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4269,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4280,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4282,
+   "del": 0,
+   "ins": [
+    [
+     4292,
+     4298
+    ]
+   ]
+  }
+ ]
+}

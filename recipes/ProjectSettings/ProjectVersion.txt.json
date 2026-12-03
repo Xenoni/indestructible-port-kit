@@ -1,0 +1,28 @@
+{
+ "path": "ProjectSettings/ProjectVersion.txt",
+ "base": "a5fc3b31ed86838957018182354a0a1e63dae6ca390bb5ee4ffd930888a44423",
+ "result": "506de9a75cce597f4b897deace2de3e4a1958bc71b788bec3630d82620d996c3",
+ "ops": [
+  {
+   "at": 3,
+   "del": 1,
+   "ins": [
+    "6000.6"
+   ]
+  },
+  {
+   "at": 5,
+   "del": 2,
+   "ins": [
+    "10f1"
+   ]
+  },
+  {
+   "at": 8,
+   "del": 0,
+   "ins": [
+    "m_EditorVersionWithRevision: 6000.6.10f1 (40e81493c67d)\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItemBuyButton.cs",
+ "base": "bbe8ab42cf327fa6ce931b7300ce6b7dddf76f03f95b6626c3d1b1b929c699b2",
+ "result": "5790da00d59b2394b3634cbddb023e07e797fd780961e145f3f6de059849e114",
+ "ops": [
+  {
+   "at": 809,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

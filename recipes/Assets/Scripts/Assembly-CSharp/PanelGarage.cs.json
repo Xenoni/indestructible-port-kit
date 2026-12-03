@@ -1,0 +1,26 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelGarage.cs",
+ "base": "a86555e87438502ac4b6c3a9e97042a234aad3d2ecab4cfd342595a7fb90b7b5",
+ "result": "0a8c8ce6b7f4a8f4e5c9d475eb716ec8210b597972d0d20886160a2e4253ec1f",
+ "ops": [
+  {
+   "at": 1337,
+   "del": 1,
+   "ins": [
+    "// Port: no \"rate us\" prompt "
+   ]
+  },
+  {
+   "at": 1340,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1344,
+   "del": 0,
+   "ins": [
+    " its review page was on glu.com, which no longer exists."
+   ]
+  }
+ ]
+}

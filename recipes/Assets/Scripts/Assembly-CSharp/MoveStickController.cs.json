@@ -1,0 +1,211 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/MoveStickController.cs",
+ "base": "0a924775b53f7f4ec3815241b2d3c8c26b96513aeb4ca220e32f2916129dc617",
+ "result": "13657e078f75d3f00f233fb70a02d214d5b4e91e332f5c560b35437a1d30e973",
+ "ops": [
+  {
+   "at": 220,
+   "del": 0,
+   "ins": [
+    "\n\t// Port: limits for the unstick maneuver. Its impulses (VelocityChange, every physics step) were held\n\t// back by PhysX 2's wheel grip; in PhysX 4 nothing stops them, so the vehicle came out spinning on\n\t// itself and slow, which started the maneuver again: a spinning loop. The yaw and pitch rates are now\n\t// capped, the leftover spin is damped when it ends, and it can't restart right away.",
+    [
+     54,
+     60
+    ],
+    "maneuversMaxYawRate",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     3942,
+     3954
+    ],
+    "maneuversMaxPitchRate",
+    [
+     87,
+     99
+    ],
+    "maneuversEndYawDamping",
+    [
+     "Assets/Scripts/Assembly-CSharp/VehiclePhysics.cs",
+     172,
+     182
+    ],
+    "float maneuversCooldown",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+     267,
+     277
+    ],
+    "float _maneuversCooldownLeft;\n"
+   ]
+  },
+  {
+   "at": 853,
+   "del": 0,
+   "ins": [
+    [
+     394,
+     398
+    ],
+    "_maneuversCooldownLeft",
+    [
+     "Assets/Scripts/Assembly-CSharp/Buff.cs",
+     1107,
+     1117
+    ],
+    "_maneuversCooldownLeft",
+    [
+     "Assets/Scripts/Assembly-CSharp/CooldownAbility.cs",
+     607,
+     617
+    ],
+    [
+     611,
+     618
+    ],
+    "\t\t\t",
+    [
+     1194,
+     1202
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1441,
+     1449
+    ]
+   ]
+  },
+  {
+   "at": 878,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 1484,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Only push while below the caps (local axes: x = pitch, y = yaw).",
+    [
+     868,
+     872
+    ],
+    "spin",
+    [
+     893,
+     898
+    ],
+    "InverseTransformDirection(_vehicleRigidbody",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     19006,
+     19012
+    ],
+    "float pitch = (spin.x *",
+    [
+     1328,
+     1333
+    ],
+    "maneuversFrontUpSpeed",
+    [
+     1528,
+     1532
+    ],
+    "maneuversMaxPitchRate) ? ",
+    [
+     1493,
+     1498
+    ],
+    " :",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     536,
+     543
+    ],
+    "yaw = (spin.y *",
+    [
+     1328,
+     1333
+    ],
+    "_maneuverRotateSpeed",
+    [
+     1528,
+     1532
+    ],
+    "maneuversMaxYawRate) ?",
+    [
+     1499,
+     1505
+    ],
+    " :",
+    [
+     614,
+     618
+    ]
+   ]
+  },
+  {
+   "at": 1493,
+   "del": 5,
+   "ins": [
+    "pitch"
+   ]
+  },
+  {
+   "at": 1500,
+   "del": 5,
+   "ins": [
+    "yaw"
+   ]
+  },
+  {
+   "at": 1602,
+   "del": 0,
+   "ins": [
+    [
+     394,
+     398
+    ],
+    "_vehicleRigidbody",
+    [
+     "Assets/Scripts/Assembly-CSharp/PlacerAbility.cs",
+     207,
+     220
+    ],
+    "spin",
+    [
+     893,
+     898
+    ],
+    "InverseTransformDirection(_vehicleRigidbody",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     19006,
+     19012
+    ],
+    "spin",
+    [
+     "Assets/Scripts/Assembly-CSharp/UITile.cs",
+     600,
+     606
+    ],
+    "maneuversEndYawDamping;",
+    [
+     1483,
+     1487
+    ],
+    "angularVelocity",
+    [
+     893,
+     898
+    ],
+    "TransformDirection(spin",
+    [
+     420,
+     427
+    ],
+    "_maneuversCooldownLeft = maneuversCooldown;\n"
+   ]
+  }
+ ]
+}

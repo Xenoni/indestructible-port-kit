@@ -1,0 +1,306 @@
+{
+ "path": "Assets/Resources/shaders/skinning/transparent/Skinning1_Transparent_Tex.shader",
+ "base": "6b015a1c9c4ccf0b211bfb740766137c08e361fb02017e506faea459be08fc83",
+ "result": "8d76f21d8762213166c372108919d4d6bbc7797e5755342577e5664fa8e4ed46",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Rewritten for Unity 6 (the original was exported as a dummy), based on Skinning1_Tex.\n"
+   ]
+  },
+  {
+   "at": 70,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 75,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 86,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 88,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 90,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 92,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 97,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 100,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 102,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTransparent.shader",
+     93,
+     121
+    ],
+    "Less",
+    [
+     "Assets/Resources/shaders/VertexAlpha.shader",
+     116,
+     129
+    ]
+   ]
+  },
+  {
+   "at": 108,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 110,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat4 _MainTex_ST;\nfloat4x4 _BoneToWorld0;\nfloat4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\n"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 1,
+   "ins": [
+    "float4 _Color;\n\n"
+   ]
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 132,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 135,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 138,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 141,
+   "del": 1,
+   "ins": [
+    "\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 145,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 148,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD0;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 150,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 152,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o",
+    [
+     55,
+     59
+    ],
+    "v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0"
+   ]
+  },
+  {
+   "at": 155,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld1,"
+   ]
+  },
+  {
+   "at": 157,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\to.pos = mul(UNITY_MATRIX_VP, mul(boneToWorldMatrices[int(v.uv1.x)], v.vertex));\n\to.xlv_TEXCOORD0 = TRANSFORM_TEX(v.uv0, _MainTex);\n\treturn"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 161,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 165,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 168,
+   "del": 1,
+   "ins": [
+    "col",
+    [
+     55,
+     59
+    ],
+    "float4)0;\n\tcol"
+   ]
+  },
+  {
+   "at": 177,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 179,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD0"
+   ]
+  },
+  {
+   "at": 181,
+   "del": 0,
+   "ins": [
+    " * _Color"
+   ]
+  },
+  {
+   "at": 183,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 188,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 195,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 198,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 201,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 204,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

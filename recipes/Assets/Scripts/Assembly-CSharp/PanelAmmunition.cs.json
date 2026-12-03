@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelAmmunition.cs",
+ "base": "b93668ccc36ede1fc0b3eff3a0ebc0ebda7d64fb119dcf192000ac4a319bed53",
+ "result": "24f399cbc77e33fc859dcd8b4913e200d8fef2f0d173e6fe84e667c80a98ca4c",
+ "ops": [
+  {
+   "at": 392,
+   "del": 48,
+   "ins": []
+  }
+ ]
+}

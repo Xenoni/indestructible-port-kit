@@ -1,0 +1,18 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UVScroller.cs",
+ "base": "2633f766831bc2ff6d07d780f8747eee3d56a8f2f301ff634713e5c6a4236c79",
+ "result": "15dc0064d76ca233fbaa592937bfbbde84e9266f843036ac0f4cf7c46664c192",
+ "ops": [
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

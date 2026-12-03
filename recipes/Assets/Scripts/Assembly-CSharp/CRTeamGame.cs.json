@@ -1,0 +1,49 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CRTeamGame.cs",
+ "base": "397e4e24938ebddfb3d6588036399da7fd3207504b0903db55d1f19a6453f608",
+ "result": "08bdef05cc1d24aa12f4ea43375b2f10c412c70b4f705c0ff3eb2bfcb028ba37",
+ "ops": [
+  {
+   "at": 1592,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1716,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 2761,
+   "del": 1,
+   "ins": [
+    "GetEntityId().ToString"
+   ]
+  },
+  {
+   "at": 2767,
+   "del": 0,
+   "ins": [
+    "\""
+   ]
+  },
+  {
+   "at": 2768,
+   "del": 0,
+   "ins": [
+    "\""
+   ]
+  },
+  {
+   "at": 2793,
+   "del": 1,
+   "ins": [
+    "GetEntityId"
+   ]
+  }
+ ]
+}

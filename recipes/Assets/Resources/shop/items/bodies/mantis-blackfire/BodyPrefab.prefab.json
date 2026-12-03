@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/mantis-blackfire/BodyPrefab.prefab",
+ "base": "add81a73653f606f3fa08a165b0f72857bd8808cb7b5289b7bf6a5b38114e0bf",
+ "result": "da872c7e12f6864e2de0ba7cf47ce40769343504ba4030fcb1ed310b3e10ef24",
+ "ops": [
+  {
+   "at": 53996,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

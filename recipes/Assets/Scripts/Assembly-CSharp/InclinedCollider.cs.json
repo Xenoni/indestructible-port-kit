@@ -1,0 +1,24 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/InclinedCollider.cs",
+ "base": "b0a4f9e211c996c37a96f755cb5470f321b9f4740ce4a3d932c491b31102f1cb",
+ "result": "a36e92219b205aec8196d295d7c34ee317c361480c6b7af0b691ab716056ee5e",
+ "ops": [
+  {
+   "at": 260,
+   "del": 0,
+   "ins": [
+    "\t\t// Modern Unity doesn't allow a concave MeshCollider as a trigger (Unity 3.5 did). The UI only uses it\n\t\t// for touch raycasts, which also hit regular colliders.",
+    [
+     259,
+     263
+    ],
+    "isTrigger",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1416,
+     1422
+    ]
+   ]
+  }
+ ]
+}

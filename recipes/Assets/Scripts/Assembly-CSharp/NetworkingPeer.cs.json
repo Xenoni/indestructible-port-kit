@@ -1,0 +1,217 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+ "base": "78f6ba7271846b365c5caf3ab0cbdfd9ad10f2fd4197ca5fab4085bd6b433164",
+ "result": "34ffd370829e4fe69d1b0d6aeab07db8c4b0d2dd74b869f7589a6a8d22e87612",
+ "ops": [
+  {
+   "at": 13638,
+   "del": 3,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 13642,
+   "del": 1,
+   "ins": [
+    "Already destroyed (null) objects are removed from the dictionary; otherwise the error below always fired.\n\t\tvar instances"
+   ]
+  },
+  {
+   "at": 13648,
+   "del": 16,
+   "ins": [
+    "List<KeyValuePair<int"
+   ]
+  },
+  {
+   "at": 13666,
+   "del": 1,
+   "ins": [
+    "GameObject>>(instantiatedObjects"
+   ]
+  },
+  {
+   "at": 13674,
+   "del": 1,
+   "ins": [
+    "var"
+   ]
+  },
+  {
+   "at": 13676,
+   "del": 1,
+   "ins": [
+    "instance"
+   ]
+  },
+  {
+   "at": 13680,
+   "del": 1,
+   "ins": [
+    "instances"
+   ]
+  },
+  {
+   "at": 13690,
+   "del": 3,
+   "ins": [
+    "instance.Value"
+   ]
+  },
+  {
+   "at": 13699,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 13704,
+   "del": 0,
+   "ins": [
+    "\t\t\t\t",
+    [
+     14190,
+     14194
+    ],
+    "instance",
+    [
+     17577,
+     17585
+    ],
+    [
+     6059,
+     6065
+    ]
+   ]
+  },
+  {
+   "at": 13707,
+   "del": 1,
+   "ins": [
+    "instance.Value"
+   ]
+  },
+  {
+   "at": 15855,
+   "del": 0,
+   "ins": [
+    "\t// Offline mode: destroying a view frees its ID so respawned objects don't collide.",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonPlayer.cs",
+     445,
+     451
+    ],
+    "OnPhotonViewDestroyed",
+    [
+     16055,
+     16068
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteBase.cs",
+     4844,
+     4851
+    ],
+    [
+     4684,
+     4693
+    ],
+    "PhotonViewID ",
+    [
+     13570,
+     13574
+    ],
+    "view.viewID",
+    [
+     3971,
+     3976
+    ],
+    "localID = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     5157,
+     5163
+    ],
+    [
+     15390,
+     15399
+    ],
+    "ReferenceEquals(GetPhotonView(",
+    [
+     15492,
+     15496
+    ],
+    [
+     18551,
+     18555
+    ],
+    " &&\n\t\t\t\tallocatedIDs.TryGetValue(localID",
+    [
+     15277,
+     15281
+    ],
+    "PhotonViewID allocatedID",
+    [
+     636,
+     640
+    ],
+    "\n\t\t\t\tReferenceEquals(allocatedID, viewID",
+    [
+     647,
+     654
+    ],
+    "allocatedIDs.Remove(localID",
+    [
+     1337,
+     1347
+    ],
+    "RemovePhotonView",
+    [
+     19106,
+     19110
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+     1021,
+     1029
+    ]
+   ]
+  },
+  {
+   "at": 18011,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 18956,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 19999,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 21258,
+   "del": 0,
+   "ins": [
+    [
+     1079,
+     1083
+    ],
+    "monob",
+    [
+     "Assets/Scripts/Assembly-CSharp/BuffSystem.cs",
+     843,
+     862
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/weapons/WeaponR.I.P.HmT3.prefab",
+ "base": "7624538775556c12733c72ab2f9da459618dc7527d3448cc06e54b30cba2a54e",
+ "result": "6dd13c950479dbe1e20de79d87466c87340b11615d409d7fe84363cd32379afb",
+ "ops": [
+  {
+   "at": 2447,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

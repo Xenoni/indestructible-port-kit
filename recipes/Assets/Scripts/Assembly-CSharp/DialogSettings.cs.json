@@ -1,0 +1,91 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogSettings.cs",
+ "base": "0fe85aa02e0b87cfaea8fa22e0a67e636ae9a66e3c6683ea082a2709b3948cfb",
+ "result": "f277e73bd7bb3bf37f57de80f75a653bb36e907f3e2696fc42399658b76afd9e",
+ "ops": [
+  {
+   "at": 37,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 281,
+   "del": 63,
+   "ins": []
+  },
+  {
+   "at": 428,
+   "del": 42,
+   "ins": []
+  },
+  {
+   "at": 506,
+   "del": 0,
+   "ins": [
+    [
+     151,
+     156
+    ],
+    "// Port addition: opens Settings > DISPLAY (frame rate limit, FPS counter). The DISPLAY dialog is\n\t// smaller, so this one hides until it closes instead of showing around its edges.",
+    [
+     46,
+     52
+    ],
+    "OnDisplayButtonTap",
+    [
+     161,
+     186
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ProfileButtonBadge.cs",
+     72,
+     84
+    ],
+    "Dialogs.DisplaySettings(delegate",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1458,
+     1466
+    ],
+    "this",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIMoveAndFireController.cs",
+     1258,
+     1268
+    ],
+    "_closed",
+    [
+     "Assets/Scripts/Assembly-CSharp/CampaignLinePanel.cs",
+     505,
+     515
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/Vehicle.cs",
+     3140,
+     3148
+    ],
+    "// Refreshes the ON/OFF buttons in case EZGUI reset them while hidden.",
+    [
+     "Assets/Scripts/Assembly-CSharp/MotionBlur.cs",
+     1444,
+     1451
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     2537,
+     2545
+    ]
+   ]
+  },
+  {
+   "at": 766,
+   "del": 9,
+   "ins": []
+  },
+  {
+   "at": 835,
+   "del": 17,
+   "ins": []
+  }
+ ]
+}

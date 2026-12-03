@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/ABTesting/Resolution.cs",
+ "base": "a00fbf18175139da1035f06a748f578dd57dec0ac3a0772b913fba43208a8997",
+ "result": "890e10fbfc09482380e8c9a93dadecdb9d4d23ddfb6ec422ae3d0c6d5c58c63b",
+ "ops": [
+  {
+   "at": 3399,
+   "del": 0,
+   "ins": [
+    "#if UNITY_IOS\n"
+   ]
+  },
+  {
+   "at": 3400,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 3409,
+   "del": 1,
+   "ins": [
+    "UnityEngine.iOS.Device"
+   ]
+  },
+  {
+   "at": 3424,
+   "del": 0,
+   "ins": [
+    "#endif\n"
+   ]
+  }
+ ]
+}

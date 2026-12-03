@@ -1,0 +1,270 @@
+{
+ "path": "Assets/Resources/shaders/skinning/Skinning1_Tex.shader",
+ "base": "39c91b175da844a36e6f9bec3e86111e2169e6f6ed3cb4adcc9235600005eabe",
+ "result": "785973c4e992fcfa0fde9c6966fc0758adaae12fd8ed3faaaddf01c7dad1c2df",
+ "ops": [
+  {
+   "at": 44,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Resources/shaders/silhouette/Silhouette-QueG110.shader",
+     64,
+     72
+    ]
+   ]
+  },
+  {
+   "at": 49,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 60,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     81,
+     89
+    ]
+   ]
+  },
+  {
+   "at": 62,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 64,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 71,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 74,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 76,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/general/TextureLightmap.shader",
+     79,
+     92
+    ],
+    [
+     "Assets/Resources/shaders/UnlitTextureDetail.shader",
+     109,
+     127
+    ],
+    "ZTest Less\n"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 84,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 86,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat4 _MainTex_ST;\nfloat4x4 _BoneToWorld0;\nfloat4x4 _BoneToWorld1;\nfloat4x4 _BoneToWorld2;\nfloat4x4 _BoneToWorld3;\nfloat4x4 _BoneToWorld4;\nfloat4x4 _BoneToWorld5;\nfloat4x4 _BoneToWorld6;\nfloat4x4 _BoneToWorld7;\nfloat4x4 _BoneToWorld8;\nfloat4x4 _BoneToWorld9;\nfloat4x4 _BoneToWorld10;\nfloat4x4 _BoneToWorld11;\nfloat4x4 _BoneToWorld12;\nfloat4x4 _BoneToWorld13;\nfloat4x4 _BoneToWorld14;\nfloat4x4 _BoneToWorld15;\n"
+   ]
+  },
+  {
+   "at": 101,
+   "del": 1,
+   "ins": [
+    "\n"
+   ]
+  },
+  {
+   "at": 104,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 106,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 109,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 112,
+   "del": 1,
+   "ins": [
+    "uv1 : TEXCOORD1"
+   ]
+  },
+  {
+   "at": 115,
+   "del": 1,
+   "ins": [
+    "\tfloat4 uv0 : TEXCOORD0;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat2 xlv_TEXCOORD0 : TEXCOORD0;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 126,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o = (v2f)0;\n\tfloat4x4 boneToWorldMatrices[16] = { _BoneToWorld0"
+   ]
+  },
+  {
+   "at": 129,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld1,"
+   ]
+  },
+  {
+   "at": 131,
+   "del": 1,
+   "ins": [
+    "_BoneToWorld2, _BoneToWorld3, _BoneToWorld4, _BoneToWorld5, _BoneToWorld6, _BoneToWorld7, _BoneToWorld8, _BoneToWorld9, _BoneToWorld10, _BoneToWorld11, _BoneToWorld12, _BoneToWorld13, _BoneToWorld14, _BoneToWorld15 };\n\to.pos = mul(UNITY_MATRIX_VP, mul(boneToWorldMatrices[int(v.uv1.x)], v.vertex));\n\to.xlv_TEXCOORD0 = TRANSFORM_TEX(v.uv0, _MainTex);\n\treturn"
+   ]
+  },
+  {
+   "at": 134,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 136,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 139,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 142,
+   "del": 1,
+   "ins": [
+    "col = (float4)0;\n\tcol"
+   ]
+  },
+  {
+   "at": 151,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 153,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD0"
+   ]
+  },
+  {
+   "at": 157,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 162,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 169,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 172,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 175,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/truck-military/BodyPrefab.prefab",
+ "base": "5cdfcfec80c7bcd1c2cfd1d2119c3e2b61d6eba3b002c7b546aee62f9dcb3358",
+ "result": "3df695ff8cd36795c31e0c4a64008e8cfb73bc596af5a0efa3eb99dc818e54ec",
+ "ops": [
+  {
+   "at": 4595,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

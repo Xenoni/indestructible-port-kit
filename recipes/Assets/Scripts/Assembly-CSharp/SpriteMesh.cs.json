@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SpriteMesh.cs",
+ "base": "f9867049f5cbb0fc9b1624bf9b68978f7d59874090d2e404d81ce7f179cb3212",
+ "result": "806a1f79a751f588f6075b30a00cde939df78de2b16e670d7c5361d40f5e9e7b",
+ "ops": [
+  {
+   "at": 1036,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  }
+ ]
+}

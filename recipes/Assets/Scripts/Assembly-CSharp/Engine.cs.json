@@ -1,0 +1,60 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Engine.cs",
+ "base": "1b2d41b462298cee30a66d8f2673934d2145301fa5ef11c6b972bd1addc302ea",
+ "result": "52aa387ce1e13cbf44cf0c75db8afa045b03bb0966624ccce118bc6c75fe953d",
+ "ops": [
+  {
+   "at": 985,
+   "del": 1,
+   "ins": [
+    "LegacyAudio"
+   ]
+  },
+  {
+   "at": 1128,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: another player's vehicle has no throttle here; its torque comes over the network (Chassis) and\n\t\t// must stay as received. Recomputed from a zero throttle it dropped to 0 at every physics step, so the\n\t\t// wheels were driven on some steps and not on others and remote copies pitched and bounced (badly so\n\t\t// for strong engines such as the Thermodon's).",
+    [
+     "Assets/Scripts/Assembly-CSharp/MantisPassiveAbility.cs",
+     104,
+     111
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIMoveAndFireController.cs",
+     1259,
+     1268
+    ],
+    "_vehiclePhysics",
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     278,
+     286
+    ],
+    "UpdateSoundPitch",
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     902,
+     913
+    ]
+   ]
+  },
+  {
+   "at": 1287,
+   "del": 0,
+   "ins": [
+    "\t\tUpdateSoundPitch",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     6789,
+     6802
+    ],
+    "UpdateSoundPitch",
+    [
+     418,
+     424
+    ]
+   ]
+  }
+ ]
+}

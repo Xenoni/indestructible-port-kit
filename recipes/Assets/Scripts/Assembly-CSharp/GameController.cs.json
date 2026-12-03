@@ -1,0 +1,148 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/GameController.cs",
+ "base": "ee450d8536b41b814839b6c517e7776e47e61c52644fe0e842dd6b1f902778dd",
+ "result": "afba5e01f082ca99d100194316b43fca05f4cb92c8bacd7053e055252c6d0f53",
+ "ops": [
+  {
+   "at": 337,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 342,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 548,
+   "del": 5,
+   "ins": [
+    "//"
+   ]
+  },
+  {
+   "at": 555,
+   "del": 0,
+   "ins": [
+    " in menus, the FPS LIMIT setting in matches (Compat/FrameRateControl.cs).\n\t\tFrameRateControl.ApplyForCurrentScene()"
+   ]
+  },
+  {
+   "at": 570,
+   "del": 0,
+   "ins": [
+    "\t\t// Port: Glu's service keys blanked (the SDKs are stubbed out and the services are gone).\n"
+   ]
+  },
+  {
+   "at": 576,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 587,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 598,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 603,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 615,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 621,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 632,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 646,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 699,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 705,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1173,
+   "del": 0,
+   "ins": [
+    "bool paused"
+   ]
+  },
+  {
+   "at": 1178,
+   "del": 0,
+   "ins": [
+    [
+     208,
+     212
+    ],
+    "paused",
+    [
+     1468,
+     1472
+    ],
+    [
+     1191,
+     1198
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5258,
+     5264
+    ]
+   ]
+  },
+  {
+   "at": 1183,
+   "del": 2,
+   "ins": [
+    "paused"
+   ]
+  },
+  {
+   "at": 1543,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Port: iOS can kill a backgrounded app without warning, so save on the way out.",
+    [
+     "Assets/Scripts/Assembly-CSharp/Dialogs.cs",
+     2746,
+     2756
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SelectMatchmakingPanel.cs",
+     449,
+     460
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ProfilePlayerInformation.cs",
+     355,
+     368
+    ]
+   ]
+  }
+ ]
+}

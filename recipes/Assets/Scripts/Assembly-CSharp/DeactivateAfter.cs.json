@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DeactivateAfter.cs",
+ "base": "3ef4f165c7e7133d5095044af0d511f201e5fd8c244d67f31c6a332da5eeea6a",
+ "result": "04617f391ab14c14db91488cfcd57e8cb83cae3ba3182b789b1f45db0eb10aea",
+ "ops": [
+  {
+   "at": 107,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

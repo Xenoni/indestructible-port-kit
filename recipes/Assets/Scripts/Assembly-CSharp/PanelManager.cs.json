@@ -1,0 +1,28 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/PanelManager.cs",
+ "base": "cc74644e41644676e805cb690f20a5fc8633b88289639a8ede6daa1cb0908390",
+ "result": "e6fe3e73dfac9cf96d542e43734ecf45b947ae00c3098ddfacb33ffa00ab659e",
+ "ops": [
+  {
+   "at": 325,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 355,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 435,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

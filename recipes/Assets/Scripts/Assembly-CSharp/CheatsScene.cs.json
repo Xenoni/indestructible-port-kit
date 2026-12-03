@@ -1,0 +1,42 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+ "base": "251133f19f93b3db5b3450ba5d45082ec0c2bab2503bcf73e66c9c2bd9cccde6",
+ "result": "e3ea15feff3171d3bbdc84217ff5ea2d3ca63efab8d39be8515d5653411db64c",
+ "ops": [
+  {
+   "at": 116,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 122,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 213,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1940,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 1942,
+   "del": 1,
+   "ins": [
+    "Load"
+   ]
+  }
+ ]
+}

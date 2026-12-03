@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DmgReduceOnRespawnBuff.cs",
+ "base": "cd4c31f6f562cac5794d1be48b74430d4524c8561a82a83a7377e12f3f6c4be4",
+ "result": "ec7443f1dd67a2073c762dbfa1c7a0b5b39b624cbe809ef61330ce7fd08a71bc",
+ "ops": [
+  {
+   "at": 279,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 367,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 634,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 685,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

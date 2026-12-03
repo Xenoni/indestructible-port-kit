@@ -1,0 +1,56 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ParticleCannon.cs",
+ "base": "325e7df1a61210fecb56533c1b6223ae9d52cc199bda4362cc4a320a3939445c",
+ "result": "98454555b199e8aa7a55fdee4489d478729454d3b93929e0952408f4af390305",
+ "ops": [
+  {
+   "at": 332,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 341,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 372,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 381,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 675,
+   "del": 1,
+   "ins": [
+    "remainingLifetime"
+   ]
+  },
+  {
+   "at": 862,
+   "del": 1,
+   "ins": [
+    "remainingLifetime"
+   ]
+  },
+  {
+   "at": 1280,
+   "del": 1,
+   "ins": [
+    "remainingLifetime"
+   ]
+  }
+ ]
+}

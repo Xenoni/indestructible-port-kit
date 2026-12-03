@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/MainWeapon.cs",
+ "base": "d337d48d08a6e7e501bf1350c607a7f64e390adfd5fbe7ebc874152ee82b8341",
+ "result": "28ea0fa8f0009ccd5cdb23d63264882563aad15ff0e3c6c6b270066b98f41277",
+ "ops": [
+  {
+   "at": 3343,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

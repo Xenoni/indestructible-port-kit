@@ -1,0 +1,579 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/StickScript.cs",
+ "base": "26dfa6d96c62b858cf049ad1e5efd3b94464c3c3ae01533642917377d1d2ed38",
+ "result": "65ad21f5bc952c94944d9d53d8a0d35a0a0b239f184d49deaa08b174fb5ffa87",
+ "ops": [
+  {
+   "at": 60,
+   "del": 7,
+   "ins": [
+    "m_pointerVector"
+   ]
+  },
+  {
+   "at": 88,
+   "del": 1,
+   "ins": [
+    "Vector2"
+   ]
+  },
+  {
+   "at": 90,
+   "del": 1,
+   "ins": [
+    "m_horizProjectionVector"
+   ]
+  },
+  {
+   "at": 179,
+   "del": 0,
+   "ins": [
+    [
+     179,
+     184
+    ],
+    "horizProjectionVector",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4423
+    ],
+    "m_horizProjectionVector",
+    [
+     674,
+     683
+    ]
+   ]
+  },
+  {
+   "at": 274,
+   "del": 1,
+   "ins": [
+    "m_pointerVector"
+   ]
+  },
+  {
+   "at": 292,
+   "del": 1,
+   "ins": [
+    "m_pointerVector"
+   ]
+  },
+  {
+   "at": 468,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 486,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 517,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 580,
+   "del": 1,
+   "ins": [
+    "m_pointerVector"
+   ]
+  },
+  {
+   "at": 604,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 615,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 620,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 650,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 774,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 785,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 790,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 827,
+   "del": 0,
+   "ins": [
+    [
+     55,
+     60
+    ],
+    "GetKeyboardDirection",
+    [
+     "Assets/Scripts/Assembly-CSharp/DialogIAPRestore.cs",
+     56,
+     66
+    ],
+    "m_keyboardType",
+    [
+     337,
+     345
+    ],
+    "KeyboardType.WASD",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimator.cs",
+     733,
+     740
+    ],
+    "Vector2(ReadKeys",
+    [
+     873,
+     877
+    ],
+    ", ",
+    [
+     917,
+     921
+    ],
+    ", ReadKeys",
+    [
+     994,
+     998
+    ],
+    ", ",
+    [
+     956,
+     961
+    ],
+    [
+     496,
+     501
+    ],
+    "KeyboardType.Arrows",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimator.cs",
+     733,
+     740
+    ],
+    "Vector2(ReadKeys",
+    [
+     1059,
+     1063
+    ],
+    ", ",
+    [
+     1103,
+     1107
+    ],
+    ", ReadKeys",
+    [
+     1180,
+     1184
+    ],
+    ", ",
+    [
+     1142,
+     1147
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimation.cs",
+     8650,
+     8659
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteBase.cs",
+     608,
+     616
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/VehiclesManager.cs",
+     1302,
+     1313
+    ],
+    "ReadKeys(KeyCode negative, KeyCode positive",
+    [
+     "Assets/Scripts/Assembly-CSharp/CInAppPurchaseCocoa.cs",
+     636,
+     645
+    ],
+    [
+     870,
+     874
+    ],
+    "positive",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     10671,
+     10679
+    ],
+    "0f) -",
+    [
+     868,
+     874
+    ],
+    "negative",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     10671,
+     10679
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteBase.cs",
+     2895,
+     2903
+    ]
+   ]
+  },
+  {
+   "at": 840,
+   "del": 1,
+   "ins": [
+    "Vector2"
+   ]
+  },
+  {
+   "at": 842,
+   "del": 1,
+   "ins": [
+    "nextVector"
+   ]
+  },
+  {
+   "at": 846,
+   "del": 1,
+   "ins": [
+    "m_moveRadius > 0f\n\t\t\t? Vector2.ClampMagnitude(m_pointerVector",
+    [
+     1368,
+     1372
+    ],
+    " + GetKeyboardDirection(), 1f)\n\t\t\t:",
+    [
+     63,
+     67
+    ]
+   ]
+  },
+  {
+   "at": 853,
+   "del": 1,
+   "ins": [
+    "nextVector"
+   ]
+  },
+  {
+   "at": 858,
+   "del": 3,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 863,
+   "del": 426,
+   "ins": []
+  },
+  {
+   "at": 1300,
+   "del": 34,
+   "ins": []
+  },
+  {
+   "at": 1338,
+   "del": 1,
+   "ins": [
+    "nextVector"
+   ]
+  },
+  {
+   "at": 1341,
+   "del": 76,
+   "ins": []
+  },
+  {
+   "at": 1434,
+   "del": 3,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1441,
+   "del": 6,
+   "ins": [
+    "Vector2"
+   ]
+  },
+  {
+   "at": 1448,
+   "del": 6,
+   "ins": [
+    "zero"
+   ]
+  },
+  {
+   "at": 1461,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1472,
+   "del": 4,
+   "ins": [
+    "SetActive("
+   ]
+  },
+  {
+   "at": 1477,
+   "del": 0,
+   "ins": [
+    ")"
+   ]
+  },
+  {
+   "at": 1496,
+   "del": 1,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1541,
+   "del": 1,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1546,
+   "del": 1,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1612,
+   "del": 1,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1632,
+   "del": 1,
+   "ins": [
+    "m_currentVector"
+   ]
+  },
+  {
+   "at": 1664,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraSettings.cs",
+     43,
+     56
+    ],
+    [
+     375,
+     381
+    ],
+    "Screen.",
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+     3948,
+     3955
+    ],
+    "\t\t",
+    [
+     391,
+     397
+    ],
+    "Screen.",
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+     4058,
+     4065
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ChargeItem.cs",
+     379,
+     386
+    ],
+    "main.ScreenPointToRay",
+    [
+     "Assets/Scripts/Assembly-CSharp/InclinedProgressBar.cs",
+     278,
+     284
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     13082,
+     13089
+    ],
+    [
+     891,
+     895
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1131,
+     1148
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteRoot.cs",
+     3729,
+     3741
+    ],
+    "\t\t",
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     7155,
+     7161
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1154,
+     1170
+    ],
+    "num2",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     11131,
+     11140
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1173,
+     1189
+    ],
+    "num2",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1034,
+     1044
+    ],
+    [
+     1375,
+     1379
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/DC_ScoreWinningPoint.cs",
+     516,
+     522
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     8649,
+     8656
+    ],
+    [
+     1391,
+     1395
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/DC_ScoreWinningPoint.cs",
+     516,
+     522
+    ],
+    "ray = main.ScreenPointToRay",
+    [
+     "Assets/Scripts/Assembly-CSharp/InclinedProgressBar.cs",
+     278,
+     284
+    ],
+    "num2",
+    [
+     "Assets/Scripts/Assembly-CSharp/LoadingGameScreen.cs",
+     565,
+     573
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1131,
+     1148
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     7155,
+     7161
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1154,
+     1170
+    ],
+    "num2",
+    [
+     "Assets/Scripts/Assembly-CSharp/HitParticleEffect.cs",
+     843,
+     849
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     11131,
+     11140
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShadowController.cs",
+     1173,
+     1189
+    ],
+    "num2",
+    [
+     "Assets/Scripts/Assembly-CSharp/HitParticleEffect.cs",
+     868,
+     874
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraController.cs",
+     377,
+     388
+    ],
+    "m_horizProjectionVector",
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraController.cs",
+     391,
+     398
+    ],
+    "m_currentVector",
+    [
+     1307,
+     1311
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UISounds.cs",
+ "base": "360eabceba1594fdd87dcb33b67f9adcef444d69369bdae63e11392b614a6ee9",
+ "result": "8e7ed94f332da35024247dd854e1b20a1721e8108ec4ec2e7b6ad548c4d02c1f",
+ "ops": [
+  {
+   "at": 519,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BaseAbilityPlacing.cs",
+     202,
+     208
+    ]
+   ]
+  },
+  {
+   "at": 677,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BaseAbilityPlacing.cs",
+     202,
+     208
+    ]
+   ]
+  }
+ ]
+}

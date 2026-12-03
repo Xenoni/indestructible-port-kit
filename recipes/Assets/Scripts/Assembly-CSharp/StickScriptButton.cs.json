@@ -1,0 +1,35 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/StickScriptButton.cs",
+ "base": "7c0385b0dff19505226651c7d069ef1c71d9888b93471b0d1403497e30080eca",
+ "result": "aab944b72ea554c47cd667c05736d7568063c1de9400362658a263b2c029c43e",
+ "ops": [
+  {
+   "at": 409,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 558,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 699,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 843,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

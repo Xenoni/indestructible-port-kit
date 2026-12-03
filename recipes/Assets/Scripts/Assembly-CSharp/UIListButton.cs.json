@@ -1,0 +1,18 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIListButton.cs",
+ "base": "a2a972a6c77be34313c66c718c73cc682f449f5b4cbaf03118d061d6d2023db8",
+ "result": "e7657e1757dc1b6cc5a1748684b5ae88a927ef629f45e2d8833de67f6dbdb919",
+ "ops": [
+  {
+   "at": 628,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+ "base": "1715e7620f238da2f6b1b8bce326dba18024c71bb2ecba78dd186ce8d1d187c4",
+ "result": "f1e6e6201c8f358fe1d3bdcbb5d7eb04e7883bf26ef632569a1c9e7717b3b60a",
+ "ops": [
+  {
+   "at": 1294,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2516,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2787,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3087,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3189,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3437,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3752,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

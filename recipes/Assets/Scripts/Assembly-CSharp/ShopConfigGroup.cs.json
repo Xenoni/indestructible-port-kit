@@ -1,0 +1,304 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopConfigGroup.cs",
+ "base": "b4704c75f9299ba2934eb184c2d5e7a6d493136825aa8973e854afa3b94106b7",
+ "result": "9027427859c2063f663a83a2ec6597921520ac69cce08c4921031c11bb4ebdad",
+ "ops": [
+  {
+   "at": 91,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 109,
+   "del": 0,
+   "ins": [
+    [
+     89,
+     102
+    ],
+    "string order_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     465,
+     471
+    ],
+    " { return order.HasValue ?",
+    [
+     15,
+     20
+    ],
+    "XmlConvert.ToString(order.Value",
+    [
+     550,
+     556
+    ],
+    " }\n\t\t\tset { ",
+    [
+     278,
+     282
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (double?)",
+    [
+     1398,
+     1402
+    ],
+    "(double?)",
+    [
+     16,
+     20
+    ],
+    "XmlConvert.ToDouble(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/PushNotifications/PushNotifications.cs",
+     209,
+     218
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/AssetBundles/Index.cs",
+     802,
+     809
+    ],
+    [
+     122,
+     129
+    ]
+   ]
+  },
+  {
+   "at": 122,
+   "del": 0,
+   "ins": [
+    "string visible_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     465,
+     471
+    ],
+    " { return visible.HasValue ?",
+    [
+     15,
+     20
+    ],
+    "XmlConvert.ToString(visible.Value",
+    [
+     550,
+     556
+    ],
+    " }\n\t\t\tset { ",
+    [
+     305,
+     309
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 124,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 125,
+   "del": 1,
+   "ins": [
+    ": (bool?)",
+    [
+     16,
+     20
+    ],
+    "XmlConvert.ToBoolean(value)"
+   ]
+  },
+  {
+   "at": 127,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 128,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 438,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 461,
+   "del": 1,
+   "ins": [
+    "visible"
+   ]
+  },
+  {
+   "at": 466,
+   "del": 0,
+   "ins": [
+    [
+     389,
+     394
+    ],
+    "visible_Xml",
+    [
+     505,
+     511
+    ],
+    " { return visible.HasValue ?",
+    [
+     15,
+     20
+    ],
+    "XmlConvert.ToString(visible.Value",
+    [
+     550,
+     556
+    ],
+    " ",
+    [
+     558,
+     562
+    ],
+    " { ",
+    [
+     305,
+     309
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (bool?)",
+    [
+     1398,
+     1402
+    ],
+    "(bool?)",
+    [
+     16,
+     20
+    ],
+    "XmlConvert.ToBoolean(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 478,
+   "del": 1,
+   "ins": [
+    "XmlAttribute"
+   ]
+  },
+  {
+   "at": 481,
+   "del": 1,
+   "ins": [
+    "order"
+   ]
+  },
+  {
+   "at": 487,
+   "del": 0,
+   "ins": [
+    [
+     62,
+     66
+    ],
+    "order_Xml",
+    [
+     505,
+     511
+    ],
+    " { return order.HasValue ?",
+    [
+     15,
+     20
+    ],
+    "XmlConvert.ToString(order.Value",
+    [
+     550,
+     556
+    ],
+    " ",
+    [
+     558,
+     562
+    ],
+    " { ",
+    [
+     278,
+     282
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (double?)",
+    [
+     1398,
+     1402
+    ],
+    "(double?)",
+    [
+     16,
+     20
+    ],
+    "XmlConvert.ToDouble(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    "\n\t"
+   ]
+  },
+  {
+   "at": 488,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 581,
+   "del": 0,
+   "ins": [
+    [
+     476,
+     496
+    ]
+   ]
+  }
+ ]
+}

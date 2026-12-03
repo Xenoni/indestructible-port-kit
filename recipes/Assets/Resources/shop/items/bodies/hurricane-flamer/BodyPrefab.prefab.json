@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/hurricane-flamer/BodyPrefab.prefab",
+ "base": "b23c4b10a8adaa6686483350bf961af237cef5a979bee81221f27bc24b06433f",
+ "result": "a4f4719425173f56a784e8c88e4b7b9901f661335dd2569db678ef34859cabc9",
+ "ops": [
+  {
+   "at": 53856,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

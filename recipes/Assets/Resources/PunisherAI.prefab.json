@@ -1,0 +1,184 @@
+{
+ "path": "Assets/Resources/PunisherAI.prefab",
+ "base": "98d4bf31c580af602698a3ea0da6006ccdd1063a28697812cce81ce297b91e6e",
+ "result": "01c73a60d0a4c02ccd8f34113939d1e68a11e29585892beee62cf1d2168d0845",
+ "ops": [
+  {
+   "at": 2933,
+   "del": 1,
+   "ins": [
+    "0.1"
+   ]
+  },
+  {
+   "at": 3807,
+   "del": 1,
+   "ins": [
+    "600"
+   ]
+  },
+  {
+   "at": 5866,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 7788,
+   "del": 1,
+   "ins": [
+    "88432"
+   ]
+  },
+  {
+   "at": 7794,
+   "del": 1,
+   "ins": [
+    "7917"
+   ]
+  },
+  {
+   "at": 7800,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 7806,
+   "del": 1,
+   "ins": [
+    "44"
+   ]
+  },
+  {
+   "at": 7808,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.4\n  m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 7813,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue",
+    [
+     11175,
+     11179
+    ],
+    "    m_Stiffness"
+   ]
+  },
+  {
+   "at": 7818,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 7847,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3869,
+     3873
+    ],
+    "    m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     11175,
+     11179
+    ],
+    "    m_AsymptoteValue",
+    [
+     4955,
+     4960
+    ],
+    "m_Stiffness"
+   ]
+  },
+  {
+   "at": 7852,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8129,
+   "del": 1,
+   "ins": [
+    "88432"
+   ]
+  },
+  {
+   "at": 8135,
+   "del": 1,
+   "ins": [
+    "7917"
+   ]
+  },
+  {
+   "at": 8141,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 8147,
+   "del": 1,
+   "ins": [
+    "44"
+   ]
+  },
+  {
+   "at": 8149,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance: 0.4\n  m_WheelDampingRate",
+    [
+     377,
+     381
+    ]
+   ]
+  },
+  {
+   "at": 8154,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip: 0.4\n    m_ExtremumValue: 1.2\n    m_AsymptoteSlip: 0.8\n    m_AsymptoteValue: 0.709\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8159,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 8188,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     3869,
+     3873
+    ],
+    "    m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     11175,
+     11179
+    ],
+    "    m_AsymptoteValue: 0.825\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 8193,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

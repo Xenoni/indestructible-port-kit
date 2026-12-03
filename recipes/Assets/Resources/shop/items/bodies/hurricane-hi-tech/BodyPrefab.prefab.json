@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/hurricane-hi-tech/BodyPrefab.prefab",
+ "base": "94cc13c0a042df55fa8d97ebf83777024cd95df09c1e7063c04d9c580601c217",
+ "result": "0559cacacb8287c1906e02da02a22d4f19fb6af2b7329d52db50337b3c595896",
+ "ops": [
+  {
+   "at": 2475,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

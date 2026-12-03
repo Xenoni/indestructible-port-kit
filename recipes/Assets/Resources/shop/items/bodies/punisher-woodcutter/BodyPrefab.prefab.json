@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/punisher-woodcutter/BodyPrefab.prefab",
+ "base": "66397a2571f0c289a93a581abe92ff08c8d1653b165e84e98843d30a2586225b",
+ "result": "dd51dc4ec9699dcd29f5a0a81a8f2b8becbb0157ac6c52d09baec7f60d27cb95",
+ "ops": [
+  {
+   "at": 1635,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

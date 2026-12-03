@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/punisher-fbi/BodyPrefab.prefab",
+ "base": "a7c6df43f4952913800cd6175bf2906982db838608653b75438ad5d489301218",
+ "result": "64627e243c8005d15557e8f2310b8bc66e1df21e1961ac42673a2ad3df28ca2c",
+ "ops": [
+  {
+   "at": 1428,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,776 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/GameCenter.cs",
+ "base": "cdc34a4bda81170f69beeb561e384701c86f91d8d25769b45a0492afea222852",
+ "result": "5aebcf78ee204d10fde04ceaab69e81f7a25d54ddbfddc3ea07c8eaf493d2b52",
+ "ops": [
+  {
+   "at": 4401,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4404,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4408,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4415,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4422,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4424,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4426,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4429,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4433,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4440,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4447,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1436,
+     1443
+    ],
+    "default(bool)"
+   ]
+  },
+  {
+   "at": 4449,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  },
+  {
+   "at": 4451,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4454,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4458,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4465,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4472,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4474,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4476,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4479,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4484,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4486,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4488,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4492,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4498,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4519,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4521,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4523,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4526,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4531,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4533,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4535,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4539,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4545,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4566,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4568,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4570,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4573,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4578,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4580,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4582,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4586,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4592,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4613,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4615,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4617,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4620,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4625,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4627,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4629,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4633,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4639,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4662,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4664,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4666,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4669,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4673,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4680,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4687,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4689,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4691,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4694,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4699,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4701,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4703,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4707,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4713,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4734,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4736,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4738,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4741,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4745,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4751,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4762,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4764,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4766,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4769,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4773,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4779,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4805,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4807,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4809,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4812,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4816,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4823,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4830,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4832,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4834,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4837,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 4842,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 4844,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 4846,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 4850,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4856,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4872,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4874,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4876,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4879,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4883,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4890,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4897,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4899,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4901,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4904,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4908,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4915,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4922,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4924,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 4926,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 4929,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 4933,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4939,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 4960,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 4962,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  }
+ ]
+}

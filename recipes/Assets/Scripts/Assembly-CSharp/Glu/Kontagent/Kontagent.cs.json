@@ -1,0 +1,169 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/Kontagent/Kontagent.cs",
+ "base": "b21bca02a0ed0f296e495c64a6bc816742b027a85abfebd345c198a798ee78bf",
+ "result": "911dea4d9c7a3d694fe18bc2ee149e4d03abbc3b40717426de965c5f17123d66",
+ "ops": [
+  {
+   "at": 161,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 164,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 168,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 174,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 205,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 207,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 209,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 212,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 216,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 222,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 263,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 265,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 267,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 270,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 274,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 280,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 291,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 293,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 295,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 298,
+   "del": 3,
+   "ins": [
+    "SDK not available in Unity 6"
+   ]
+  },
+  {
+   "at": 302,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 309,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 316,
+   "del": 0,
+   "ins": [
+    [
+     329,
+     336
+    ],
+    "default(IntPtr)"
+   ]
+  },
+  {
+   "at": 318,
+   "del": 0,
+   "ins": [
+    "\t\t}\n"
+   ]
+  }
+ ]
+}

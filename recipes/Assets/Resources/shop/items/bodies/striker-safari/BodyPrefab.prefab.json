@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/striker-safari/BodyPrefab.prefab",
+ "base": "803b5e96483641a380705a9f8ac0640f0f61849347cb3acbfa04fbc7d5cb7094",
+ "result": "f425fe9eb0a3fe753705d599dfe3d9ab433bb399b6e5daed066f6c5ff3492213",
+ "ops": [
+  {
+   "at": 1727,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

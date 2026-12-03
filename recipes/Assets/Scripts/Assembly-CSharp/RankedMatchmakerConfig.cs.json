@@ -1,0 +1,27 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/RankedMatchmakerConfig.cs",
+ "base": "8dfb5e272e11fcf7110545173295fd35b44dd1c2d5931bd611c2cfc4785b89b0",
+ "result": "78e31178f66b276ff4b031ea25d1fc032f96f1fea77ed6b8a004deacd3357dc0",
+ "ops": [
+  {
+   "at": 120,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 204,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 288,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 372,
+   "del": 2,
+   "ins": []
+  }
+ ]
+}

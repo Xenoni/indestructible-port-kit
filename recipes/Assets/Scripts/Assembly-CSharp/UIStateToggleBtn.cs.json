@@ -1,0 +1,36 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIStateToggleBtn.cs",
+ "base": "999583df8b1deb8f3c74468e6485b75f5ae84ad2f377d198b1348bfb9b854ad5",
+ "result": "a0b7654f4b6c0d90af49d440e90842b0e6a9d3576ca5959dfe64a40a48f74c7f",
+ "ops": [
+  {
+   "at": 1473,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 2166,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AbilityActiveButton.cs",
+     339,
+     345
+    ]
+   ]
+  },
+  {
+   "at": 2626,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

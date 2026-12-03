@@ -1,0 +1,39 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SpriteText.cs",
+ "base": "9420edb7d8f0861308a73356c60d2ec8d7a756d20cd7357406f8023f8f1434e6",
+ "result": "108524add47bec409aa900a2da8e8f5fc69852c71eac7bf493b54e99b1bef69b",
+ "ops": [
+  {
+   "at": 2876,
+   "del": 3,
+   "ins": [
+    "LegacyUtil"
+   ]
+  },
+  {
+   "at": 2974,
+   "del": 1,
+   "ins": [
+    "main"
+   ]
+  },
+  {
+   "at": 13289,
+   "del": 3,
+   "ins": [
+    "LegacyUtil"
+   ]
+  },
+  {
+   "at": 14217,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/CheatsScene.cs",
+     774,
+     780
+    ]
+   ]
+  }
+ ]
+}

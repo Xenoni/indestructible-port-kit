@@ -1,0 +1,29 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+ "base": "a16e49eb396ab02542d7950df303fcb0f4504bf58ae58fcae85aa73cb5fc805a",
+ "result": "30bad460ebed1b691008acce0ced62e000c6dc7ededf80ae78ee0f2cae67c4c4",
+ "ops": [
+  {
+   "at": 248,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 256,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 351,
+   "del": 0,
+   "ins": [
+    [
+     246,
+     266
+    ]
+   ]
+  }
+ ]
+}

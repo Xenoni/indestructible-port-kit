@@ -1,0 +1,439 @@
+{
+ "path": "Assets/Resources/localization/ru.txt",
+ "base": "6eee3cee94137f704f47f4516fa51a5d4bb6586be936fe21a6ca7222dfc87997",
+ "result": "4e931305160aeea244a5acd246aaea69e3ef163e29d8aef2ec0a733928bdfb0a",
+ "ops": [
+  {
+   "at": 75533,
+   "del": 0,
+   "ins": [
+    "# Port addition",
+    [
+     13046,
+     13069
+    ],
+    [
+     156,
+     160
+    ],
+    "IDS_SETTINGS_DIALOG_DISPLAY",
+    [
+     3,
+     8
+    ],
+    "DISPLAY",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     13046,
+     13069
+    ],
+    [
+     156,
+     160
+    ],
+    "IDS_DISPLAY_DIALOG_FPS_LIMIT",
+    [
+     3,
+     8
+    ],
+    "FPS LIMIT",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     13046,
+     13069
+    ],
+    [
+     156,
+     160
+    ],
+    "IDS_DISPLAY_DIALOG_SHOW_FPS",
+    [
+     3,
+     8
+    ],
+    "SHOW FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition. Test button: max money and level",
+    [
+     156,
+     160
+    ],
+    "IDS_PROFILE_MAX_STATS",
+    [
+     3,
+     8
+    ],
+    "MAX STATS",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_CHOICE_TEXT",
+    [
+     3,
+     8
+    ],
+    "Play with other devices on the same",
+    [
+     9912,
+     9916
+    ],
+    " network. One player hosts the match and the others join with the host's IP",
+    [
+     232,
+     238
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_CHOICE_HOST",
+    [
+     3,
+     8
+    ],
+    "HOST",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_CHOICE_JOIN",
+    [
+     3,
+     8
+    ],
+    "JOIN",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_HOST_TITLE",
+    [
+     3,
+     8
+    ],
+    "LOCAL MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_HOST_TEXT",
+    [
+     3,
+     8
+    ],
+    "Ask the other players to join with this IP:\\n",
+    [
+     7773,
+     7778
+    ],
+    "\\nPlayers",
+    [
+     14725,
+     14730
+    ],
+    "/{2",
+    [
+     11874,
+     11880
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_HOST_NO_NETWORK",
+    [
+     3,
+     8
+    ],
+    "You don't seem to be on a",
+    [
+     9912,
+     9916
+    ],
+    " network, so no one else can join.\\n\\nPlayers",
+    [
+     14725,
+     14730
+    ],
+    "/{2",
+    [
+     11874,
+     11880
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_HOST_START",
+    [
+     3,
+     8
+    ],
+    "START",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_CANCEL",
+    [
+     3,
+     8
+    ],
+    "CANCEL",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_TITLE",
+    [
+     3,
+     8
+    ],
+    "JOIN MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_TEXT",
+    [
+     3,
+     8
+    ],
+    "Type the IP shown on the host's screen. Both devices must be on the same",
+    [
+     9912,
+     9916
+    ],
+    " network.\\n\\n",
+    [
+     12638,
+     12646
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_EDIT",
+    [
+     3,
+     8
+    ],
+    "EDIT IP",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_CONNECT",
+    [
+     3,
+     8
+    ],
+    "CONNECT",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_CONNECTING",
+    [
+     3,
+     8
+    ],
+    "Connecting to",
+    [
+     367,
+     372
+    ],
+    [
+     231,
+     238
+    ],
+    "Port addition: local",
+    [
+     9912,
+     9916
+    ],
+    " multiplayer",
+    [
+     156,
+     160
+    ],
+    "IDS_LAN_JOIN_WAITING",
+    [
+     3,
+     8
+    ],
+    "Connected to",
+    [
+     367,
+     372
+    ],
+    "\\n\\nWaiting for the host to start the match",
+    [
+     13003,
+     13012
+    ],
+    "IDS_LAN_JOIN_FAILED",
+    [
+     3,
+     8
+    ],
+    "Could not connect to",
+    [
+     367,
+     372
+    ],
+    "\\n\\nCheck that the host is still waiting and that both devices are on the same",
+    [
+     9912,
+     9916
+    ],
+    " network, behind the same router. If one of them is behind a second router (or a range extender in router mode), host the match on that one",
+    [
+     13005,
+     13012
+    ],
+    "IDS_LAN_WEB_UNAVAILABLE",
+    [
+     3,
+     8
+    ],
+    "Local multiplayer is not available",
+    [
+     8250,
+     8255
+    ],
+    "browser version: a browser can't connect directly to other devices on the network.\\n\\nTo play together, use the app on iPhone, Android or a computer",
+    [
+     232,
+     236
+    ]
+   ]
+  }
+ ]
+}

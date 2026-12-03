@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/AIDMManager.cs",
+ "base": "99cba5e81c12d7dd9082f8038bc95b0a0f1facc76963e24b10f9485cc5130931",
+ "result": "d4fc30eb06fb1362673a4e7783237daba3d94f3c84ae5def48c8e51ce2d410d1",
+ "ops": [
+  {
+   "at": 643,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  }
+ ]
+}

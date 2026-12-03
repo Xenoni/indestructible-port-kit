@@ -1,0 +1,202 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Destructible.cs",
+ "base": "08ed8e7cce7a1967ba314c31ece891870f6d1bb00b6650ff726f99a4713c5fff",
+ "result": "f8e787790f0a4f7a0e98666c7a5434881f179ed8d882b994b49a894c39663f60",
+ "ops": [
+  {
+   "at": 1486,
+   "del": 3,
+   "ins": [
+    "_explosionEffectCache"
+   ]
+  },
+  {
+   "at": 1492,
+   "del": 1,
+   "ins": [
+    "PrepareDestructionEffect",
+    [
+     1520,
+     1526
+    ],
+    [
+     1544,
+     1548
+    ],
+    "PrepareDestructionEffect",
+    [
+     1551,
+     1557
+    ],
+    [
+     1575,
+     1579
+    ],
+    "PrepareDestructionEffect",
+    [
+     1582,
+     1587
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     912,
+     921
+    ],
+    "CachedObject"
+   ]
+  },
+  {
+   "at": 1494,
+   "del": 2,
+   "ins": [
+    "Cache PrepareDestructionEffect",
+    [
+     "Assets/Scripts/Assembly-CSharp/CachedObject.cs",
+     572,
+     580
+    ]
+   ]
+  },
+  {
+   "at": 1501,
+   "del": 1,
+   "ins": [
+    "prefab"
+   ]
+  },
+  {
+   "at": 1503,
+   "del": 1,
+   "ins": [
+    "="
+   ]
+  },
+  {
+   "at": 1513,
+   "del": 1,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 1515,
+   "del": 8,
+   "ins": [
+    "null"
+   ]
+  },
+  {
+   "at": 1528,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/NotificationsQueue.cs",
+     605,
+     620
+    ],
+    "prefab);\n"
+   ]
+  },
+  {
+   "at": 1532,
+   "del": 1,
+   "ins": [
+    "cache"
+   ]
+  },
+  {
+   "at": 1534,
+   "del": 2,
+   "ins": [
+    "is"
+   ]
+  },
+  {
+   "at": 1537,
+   "del": 1,
+   "ins": [
+    "CachedObject.StackCache stackCache"
+   ]
+  },
+  {
+   "at": 1544,
+   "del": 5,
+   "ins": [
+    "stackCache"
+   ]
+  },
+  {
+   "at": 1550,
+   "del": 1,
+   "ins": [
+    "WarmUp"
+   ]
+  },
+  {
+   "at": 1552,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 1560,
+   "del": 1,
+   "ins": [
+    "return"
+   ]
+  },
+  {
+   "at": 1562,
+   "del": 23,
+   "ins": [
+    "cache"
+   ]
+  },
+  {
+   "at": 1587,
+   "del": 3,
+   "ins": []
+  },
+  {
+   "at": 1703,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 1714,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 2637,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2957,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 3560,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 3635,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

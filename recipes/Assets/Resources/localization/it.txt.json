@@ -1,0 +1,434 @@
+{
+ "path": "Assets/Resources/localization/it.txt",
+ "base": "37979d02661bacce6f3ec7b39fa4a21c302a1dfb535659de41984f341ae638d3",
+ "result": "427ff246630a7c65ad3b886588d3735e7c396d937bc95f1d98213e7a7c082e02",
+ "ops": [
+  {
+   "at": 53063,
+   "del": 0,
+   "ins": [
+    "# Port addition",
+    [
+     9189,
+     9212
+    ],
+    [
+     154,
+     158
+    ],
+    "IDS_SETTINGS_DIALOG_DISPLAY",
+    [
+     3,
+     8
+    ],
+    "SCHERMO",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     9189,
+     9212
+    ],
+    [
+     154,
+     158
+    ],
+    "IDS_DISPLAY_DIALOG_FPS_LIMIT",
+    [
+     3,
+     8
+    ],
+    "LIMITE FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     9189,
+     9212
+    ],
+    [
+     154,
+     158
+    ],
+    "IDS_DISPLAY_DIALOG_SHOW_FPS",
+    [
+     3,
+     8
+    ],
+    "MOSTRA FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition. Test button: max money and level",
+    [
+     154,
+     158
+    ],
+    "IDS_PROFILE_MAX_STATS",
+    [
+     3,
+     8
+    ],
+    "MAX STATS",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_CHOICE_TEXT",
+    [
+     3,
+     8
+    ],
+    "Play with other devices on the same",
+    [
+     6500,
+     6504
+    ],
+    " network. One player hosts the match and the others join with the host's IP",
+    [
+     340,
+     346
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_CHOICE_HOST",
+    [
+     3,
+     8
+    ],
+    "HOST",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_CHOICE_JOIN",
+    [
+     3,
+     8
+    ],
+    "JOIN",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_HOST_TITLE",
+    [
+     3,
+     8
+    ],
+    "LOCAL MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_HOST_TEXT",
+    [
+     3,
+     8
+    ],
+    "Ask the other players to join with this IP:\\n",
+    [
+     4915,
+     4920
+    ],
+    "\\nPlayers",
+    [
+     10415,
+     10420
+    ],
+    "/{2",
+    [
+     8195,
+     8201
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_HOST_NO_NETWORK",
+    [
+     3,
+     8
+    ],
+    "You don't seem to be on a",
+    [
+     6500,
+     6504
+    ],
+    " network, so no one else can join.\\n\\nPlayers",
+    [
+     10415,
+     10420
+    ],
+    "/{2",
+    [
+     8195,
+     8201
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_HOST_START",
+    [
+     3,
+     8
+    ],
+    "START",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_CANCEL",
+    [
+     3,
+     8
+    ],
+    "CANCEL",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_TITLE",
+    [
+     3,
+     8
+    ],
+    "JOIN MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_TEXT",
+    [
+     3,
+     8
+    ],
+    "Type the IP shown on the host's screen. Both devices must be on the same",
+    [
+     6500,
+     6504
+    ],
+    " network.\\n\\n",
+    [
+     8858,
+     8866
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_EDIT",
+    [
+     3,
+     8
+    ],
+    "EDIT IP",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_CONNECT",
+    [
+     3,
+     8
+    ],
+    "CONNECT",
+    [
+     25,
+     30
+    ],
+    "Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_CONNECTING",
+    [
+     3,
+     8
+    ],
+    "Connecting to",
+    [
+     336,
+     341
+    ],
+    [
+     47489,
+     47494
+    ],
+    "# Port addition: local",
+    [
+     6500,
+     6504
+    ],
+    " multiplayer",
+    [
+     154,
+     158
+    ],
+    "IDS_LAN_JOIN_WAITING",
+    [
+     3,
+     8
+    ],
+    "Connected to",
+    [
+     7410,
+     7417
+    ],
+    "\\nWaiting for the host to start the match",
+    [
+     47488,
+     47497
+    ],
+    "IDS_LAN_JOIN_FAILED",
+    [
+     3,
+     8
+    ],
+    "Could not connect to",
+    [
+     7410,
+     7417
+    ],
+    "\\nCheck that the host is still waiting and that both devices are on the same",
+    [
+     6500,
+     6504
+    ],
+    " network, behind the same router. If one of them is behind a second router (or a range extender in router mode), host the match on that one",
+    [
+     12075,
+     12082
+    ],
+    "IDS_LAN_WEB_UNAVAILABLE",
+    [
+     3,
+     8
+    ],
+    "Local multiplayer is not available in the browser version: a browser can't connect directly to other devices on the network.\\n\\nTo play together, use the app on iPhone, Android or a computer",
+    [
+     340,
+     344
+    ]
+   ]
+  }
+ ]
+}

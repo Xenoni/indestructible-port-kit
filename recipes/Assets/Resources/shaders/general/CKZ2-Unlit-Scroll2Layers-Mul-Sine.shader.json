@@ -1,0 +1,346 @@
+{
+ "path": "Assets/Resources/shaders/general/CKZ2-Unlit-Scroll2Layers-Mul-Sine.shader",
+ "base": "c86358401592850b2a163c855a7262ddc610c20788fc7406ba22f6738c133cf1",
+ "result": "7732ea76b2ed5c2ca2ba4cd24e1896e2a478ca50fb26bfc4552ef1574f1dc683",
+ "ops": [
+  {
+   "at": 0,
+   "del": 0,
+   "ins": [
+    "// Upgrade NOTE: replaced 'mul(UNITY_MATRIX_MVP,*)' with 'UnityObjectToClipPos(*)'\n\n"
+   ]
+  },
+  {
+   "at": 406,
+   "del": 4,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Lightmap-Unlit.shader",
+     48,
+     56
+    ]
+   ]
+  },
+  {
+   "at": 411,
+   "del": 6,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 422,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     52,
+     68
+    ]
+   ]
+  },
+  {
+   "at": 424,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 426,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 428,
+   "del": 1,
+   "ins": [
+    "Transparent"
+   ]
+  },
+  {
+   "at": 433,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 436,
+   "del": 1,
+   "ins": [
+    "Pass {"
+   ]
+  },
+  {
+   "at": 438,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Resources/shaders/SimpleColorBlend.shader",
+     88,
+     133
+    ],
+    [
+     "Assets/Shader/Mobile-Particle-Add.shader",
+     165,
+     185
+    ],
+    "One One\n"
+   ]
+  },
+  {
+   "at": 444,
+   "del": 1,
+   "ins": [
+    "vertex"
+   ]
+  },
+  {
+   "at": 446,
+   "del": 1,
+   "ins": [
+    "vert\n#pragma"
+   ]
+  },
+  {
+   "at": 448,
+   "del": 1,
+   "ins": [
+    "fragment frag"
+   ]
+  },
+  {
+   "at": 457,
+   "del": 1,
+   "ins": [
+    "#include \"UnityCG.cginc\"\n\nfloat _SineFreqY2;\nfloat _SineFreqY;\nfloat _SineFreqX2;\nfloat _SineFreqX;\nfloat _SineAmplY2;\nfloat _SineAmplY;\nfloat _SineAmplX2;\nfloat _SineAmplX;\nfloat _ScrollY;\nfloat _ScrollX;\nfloat _Scroll2Y;\nfloat _Scroll2X;\nfloat _MMultiplier;\nfloat _GlassThickness;\n"
+   ]
+  },
+  {
+   "at": 463,
+   "del": 1,
+   "ins": [
+    "float4 _GlassColor;\n\n"
+   ]
+  },
+  {
+   "at": 466,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 468,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 471,
+   "del": 2,
+   "ins": [
+    "\tfloat4"
+   ]
+  },
+  {
+   "at": 474,
+   "del": 1,
+   "ins": [
+    "uv0 : TEXCOORD0"
+   ]
+  },
+  {
+   "at": 477,
+   "del": 1,
+   "ins": [
+    "\tfloat3 normal : NORMAL;\n\tfloat4 vertex : POSITION;\n"
+   ]
+  },
+  {
+   "at": 481,
+   "del": 2,
+   "ins": [
+    "\nstruct"
+   ]
+  },
+  {
+   "at": 484,
+   "del": 1,
+   "ins": [
+    "v2f\n{\n\tfloat4 pos : SV_POSITION;\n\tfloat3 xlv_TEXCOORD2 : TEXCOORD0;\n\tfloat4 xlv_TEXCOORD1 : TEXCOORD1;\n\tfloat4 xlv_TEXCOORD0 : TEXCOORD2;\n};\n\nv2f vert"
+   ]
+  },
+  {
+   "at": 486,
+   "del": 1,
+   "ins": [
+    "appdata"
+   ]
+  },
+  {
+   "at": 488,
+   "del": 1,
+   "ins": [
+    "v)\n{\n\tv2f o",
+    [
+     391,
+     395
+    ],
+    "v2f)0;\n\tfloat3 localSpaceViewPos;\n\tfloat4 tmpvar_1;\n\tfloat4 tmpvar_2;\n\tfloat3 tmpvar_3;\n\tfloat2 tmpvar_4;\n\ttmpvar_4.x = _ScrollX;\n\ttmpvar_4.y = _ScrollY;\n\ttmpvar_1.xy",
+    [
+     391,
+     395
+    ],
+    "(v.uv0.xy + ((tmpvar_4 * _Time.xy))));\n\tfloat2 tmpvar_5;\n\ttmpvar_5.x = _Scroll2X;\n\ttmpvar_5.y = _Scroll2Y;\n\ttmpvar_1.zw",
+    [
+     391,
+     395
+    ],
+    "(v.uv0.xy + ((tmpvar_5 * _Time.xy))));\n\ttmpvar_1.x",
+    [
+     391,
+     395
+    ],
+    "(tmpvar_1.x + ((sin(((_Time * _SineFreqX))) * _SineAmplX)).x));\n\ttmpvar_1.y",
+    [
+     391,
+     395
+    ],
+    "(tmpvar_1.y + ((sin(((_Time * _SineFreqY))) * _SineAmplY)).x));\n\ttmpvar_1.z",
+    [
+     391,
+     395
+    ],
+    "(tmpvar_1.z + ((sin(((_Time * _SineFreqX2))) * _SineAmplX2)).x));\n\ttmpvar_1.w",
+    [
+     391,
+     395
+    ],
+    "(tmpvar_1.w + ((sin(((_Time * _SineFreqY2))) * _SineAmplY2)).x));\n\tfloat4 tmpvar_6;\n\ttmpvar_6.w = 1.0;\n\ttmpvar_6.xyz = _WorldSpaceCameraPos;\n\tfloat3 tmpvar_7;\n\ttmpvar_7",
+    [
+     391,
+     395
+    ],
+    "mul(unity_ObjectToWorld"
+   ]
+  },
+  {
+   "at": 491,
+   "del": 1,
+   "ins": [
+    "tmpvar_6)).xyz;\n\tlocalSpaceViewPos"
+   ]
+  },
+  {
+   "at": 493,
+   "del": 1,
+   "ins": [
+    "= tmpvar_7;\n\tfloat4 tmpvar_8;\n\ttmpvar_8.zw = float2(0.0, 0.0);\n\ttmpvar_8.x = _MMultiplier;\n\ttmpvar_8.y = pow(abs(dot(normalize(((v.vertex.xyz - localSpaceViewPos))), normalize(v.normal))), _GlassThickness);\n\ttmpvar_2 = tmpvar_8;\n\to.pos",
+    [
+     391,
+     395
+    ],
+    "UnityObjectToClipPos(v.vertex));\n\to.xlv_TEXCOORD0 = tmpvar_1;\n\to.xlv_TEXCOORD1 = tmpvar_2;\n\to.xlv_TEXCOORD2 = tmpvar_3;\n\treturn"
+   ]
+  },
+  {
+   "at": 496,
+   "del": 0,
+   "ins": [
+    ";\n}\n\nfloat4 frag(v2f i"
+   ]
+  },
+  {
+   "at": 497,
+   "del": 0,
+   "ins": [
+    " : SV_Target"
+   ]
+  },
+  {
+   "at": 498,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 501,
+   "del": 1,
+   "ins": [
+    "\t"
+   ]
+  },
+  {
+   "at": 504,
+   "del": 1,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 507,
+   "del": 0,
+   "ins": [
+    " (float4)0;\n\tcol",
+    [
+     391,
+     395
+    ],
+    "(((((((",
+    [
+     508,
+     513
+    ],
+    "i.xlv_TEXCOORD0.xy) *"
+   ]
+  },
+  {
+   "at": 513,
+   "del": 1,
+   "ins": [
+    "i"
+   ]
+  },
+  {
+   "at": 515,
+   "del": 1,
+   "ins": [
+    "xlv_TEXCOORD0.zw))) * i.xlv_TEXCOORD1.x)) * i.xlv_TEXCOORD1.y)) + ((_GlassColor * ((1.0 - i.xlv_TEXCOORD1.y)))))"
+   ]
+  },
+  {
+   "at": 519,
+   "del": 4,
+   "ins": [
+    "\treturn"
+   ]
+  },
+  {
+   "at": 524,
+   "del": 5,
+   "ins": [
+    "col"
+   ]
+  },
+  {
+   "at": 531,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 534,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 537,
+   "del": 1,
+   "ins": [
+    " "
+   ]
+  },
+  {
+   "at": 540,
+   "del": 0,
+   "ins": [
+    "}\n"
+   ]
+  }
+ ]
+}

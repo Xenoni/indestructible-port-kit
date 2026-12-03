@@ -1,0 +1,322 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogDisplaySettings.cs",
+ "base": "0fe85aa02e0b87cfaea8fa22e0a67e636ae9a66e3c6683ea082a2709b3948cfb",
+ "result": "2f3a97e0dd431e142b85f5034bd65c0e702d454f246ffe3e68f21dc5e483562c",
+ "ops": [
+  {
+   "at": 8,
+   "del": 0,
+   "ins": [
+    "// Settings > DISPLAY (port addition): match frame rate limit and the on-screen FPS counter.\n// Prefab: Resources/dialogs/DialogDisplay.prefab, built from DialogSettings.prefab.\n"
+   ]
+  },
+  {
+   "at": 12,
+   "del": 1,
+   "ins": [
+    "DialogDisplaySettings"
+   ]
+  },
+  {
+   "at": 25,
+   "del": 1,
+   "ins": [
+    "FrameRateButton"
+   ]
+  },
+  {
+   "at": 34,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 38,
+   "del": 0,
+   "ins": [
+    "\t// Called once when the dialog closes (Settings uses it to show itself again).\n"
+   ]
+  },
+  {
+   "at": 41,
+   "del": 1,
+   "ins": [
+    "System.Action"
+   ]
+  },
+  {
+   "at": 43,
+   "del": 1,
+   "ins": [
+    "OnClosed"
+   ]
+  },
+  {
+   "at": 52,
+   "del": 1,
+   "ins": [
+    "UpdateFrameRateButton"
+   ]
+  },
+  {
+   "at": 54,
+   "del": 8,
+   "ins": []
+  },
+  {
+   "at": 67,
+   "del": 0,
+   "ins": [
+    "\t\tint limit",
+    [
+     189,
+     199
+    ],
+    "FrameRateLimit;\n\t\tFrameRateButton",
+    [
+     79,
+     84
+    ],
+    "FrameRateControl.FrameRateOf(limit",
+    [
+     "Assets/Scripts/Assembly-CSharp/MonoSingleton.cs",
+     169,
+     177
+    ],
+    "FrameRateButton",
+    [
+     96,
+     108
+    ],
+    [
+     151,
+     160
+    ],
+    "UpdateFpsCounterButton",
+    [
+     161,
+     167
+    ]
+   ]
+  },
+  {
+   "at": 71,
+   "del": 1,
+   "ins": [
+    [
+     192,
+     199
+    ],
+    "ShowFps"
+   ]
+  },
+  {
+   "at": 78,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 118,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 135,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 160,
+   "del": 1,
+   "ins": [
+    "OnFrameRateButtonTap"
+   ]
+  },
+  {
+   "at": 186,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 199,
+   "del": 1,
+   "ins": [
+    "CycleFrameRateLimit"
+   ]
+  },
+  {
+   "at": 205,
+   "del": 1,
+   "ins": [
+    "UpdateFrameRateButton"
+   ]
+  },
+  {
+   "at": 207,
+   "del": 4,
+   "ins": []
+  },
+  {
+   "at": 223,
+   "del": 1,
+   "ins": [
+    "OnFpsCounterButtonTap"
+   ]
+  },
+  {
+   "at": 249,
+   "del": 6,
+   "ins": []
+  },
+  {
+   "at": 262,
+   "del": 1,
+   "ins": [
+    "ToggleShowFps"
+   ]
+  },
+  {
+   "at": 268,
+   "del": 58,
+   "ins": [
+    "UpdateFpsCounterButton"
+   ]
+  },
+  {
+   "at": 330,
+   "del": 136,
+   "ins": []
+  },
+  {
+   "at": 506,
+   "del": 42,
+   "ins": []
+  },
+  {
+   "at": 621,
+   "del": 0,
+   "ins": [
+    "\t// Same as DialogSettings: the tap runs the method without letting EZGUI flip the toggle state itself.\n"
+   ]
+  },
+  {
+   "at": 749,
+   "del": 1,
+   "ins": [
+    "FrameRateButton"
+   ]
+  },
+  {
+   "at": 758,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 766,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/DialogBundleContent.cs",
+     453,
+     471
+    ]
+   ]
+  },
+  {
+   "at": 767,
+   "del": 1,
+   "ins": [
+    "bool wasOpen = !_closed;\n\t\tbase"
+   ]
+  },
+  {
+   "at": 769,
+   "del": 1,
+   "ins": [
+    "Close"
+   ]
+  },
+  {
+   "at": 771,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 775,
+   "del": 0,
+   "ins": [
+    [
+     67,
+     71
+    ],
+    "wasOpen",
+    [
+     579,
+     583
+    ],
+    "OnClosed",
+    [
+     586,
+     597
+    ],
+    "System.Action onClosed = OnClosed;\n\t\t\tOnClosed",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     2346,
+     2353
+    ],
+    "onClosed",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1237,
+     1244
+    ]
+   ]
+  },
+  {
+   "at": 802,
+   "del": 1,
+   "ins": [
+    "UpdateFrameRateButton"
+   ]
+  },
+  {
+   "at": 804,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 819,
+   "del": 1,
+   "ins": [
+    "UpdateFpsCounterButton"
+   ]
+  },
+  {
+   "at": 821,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 835,
+   "del": 17,
+   "ins": []
+  }
+ ]
+}

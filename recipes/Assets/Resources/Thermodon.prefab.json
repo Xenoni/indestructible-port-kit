@@ -1,0 +1,218 @@
+{
+ "path": "Assets/Resources/Thermodon.prefab",
+ "base": "00b0786fb2fd6dd4b12fcad22cc8f4b02adbc0ada49db9596de17298974c03be",
+ "result": "bc7a3f44a8277ff79666c2898fe089fd10fd1ca565929448045d25b79e126141",
+ "ops": [
+  {
+   "at": 4389,
+   "del": 1,
+   "ins": [
+    "21000"
+   ]
+  },
+  {
+   "at": 4746,
+   "del": 1,
+   "ins": [
+    "55"
+   ]
+  },
+  {
+   "at": 4752,
+   "del": 1,
+   "ins": [
+    "200"
+   ]
+  },
+  {
+   "at": 4869,
+   "del": 1,
+   "ins": [
+    "6000"
+   ]
+  },
+  {
+   "at": 7114,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  },
+  {
+   "at": 35729,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 35735,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 35741,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 35747,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 35749,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     8615,
+     8619
+    ],
+    "  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 35754,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     8615,
+     8619
+    ],
+    "    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     7483,
+     7487
+    ],
+    "    m_AsymptoteValue: 1.2\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 35759,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 35788,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     4933,
+     4937
+    ],
+    "    m_ExtremumValue: 0.898\n    m_AsymptoteSlip",
+    [
+     7495,
+     7499
+    ],
+    "    m_AsymptoteValue: 0.629\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 35793,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 36363,
+   "del": 1,
+   "ins": [
+    "1515971"
+   ]
+  },
+  {
+   "at": 36369,
+   "del": 1,
+   "ins": [
+    "135717"
+   ]
+  },
+  {
+   "at": 36375,
+   "del": 1,
+   "ins": [
+    "0.6"
+   ]
+  },
+  {
+   "at": 36381,
+   "del": 1,
+   "ins": [
+    "750"
+   ]
+  },
+  {
+   "at": 36383,
+   "del": 0,
+   "ins": [
+    "  m_ForceAppPointDistance",
+    [
+     8615,
+     8619
+    ],
+    "  m_WheelDampingRate",
+    [
+     403,
+     407
+    ]
+   ]
+  },
+  {
+   "at": 36388,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     8615,
+     8619
+    ],
+    "    m_ExtremumValue: 1.2\n    m_AsymptoteSlip",
+    [
+     7483,
+     7487
+    ],
+    "    m_AsymptoteValue: 1.2\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 36393,
+   "del": 24,
+   "ins": []
+  },
+  {
+   "at": 36422,
+   "del": 1,
+   "ins": [
+    "m_ExtremumSlip",
+    [
+     4933,
+     4937
+    ],
+    "    m_ExtremumValue: 1.1\n    m_AsymptoteSlip",
+    [
+     7495,
+     7499
+    ],
+    "    m_AsymptoteValue: 0.697\n    m_Stiffness"
+   ]
+  },
+  {
+   "at": 36427,
+   "del": 24,
+   "ins": []
+  }
+ ]
+}

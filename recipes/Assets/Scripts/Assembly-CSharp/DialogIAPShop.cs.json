@@ -1,0 +1,12 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/DialogIAPShop.cs",
+ "base": "b864a585d70c8935ef1a2d3c6ac8f1145f8361b80683dc637157db2e9594da40",
+ "result": "43828e430faa154c53742401ddd1f66a75d7b3fcbb745fefd41e03ddaa23342c",
+ "ops": [
+  {
+   "at": 152,
+   "del": 67,
+   "ins": []
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/SettingsController.cs",
+ "base": "ab5abe423f4d99b8feb9c9ca9d94a9e9875d195f358fbac24aa0e50d397fb7f8",
+ "result": "931b542b6a182716cc34db0b48232ec437e10826a5826ad2be1158567ee94d06",
+ "ops": [
+  {
+   "at": 165,
+   "del": 0,
+   "ins": [
+    [
+     61,
+     68
+    ],
+    "SETTINGS_ROOT_FRAME_RATE_LIMIT",
+    [
+     69,
+     73
+    ],
+    "frameRateLimit",
+    [
+     76,
+     87
+    ],
+    "SETTINGS_ROOT_SHOW_FPS",
+    [
+     69,
+     73
+    ],
+    "showFps",
+    [
+     76,
+     80
+    ]
+   ]
+  },
+  {
+   "at": 248,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AICTFManager.cs",
+     2370,
+     2376
+    ],
+    "_frameRateLimit = FrameRateControl.Max",
+    [
+     162,
+     170
+    ],
+    "_showFps;\n"
+   ]
+  },
+  {
+   "at": 376,
+   "del": 0,
+   "ins": [
+    "\t// FrameRateControl.Max or a frame rate from FrameRateControl.Options.",
+    [
+     "Assets/Scripts/Assembly-CSharp/AirStrike.cs",
+     94,
+     100
+    ],
+    "FrameRateLimit",
+    [
+     264,
+     277
+    ],
+    "_frameRateLimit",
+    [
+     278,
+     292
+    ],
+    "ShowFps",
+    [
+     264,
+     277
+    ],
+    "_showFps",
+    [
+     278,
+     287
+    ]
+   ]
+  },
+  {
+   "at": 558,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BossFightConfiguration.cs",
+     131,
+     140
+    ],
+    "CycleFrameRateLimit",
+    [
+     460,
+     467
+    ],
+    "SetFrameRateLimit(FrameRateControl.Next(_frameRateLimit",
+    [
+     "Assets/Scripts/Assembly-CSharp/Player.cs",
+     12600,
+     12610
+    ],
+    "\t\treturn _frameRateLimit",
+    [
+     448,
+     459
+    ],
+    "ToggleShowFps",
+    [
+     460,
+     467
+    ],
+    "EnableShowFps(!_showFps",
+    [
+     471,
+     483
+    ],
+    "_showFps",
+    [
+     556,
+     567
+    ],
+    "SetFrameRateLimit(int limit",
+    [
+     410,
+     416
+    ],
+    "FrameRateControl.Limit = limit;\n\t\t_frameRateLimit = FrameRateControl.Limit",
+    [
+     556,
+     567
+    ],
+    "EnableShowFps",
+    [
+     568,
+     578
+    ],
+    "_showFps",
+    [
+     579,
+     586
+    ],
+    "FpsOverlay.Visible",
+    [
+     579,
+     585
+    ]
+   ]
+  },
+  {
+   "at": 968,
+   "del": 0,
+   "ins": [
+    "\t\t_frameRateLimit",
+    [
+     945,
+     956
+    ],
+    "frameRateLimit\", FrameRateControl.Max",
+    [
+     435,
+     439
+    ],
+    "_showFps",
+    [
+     945,
+     956
+    ],
+    "showFps",
+    [
+     "Assets/Scripts/Assembly-CSharp/Player.cs",
+     9070,
+     9077
+    ]
+   ]
+  },
+  {
+   "at": 1239,
+   "del": 0,
+   "ins": [
+    [
+     1171,
+     1180
+    ],
+    "frameRateLimit\", _frameRateLimit",
+    [
+     1168,
+     1180
+    ],
+    "showFps\", _showFps);\n"
+   ]
+  },
+  {
+   "at": 1509,
+   "del": 0,
+   "ins": [
+    "\t\tSetFrameRateLimit(_frameRateLimit",
+    [
+     435,
+     439
+    ],
+    "EnableShowFps(_showFps);\n"
+   ]
+  }
+ ]
+}

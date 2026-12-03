@@ -1,0 +1,89 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItemBundle.cs",
+ "base": "0e86b80de1c0af69cc1180c44649e35e1e2c2c6eb252e8a97efb2e57b7dc117a",
+ "result": "637d33724202a7cfac9ce8fe6bffdd981f437f2aa55426b3f1d6ac2bff1e9fdc",
+ "ops": [
+  {
+   "at": 63,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     288,
+     299
+    ],
+    [
+     79,
+     83
+    ]
+   ]
+  },
+  {
+   "at": 76,
+   "del": 0,
+   "ins": [
+    "string DurationHours_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return DurationHours",
+    [
+     402,
+     407
+    ],
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToString(DurationHours.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { DurationHours = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 78,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 79,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 81,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 82,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

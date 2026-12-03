@@ -1,0 +1,21 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/LoadUI.cs",
+ "base": "2ee179d73313f88a06bea5e9dafc9a4b1f710fdc8385e93a20b19f5c1a60153f",
+ "result": "42fe32e53357e751d16158abd6658a51591c24fc6caa3361224327a038022d6b",
+ "ops": [
+  {
+   "at": 31,
+   "del": 1,
+   "ins": [
+    "LegacyScenes"
+   ]
+  },
+  {
+   "at": 33,
+   "del": 1,
+   "ins": [
+    "LoadAdditive"
+   ]
+  }
+ ]
+}

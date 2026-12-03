@@ -1,0 +1,349 @@
+{
+ "path": "Assets/Resources/localization/zh-Hans.txt",
+ "base": "04c0f935969597af1eea49a56ea8422c1d9ba2665b4bcbb180412a69ff2a75da",
+ "result": "2eb661cf361dcd9c416f08ec293186a435206eeb89c3996cebcac7444d82819b",
+ "ops": [
+  {
+   "at": 51122,
+   "del": 0,
+   "ins": [
+    "# Port addition",
+    [
+     8905,
+     8928
+    ],
+    [
+     152,
+     156
+    ],
+    "IDS_SETTINGS_DIALOG_DISPLAY",
+    [
+     3,
+     8
+    ],
+    "DISPLAY",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     8905,
+     8928
+    ],
+    [
+     152,
+     156
+    ],
+    "IDS_DISPLAY_DIALOG_FPS_LIMIT",
+    [
+     3,
+     8
+    ],
+    "FPS LIMIT",
+    [
+     25,
+     30
+    ],
+    "Port addition",
+    [
+     8905,
+     8928
+    ],
+    [
+     152,
+     156
+    ],
+    "IDS_DISPLAY_DIALOG_SHOW_FPS",
+    [
+     3,
+     8
+    ],
+    "SHOW FPS",
+    [
+     25,
+     30
+    ],
+    "Port addition. Test button: max money and level",
+    [
+     152,
+     156
+    ],
+    "IDS_PROFILE_MAX_STATS",
+    [
+     3,
+     8
+    ],
+    "MAX STATS",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_CHOICE_TEXT",
+    [
+     3,
+     8
+    ],
+    "Play with other devices on the same Wi-Fi network. One player hosts the match and the others join with the host's IP",
+    [
+     213,
+     219
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_CHOICE_HOST",
+    [
+     3,
+     8
+    ],
+    "HOST",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_CHOICE_JOIN",
+    [
+     3,
+     8
+    ],
+    "JOIN",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_HOST_TITLE",
+    [
+     3,
+     8
+    ],
+    "LOCAL MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_HOST_TEXT",
+    [
+     3,
+     8
+    ],
+    "Ask the other players to join with this IP:\\n",
+    [
+     4576,
+     4581
+    ],
+    "\\nPlayers",
+    [
+     10036,
+     10041
+    ],
+    "/{2",
+    [
+     340,
+     346
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_HOST_NO_NETWORK",
+    [
+     3,
+     8
+    ],
+    "You don't seem to be on a Wi-Fi network, so no one else can join.\\n\\nPlayers",
+    [
+     10036,
+     10041
+    ],
+    "/{2",
+    [
+     340,
+     346
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_HOST_START",
+    [
+     3,
+     8
+    ],
+    "START",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_CANCEL",
+    [
+     3,
+     8
+    ],
+    "CANCEL",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_TITLE",
+    [
+     3,
+     8
+    ],
+    "JOIN MATCH",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_TEXT",
+    [
+     3,
+     8
+    ],
+    "Type the IP shown on the host's screen. Both devices must be on the same Wi-Fi network.\\n\\n",
+    [
+     338,
+     346
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_EDIT",
+    [
+     3,
+     8
+    ],
+    "EDIT IP",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_CONNECT",
+    [
+     3,
+     8
+    ],
+    "CONNECT",
+    [
+     25,
+     30
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_CONNECTING",
+    [
+     3,
+     8
+    ],
+    "Connecting to",
+    [
+     5747,
+     5751
+    ],
+    [
+     211,
+     219
+    ],
+    "Port addition: local Wi-Fi multiplayer",
+    [
+     152,
+     156
+    ],
+    "IDS_LAN_JOIN_WAITING",
+    [
+     3,
+     8
+    ],
+    "Connected to",
+    [
+     5747,
+     5751
+    ],
+    ".\\n\\nWaiting for the host to start the match",
+    [
+     44664,
+     44673
+    ],
+    "IDS_LAN_JOIN_FAILED",
+    [
+     3,
+     8
+    ],
+    "Could not connect to",
+    [
+     5747,
+     5751
+    ],
+    ".\\n\\nCheck that the host is still waiting and that both devices are on the same Wi-Fi network, behind the same router. If one of them is behind a second router (or a range extender in router mode), host the match on that one",
+    [
+     44666,
+     44673
+    ],
+    "IDS_LAN_WEB_UNAVAILABLE",
+    [
+     3,
+     8
+    ],
+    "Local multiplayer is not available",
+    [
+     4859,
+     4864
+    ],
+    "browser version: a browser can't connect directly to other devices on the network.\\n\\nTo play together, use the app on iPhone, Android or a computer",
+    [
+     213,
+     217
+    ]
+   ]
+  }
+ ]
+}

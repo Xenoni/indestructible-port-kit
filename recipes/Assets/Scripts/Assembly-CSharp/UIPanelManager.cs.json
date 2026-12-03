@@ -1,0 +1,92 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/UIPanelManager.cs",
+ "base": "44aef8aa14adfce02ef9a81a0d319e6c3ba8b8eb93222f95174bbb03f4093c01",
+ "result": "ad5ed3c51c98a050a3a4bfc8da369c20e9b36460d1a51a6712f1fe19ea3a5279",
+ "ops": [
+  {
+   "at": 904,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 937,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 970,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 1529,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 1639,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 2186,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2205,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 2575,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2594,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 2828,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 2847,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 3151,
+   "del": 1,
+   "ins": [
+    "activeInHierarchy"
+   ]
+  },
+  {
+   "at": 3170,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

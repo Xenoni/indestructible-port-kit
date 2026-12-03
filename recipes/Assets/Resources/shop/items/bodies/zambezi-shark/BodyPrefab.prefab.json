@@ -1,0 +1,14 @@
+{
+ "path": "Assets/Resources/shop/items/bodies/zambezi-shark/BodyPrefab.prefab",
+ "base": "298b203e762fd05e5651a4b408116c98706057a01157121664639071e92a22bd",
+ "result": "555b6a0f24d148a35d8dca9c89ff68b7e57315c7188e1da919d942c136dadcd3",
+ "ops": [
+  {
+   "at": 3306,
+   "del": 1,
+   "ins": [
+    "0"
+   ]
+  }
+ ]
+}

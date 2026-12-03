@@ -1,0 +1,323 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/ShopItemCondition.cs",
+ "base": "022f2b5b2867125be6b3c35fcd1da57a242976626c2e2d61d660c1a1406e2ad5",
+ "result": "8843d8cef26f9ac5292c13f97ed41f7113adebb3111eeef5be1024565e591a27",
+ "ops": [
+  {
+   "at": 27,
+   "del": 6,
+   "ins": [
+    "XmlIgnore"
+   ]
+  },
+  {
+   "at": 50,
+   "del": 1,
+   "ins": [
+    "completeCampaign"
+   ]
+  },
+  {
+   "at": 55,
+   "del": 0,
+   "ins": [
+    [
+     530,
+     535
+    ],
+    "CompleteCampaign_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return",
+    [
+     313,
+     317
+    ],
+    " ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(CompleteCampaign.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { CompleteCampaign = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 70,
+   "del": 1,
+   "ins": [
+    "level"
+   ]
+  },
+  {
+   "at": 75,
+   "del": 0,
+   "ins": [
+    [
+     530,
+     535
+    ],
+    "Level_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return",
+    [
+     350,
+     354
+    ],
+    " ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(Level.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { Level = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 90,
+   "del": 1,
+   "ins": [
+    "influencePoints"
+   ]
+  },
+  {
+   "at": 95,
+   "del": 0,
+   "ins": [
+    [
+     530,
+     535
+    ],
+    "InfluencePoints_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return",
+    [
+     395,
+     399
+    ],
+    " ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(InfluencePoints.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { InfluencePoints = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     293
+    ]
+   ]
+  },
+  {
+   "at": 105,
+   "del": 0,
+   "ins": [
+    [
+     85,
+     98
+    ],
+    "string BoughtIAPs_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return",
+    [
+     440,
+     444
+    ],
+    " ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(BoughtIAPs.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { BoughtIAPs = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? (int?)null : (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)",
+    [
+     "Assets/Scripts/Assembly-CSharp/Glu/Localization/Config/PoLocation.cs",
+     81,
+     88
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopItem.cs",
+     287,
+     299
+    ],
+    [
+     121,
+     125
+    ]
+   ]
+  },
+  {
+   "at": 118,
+   "del": 0,
+   "ins": [
+    "string LimitBoughtIAPs_Xml",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     4410,
+     4416
+    ],
+    " { return",
+    [
+     484,
+     488
+    ],
+    " ?",
+    [
+     1,
+     6
+    ],
+    "XmlConvert.ToString(LimitBoughtIAPs.Value",
+    [
+     "Assets/Scripts/Assembly-CSharp/ShopConfig.cs",
+     320,
+     326
+    ],
+    " }\n\t\tset { LimitBoughtIAPs = ",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     631,
+     638
+    ],
+    "? ("
+   ]
+  },
+  {
+   "at": 120,
+   "del": 0,
+   "ins": [
+    ")null"
+   ]
+  },
+  {
+   "at": 121,
+   "del": 1,
+   "ins": [
+    ": (int?)",
+    [
+     2,
+     6
+    ],
+    "XmlConvert.ToInt32(value)"
+   ]
+  },
+  {
+   "at": 123,
+   "del": 0,
+   "ins": [
+    " }"
+   ]
+  },
+  {
+   "at": 124,
+   "del": 0,
+   "ins": [
+    "\t}\n"
+   ]
+  }
+ ]
+}

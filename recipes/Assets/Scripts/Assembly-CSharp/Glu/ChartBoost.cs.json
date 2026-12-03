@@ -1,0 +1,129 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/Glu/ChartBoost.cs",
+ "base": "a423b07f2c3d99c0c11f14c72ac314ef03b75e1d564fcb0bf85ae365d6702113",
+ "result": "95efcd06951a78c2513daf5a4b669697517cb9534de8cf9337681cd71b3276a5",
+ "ops": [
+  {
+   "at": 55,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 58,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 63,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 65,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 67,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 71,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 77,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 93,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 95,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  },
+  {
+   "at": 97,
+   "del": 2,
+   "ins": [
+    "// iOS native call stubbed out "
+   ]
+  },
+  {
+   "at": 100,
+   "del": 4,
+   "ins": [
+    "SDK"
+   ]
+  },
+  {
+   "at": 105,
+   "del": 1,
+   "ins": [
+    "not"
+   ]
+  },
+  {
+   "at": 107,
+   "del": 1,
+   "ins": [
+    "available"
+   ]
+  },
+  {
+   "at": 109,
+   "del": 3,
+   "ins": [
+    "in Unity 6"
+   ]
+  },
+  {
+   "at": 113,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 119,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 130,
+   "del": 1,
+   "ins": []
+  },
+  {
+   "at": 132,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1720,
+     1726
+    ]
+   ]
+  }
+ ]
+}

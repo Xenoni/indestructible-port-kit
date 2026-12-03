@@ -1,0 +1,46 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/TrainController.cs",
+ "base": "553c692bd680d1f173f0c17514565e02c2ac081dd0d446473674d565b8fdcb63",
+ "result": "deac21c9c71cd209ea53265fdbd9c861fe739e2b6c51d263831dd946c012fdcc",
+ "ops": [
+  {
+   "at": 214,
+   "del": 1,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/BulletStorm.cs",
+     681,
+     687
+    ]
+   ]
+  },
+  {
+   "at": 235,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 695,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  },
+  {
+   "at": 714,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 785,
+   "del": 1,
+   "ins": [
+    "SetActiveTree"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "path": "Assets/Resources/dialogs/DialogDisplay.prefab",
+ "base": "989a3f6bca21ae413cd73bce7807c1f1e2fc626964717573b123a7fe6765a7d6",
+ "result": "9d6791cc45c256fd2deebbc42423686a51fd0596bc2f4b54446888e9918d1ac5",
+ "ops": [
+  {
+   "at": 149,
+   "del": 1,
+   "ins": [
+    "DialogDisplay"
+   ]
+  },
+  {
+   "at": 885,
+   "del": 621,
+   "ins": []
+  },
+  {
+   "at": 2479,
+   "del": 1381,
+   "ins": []
+  },
+  {
+   "at": 4178,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 4753,
+   "del": 1,
+   "ins": [
+    "110"
+   ]
+  },
+  {
+   "at": 4835,
+   "del": 2,
+   "ins": [
+    "12159fab841241d6b6e64e14af52b4d6"
+   ]
+  },
+  {
+   "at": 4902,
+   "del": 1,
+   "ins": [
+    "FrameRateButton"
+   ]
+  },
+  {
+   "at": 4913,
+   "del": 1,
+   "ins": [
+    "FpsCounterButton"
+   ]
+  },
+  {
+   "at": 4923,
+   "del": 11,
+   "ins": []
+  },
+  {
+   "at": 5031,
+   "del": 1,
+   "ins": [
+    "-11"
+   ]
+  },
+  {
+   "at": 5077,
+   "del": 10,
+   "ins": []
+  },
+  {
+   "at": 7352,
+   "del": 1,
+   "ins": [
+    "OnFrameRateButtonTap"
+   ]
+  },
+  {
+   "at": 8858,
+   "del": 1,
+   "ins": [
+    "IDS_DISPLAY_DIALOG_FPS_LIMIT"
+   ]
+  },
+  {
+   "at": 8860,
+   "del": 3753,
+   "ins": []
+  },
+  {
+   "at": 14233,
+   "del": 1,
+   "ins": [
+    "IDS_DISPLAY_DIALOG_SHOW_FPS"
+   ]
+  },
+  {
+   "at": 15645,
+   "del": 1,
+   "ins": [
+    "OnFpsCounterButtonTap"
+   ]
+  },
+  {
+   "at": 16463,
+   "del": 1,
+   "ins": [
+    "41"
+   ]
+  },
+  {
+   "at": 18974,
+   "del": 11058,
+   "ins": []
+  },
+  {
+   "at": 30129,
+   "del": 1,
+   "ins": [
+    "39"
+   ]
+  },
+  {
+   "at": 30817,
+   "del": 1,
+   "ins": [
+    "IDS_SETTINGS_DIALOG_DISPLAY"
+   ]
+  }
+ ]
+}

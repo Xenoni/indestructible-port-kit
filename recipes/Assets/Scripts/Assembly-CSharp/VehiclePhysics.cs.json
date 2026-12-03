@@ -1,0 +1,682 @@
+{
+ "path": "Assets/Scripts/Assembly-CSharp/VehiclePhysics.cs",
+ "base": "80794acfd8b8a586575cdb1c10044230ef15b6f554f51f336fd894275b9c3061",
+ "result": "613ddc87b908fdb8124253ef6c28140812f5a14a7323c7d74c8dc352fa0ad58a",
+ "ops": [
+  {
+   "at": 178,
+   "del": 0,
+   "ins": [
+    "\n\t// Port: limits of the smooth rotation correction",
+    [
+     "Assets/Scripts/Assembly-CSharp/PhotonNetwork.cs",
+     8238,
+     8244
+    ],
+    "' vehicles (see LerpToServer).",
+    [
+     25,
+     33
+    ],
+    "MaxFreeTilt",
+    [
+     "Assets/Scripts/Assembly-CSharp/GarageCameraController.cs",
+     151,
+     161
+    ],
+    [
+     29,
+     33
+    ],
+    "MaxSmoothHeadingError",
+    [
+     "Assets/Scripts/Assembly-CSharp/FpsCounter.cs",
+     253,
+     261
+    ],
+    [
+     27,
+     33
+    ],
+    "MaxFreeHeightError",
+    [
+     34,
+     40
+    ]
+   ]
+  },
+  {
+   "at": 357,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 380,
+   "del": 0,
+   "ins": [
+    [
+     380,
+     388
+    ],
+    "// Port: whether the vehicle stands on its wheels; wheeled vehicles override it.",
+    [
+     "Assets/Scripts/Assembly-CSharp/ButtonInputAdapter.cs",
+     642,
+     650
+    ],
+    "isOnGround",
+    [
+     "Assets/Scripts/Assembly-CSharp/Assertion.cs",
+     364,
+     380
+    ]
+   ]
+  },
+  {
+   "at": 1236,
+   "del": 1,
+   "ins": [
+    "linearVelocity"
+   ]
+  },
+  {
+   "at": 1346,
+   "del": 0,
+   "ins": [
+    "// Port: the received rotation is brought forward to now with the received angular velocity, as the\n\t\t\t// position already is with the velocity. In a turn the update is up to 70 ms old by now, a different\n\t\t\t// age every step, and lerping to the stale rotation made remote vehicles wobble in curves.",
+    [
+     1324,
+     1328
+    ],
+    "turnDegrees",
+    [
+     1347,
+     1351
+    ],
+    [
+     1145,
+     1150
+    ],
+    "num",
+    [
+     "Assets/Scripts/Assembly-CSharp/EnemyDirectionIndicator.cs",
+     1188,
+     1194
+    ],
+    "\t\t\tQuaternion",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     20941,
+     20947
+    ],
+    "turnDegrees > 0.001f) ? (",
+    [
+     1140,
+     1144
+    ],
+    "turnDegrees, _serverAngularVelocity",
+    [
+     1338,
+     1342
+    ],
+    "_serverRotation) :",
+    [
+     255,
+     259
+    ],
+    "\t\t\t// Port: the game set the whole angular velocity and moved the whole rotation 22.5% towards the target\n\t\t\t// every physics step, assigning it (a teleport about the body's origin). For a vehicle whose centre of\n\t\t\t// mass sits far below it (the Thermodon's is 4.8 m down) that swings the body like a pendulum: the\n\t\t\t// springs answered with huge alternating forces and remote copies pitched",
+    [
+     "Assets/Scripts/Assembly-CSharp/AnimParams.cs",
+     805,
+     812
+    ],
+    "at 10 Hz.\n\t\t\t// Pitch and roll now come from the local physics, as for one's own vehicle (same terrain, same\n\t\t\t// suspension), and the heading is corrected through the vertical angular velocity at the same 22.5%\n\t\t\t// per step. Only large differences (a flip, a respawn) take the old path.",
+    [
+     1393,
+     1397
+    ],
+    "forwardNow =",
+    [
+     1135,
+     1140
+    ],
+    "Vector3.forward",
+    [
+     1392,
+     1397
+    ],
+    "forwardTarget = target",
+    [
+     "Assets/Scripts/Assembly-CSharp/WheeledVehiclePhysics.cs",
+     1363,
+     1371
+    ],
+    "\t\t\tfloat headingError = Mathf.DeltaAngle(Mathf.Atan2(forwardNow",
+    [
+     2110,
+     2114
+    ],
+    "forwardNow",
+    [
+     1676,
+     1682
+    ],
+    "57.29578f, Mathf.Atan2(forwardTarget",
+    [
+     2110,
+     2114
+    ],
+    "forwardTarget",
+    [
+     1676,
+     1682
+    ],
+    "57.29578f",
+    [
+     1373,
+     1379
+    ],
+    "tiltError",
+    [
+     957,
+     962
+    ],
+    "Angle(",
+    [
+     1136,
+     1140
+    ],
+    "Vector3.up, target",
+    [
+     "Assets/Scripts/Assembly-CSharp/ChargeItem.cs",
+     399,
+     405
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     1624,
+     1631
+    ],
+    "tiltError > MaxFreeTilt",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+     8749,
+     8757
+    ],
+    "headingError) > MaxSmoothHeadingError",
+    [
+     1417,
+     1423
+    ]
+   ]
+  },
+  {
+   "at": 1353,
+   "del": 1,
+   "ins": [
+    "\t\t\t\t"
+   ]
+  },
+  {
+   "at": 1365,
+   "del": 1,
+   "ins": [
+    "target"
+   ]
+  },
+  {
+   "at": 1376,
+   "del": 0,
+   "ins": [
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5874,
+     5884
+    ],
+    "Vector3 spin =",
+    [
+     210,
+     214
+    ],
+    "\t\t\t\tspin",
+    [
+     2550,
+     2555
+    ],
+    [
+     2879,
+     2883
+    ],
+    "+ headingError * 0.017453292f",
+    [
+     1469,
+     1473
+    ],
+    [
+     1368,
+     1373
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/MoveStickController.cs",
+     560,
+     569
+    ],
+    "\t\t\t\t",
+    [
+     450,
+     454
+    ],
+    "spin",
+    [
+     1543,
+     1548
+    ]
+   ]
+  },
+  {
+   "at": 1549,
+   "del": 1,
+   "ins": [
+    "Vector3 corrected"
+   ]
+  },
+  {
+   "at": 1575,
+   "del": 0,
+   "ins": [
+    "\t\t\t// Port: on the ground with the height about right, the vertical motion is the suspension's, as for\n\t\t\t// one's own vehicle; overwriting it every step kept the springs bouncing. In the air, or when the\n\t\t\t// height is off, it is corrected as before.",
+    [
+     1407,
+     1412
+    ],
+    "isOnGround &&",
+    [
+     "Assets/Scripts/Assembly-CSharp/Vehicle.cs",
+     4314,
+     4323
+    ],
+    " < MaxFreeHeightError",
+    [
+     1417,
+     1423
+    ],
+    "corrected",
+    [
+     2550,
+     2555
+    ],
+    "_velocity",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZScreenPlacement.cs",
+     1618,
+     1626
+    ],
+    [
+     357,
+     361
+    ],
+    "corrected;\n"
+   ]
+  },
+  {
+   "at": 2104,
+   "del": 4,
+   "ins": [
+    "PackRotation"
+   ]
+  },
+  {
+   "at": 2110,
+   "del": 120,
+   "ins": []
+  },
+  {
+   "at": 2638,
+   "del": 2,
+   "ins": []
+  },
+  {
+   "at": 2643,
+   "del": 7,
+   "ins": [
+    "UnpackRotation"
+   ]
+  },
+  {
+   "at": 2655,
+   "del": 10,
+   "ins": [
+    "RotationMask"
+   ]
+  },
+  {
+   "at": 2668,
+   "del": 126,
+   "ins": []
+  },
+  {
+   "at": 3035,
+   "del": 0,
+   "ins": [
+    [
+     383,
+     388
+    ],
+    "// Port: rotation on the wire. The game sent the four quaternion components with 9-10 bits each and never\n\t// normalized them: the received rotation was off by up to half a degree, a different amount in every\n\t// update, and the correction pulled the vehicle towards it 20 times a second, so remote vehicles shook\n\t// (and the off-screen path assigned it as is, which Unity rejects: \"quaternions must be unit length\").\n\t// Same 38 bits now, \"smallest three\": the index of the largest component and the other three with 12 bits\n\t// each; the largest one follows from unit length. About ten times finer, and always normalized.",
+    [
+     25,
+     31
+    ],
+    "ulong RotationMask = 0x3FFFFFFFFFUL",
+    [
+     38,
+     48
+    ],
+    "SmallestThreeRange = 0.70710677f",
+    [
+     "Assets/Scripts/Assembly-CSharp/AnimatedNotificationAchievement.cs",
+     94,
+     102
+    ],
+    "ulong PackRotation(Quaternion q",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+     302,
+     310
+    ],
+    "largest",
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteText.cs",
+     9992,
+     10001
+    ],
+    "max",
+    [
+     "Assets/Scripts/Assembly-CSharp/Differential.cs",
+     127,
+     134
+    ],
+    "q",
+    [
+     "Assets/Scripts/Assembly-CSharp/Crash.cs",
+     408,
+     414
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/SpriteText.cs",
+     15930,
+     15937
+    ],
+    "q",
+    [
+     "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+     8758,
+     8764
+    ],
+    "max",
+    [
+     722,
+     728
+    ],
+    "largest",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     8092,
+     8099
+    ],
+    "max",
+    [
+     "Assets/Scripts/Assembly-CSharp/Differential.cs",
+     127,
+     134
+    ],
+    "q",
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteControlBase.cs",
+     7548,
+     7560
+    ],
+    "Mathf.Abs(q",
+    [
+     1676,
+     1680
+    ],
+    "> max",
+    [
+     722,
+     728
+    ],
+    "largest",
+    [
+     "Assets/Scripts/Assembly-CSharp/NetworkingPeer.cs",
+     9432,
+     9439
+    ],
+    "max",
+    [
+     "Assets/Scripts/Assembly-CSharp/Differential.cs",
+     127,
+     134
+    ],
+    "q",
+    [
+     "Assets/Scripts/Assembly-CSharp/CrashRotation.cs",
+     1080,
+     1092
+    ],
+    "Mathf.Abs(q.w) > max",
+    [
+     722,
+     728
+    ],
+    "largest",
+    [
+     "Assets/Scripts/Assembly-CSharp/BootScene.cs",
+     446,
+     453
+    ],
+    "}\n\t\t// q and -q are the same rotation: flip so the dropped component is positive.",
+    [
+     867,
+     871
+    ],
+    "sign",
+    [
+     358,
+     362
+    ],
+    "q[largest] <",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     10092,
+     10098
+    ],
+    "-1f : 1f",
+    [
+     2491,
+     2496
+    ],
+    "packed",
+    [
+     2497,
+     2503
+    ],
+    "largest;\n\t\tint shift",
+    [
+     "Assets/Scripts/Assembly-CSharp/BossComparePanel.cs",
+     360,
+     367
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/UIExpandSprite.cs",
+     337,
+     365
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/EZTransitionList.cs",
+     211,
+     219
+    ],
+    "largest",
+    [
+     1417,
+     1425
+    ],
+    "v = q[i] * sign / SmallestThreeRange;\n\t\t\t\tpacked |",
+    [
+     2498,
+     2503
+    ],
+    "Mathf.Clamp(Mathf.RoundToInt((v",
+    [
+     "Assets/Scripts/Assembly-CSharp/RocketProjectile.cs",
+     685,
+     697
+    ],
+    "4095f",
+    [
+     "Assets/Scripts/Assembly-CSharp/BossComparePanel.cs",
+     729,
+     735
+    ],
+    "4095",
+    [
+     2050,
+     2055
+    ],
+    "shift;\n\t\t\t\tshift",
+    [
+     1498,
+     1502
+    ],
+    "12",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     8001,
+     8012
+    ],
+    "packed",
+    [
+     "Assets/Scripts/Assembly-CSharp/CStringUtils.cs",
+     892,
+     903
+    ],
+    "Quaternion UnpackRotation(ulong packed",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+     302,
+     310
+    ],
+    "largest",
+    [
+     "Assets/Scripts/Assembly-CSharp/CRLoadingArea.cs",
+     802,
+     809
+    ],
+    "packed & 3",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     11594,
+     11600
+    ],
+    "q",
+    [
+     "Assets/Scripts/Assembly-CSharp/Destructible.cs",
+     2775,
+     2784
+    ],
+    "\t\tfloat sum",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     9962,
+     9969
+    ],
+    "int shift",
+    [
+     "Assets/Scripts/Assembly-CSharp/BossComparePanel.cs",
+     360,
+     367
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/UIExpandSprite.cs",
+     337,
+     365
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/EZTransitionList.cs",
+     211,
+     219
+    ],
+    "largest",
+    [
+     1417,
+     1425
+    ],
+    "v",
+    [
+     "Assets/Scripts/Assembly-CSharp/LoadingGameScreen.cs",
+     883,
+     890
+    ],
+    "((packed",
+    [
+     2017,
+     2021
+    ],
+    "shift",
+    [
+     2372,
+     2380
+    ],
+    "/ 4095f",
+    [
+     "Assets/Scripts/Assembly-CSharp/HitParticleEffect.cs",
+     749,
+     758
+    ],
+    " * SmallestThreeRange;\n\t\t\t\tq",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIManager.cs",
+     817,
+     823
+    ],
+    "v;\n\t\t\t\tsum",
+    [
+     1498,
+     1502
+    ],
+    "v * v;\n\t\t\t\tshift",
+    [
+     1498,
+     1502
+    ],
+    "12",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     7049,
+     7058
+    ],
+    "q[largest]",
+    [
+     "Assets/Scripts/Assembly-CSharp/CTFFlagIndicator.cs",
+     583,
+     590
+    ],
+    [
+     "Assets/Scripts/Assembly-CSharp/AutoSpriteBase.cs",
+     1828,
+     1835
+    ],
+    "1f - sum",
+    [
+     "Assets/Scripts/Assembly-CSharp/EZAnimation.cs",
+     5344,
+     5351
+    ],
+    "q.normalized;\n"
+   ]
+  }
+ ]
+}
