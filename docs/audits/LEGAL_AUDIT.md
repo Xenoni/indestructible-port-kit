@@ -42,7 +42,6 @@ kit *does* and from the model the project rests on:
 
 **Pending maintainer decisions:**
 - the free shop and the MAX STATS button (F-02, F-03);
-- a private contact address for rights holders (F-14);
 - optionally, hashing the asset names in `data/` (F-06);
 - and getting a lawyer's view on the points in section 10.
 
@@ -61,7 +60,7 @@ kit *does* and from the model the project rests on:
 | F-11 | Content checker too weak (exact lines, recipes only) | Medium | **Fixed** |
 | F-12 | No automated barrier against committing game files | Medium | **Fixed** (hook, CI, `.gitignore`) |
 | F-13 | Actions disabled, so the new checks didn't run on GitHub | Medium | **Fixed** (2026-12-03) |
-| F-14 | Missing legal documents, takedown procedure, contribution provenance | Medium | **Fixed**; private contact pending |
+| F-14 | Missing legal documents, takedown procedure, contribution provenance | Medium | **Fixed** |
 | F-15 | No DRM circumvention, decryption or download of copies | Informational | Verified |
 
 ## 2. Scope and method
@@ -359,7 +358,7 @@ Levels:
     code-owner review.
   - Administrators can still push directly (`enforce_admins` is off), which bypasses the checks.
 
-### F-14 — Legal documents, takedown procedure and provenance (Medium, fixed; one item pending)
+### F-14 — Legal documents, takedown procedure and provenance (Medium, fixed)
 
 - **Before:** a two-paragraph "Legal" section in the README. There was:
   - no NOTICE or third-party notices;
@@ -372,9 +371,9 @@ Levels:
   - `.github/ISSUE_TEMPLATE/rights-holder-request.md` and `.github/pull_request_template.md`;
   - DCO sign-off in `CONTRIBUTING.md`, enforced in CI;
   - pointers in `README.md` and `SECURITY.md`.
-- **Pending:** a **private contact** for rights holders (a dedicated e-mail address or similar).
-  Today the options are a public issue or GitHub's DMCA process. This needs the maintainer's choice of
-  address; no personal address was added.
+- **Private contact:** added on 2026-12-03, after this audit was published: a dedicated address,
+  indestructible-kit@proton.me, in `LEGAL.md` and the issue template. Before that, the only options
+  were a public issue or GitHub's DMCA process. The address is not a personal one.
 
 ### F-15 — No circumvention, decryption or download of copies (Informational)
 
@@ -460,7 +459,7 @@ Not run:
      pipeline.
 2. **Enable Actions** with SHA pinning and read-only defaults, and make the policy jobs required
    checks on `main` (F-13). Done on 2026-12-03.
-3. **Add a private contact** for rights holders to `LEGAL.md` (F-14).
+3. **Add a private contact** for rights holders to `LEGAL.md` (F-14). Done on 2026-12-03.
 4. **Enable the pre-commit hook** in every maintainer clone (`git config core.hooksPath .githooks`).
 5. **Before each release,** run `check_recipes.py` on a fresh local export, then `check_repo.py`, then
    tag, archive and publish as the README says. Consider creating releases as drafts first, so CI
@@ -589,7 +588,7 @@ Consulted 2026-12-03. Quotes in this report are short; the documents are the aut
 | Tools download nothing; no decryption; executable never read | ✔ |
 | LEGAL, NOTICE, THIRD_PARTY_NOTICES, CONTRIBUTING, SECURITY, README updated | ✔ |
 | Non-affiliation, license scope, lawful copy, no sharing of outputs, trademarks, screenshots policy | ✔ |
-| Rights holder procedure | ✔ public issue and DMCA; ✘ private contact pending |
+| Rights holder procedure | ✔ private e-mail, public issue and DMCA |
 | Contribution provenance (PR template, DCO) | ✔ |
 | Free shop and MAX STATS decided | ✘ pending (F-02, F-03) |
 | Lawyer review of section 10 | ✘ pending |

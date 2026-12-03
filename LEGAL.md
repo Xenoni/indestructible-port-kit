@@ -80,8 +80,9 @@ works with, without logos or stylized marks, and their use implies no affiliatio
 
 If you hold rights in something this repository contains and you believe it shouldn't be here:
 
-1. Write to the maintainer through an issue with the **Rights holder request** template (it asks only
-   for what's needed, and you can keep details for a private channel), or use
+1. Write to the maintainer privately at **indestructible-kit@proton.me**, open an issue with the
+   **Rights holder request** template (issues are public: it asks only for what's needed, and you can
+   send the rest by e-mail), or use
    [GitHub's DMCA process](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
 2. Identify the material (file and lines, or commit) and the right you hold in it.
 

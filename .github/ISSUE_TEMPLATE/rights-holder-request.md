@@ -5,8 +5,9 @@ title: "Rights holder request: "
 labels: []
 ---
 
-<!-- This issue is public. Give only what is needed to find the material; the maintainer will offer a
-private channel for anything else. GitHub's DMCA process is also available:
+<!-- This issue is public. Give only what is needed to find the material, and send anything else to
+indestructible-kit@proton.me, which you can also use instead of this issue. GitHub's DMCA process is
+also available:
 https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy -->
 
 **Material** (file and lines, commit, release or issue):
