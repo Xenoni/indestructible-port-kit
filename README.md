@@ -9,10 +9,10 @@
 **Rebuild Indestructible from your own copy, and play it again on the phones and computers you have
 today.**
 
-A community preservation toolkit for Glu's 2013 vehicular combat game. It turns your copy of the iOS
-game into a Unity 6 project that builds for iPhone, Linux, Windows, macOS, Android and the web, with
-local multiplayer in place of the servers that were shut down. It is a set of tools, not the game: you
-bring the game, the kit rebuilds it on your own computer.
+An unofficial, cross-platform preservation toolkit for Glu Mobile's 2013 vehicular combat game,
+Indestructible. It turns your copy of the iOS game into a Unity 6 project that builds for iPhone, Linux,
+Windows, macOS, Android and the web, with local multiplayer in place of the servers that were shut
+down. It is a set of tools, not the game: you bring the game, the kit rebuilds it on your own computer.
 
 [![Policy checks](https://github.com/Xenoni/indestructible-port-kit/actions/workflows/policy.yml/badge.svg?branch=main)](https://github.com/Xenoni/indestructible-port-kit/actions/workflows/policy.yml)
 [![License: MIT (kit only)](https://img.shields.io/github/license/Xenoni/indestructible-port-kit?label=license%20%28kit%20only%29)](NOTICE.md)
