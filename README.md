@@ -33,9 +33,17 @@ sha256sum -c SHA256SUMS
 - Indestructible **3.0.1** for iOS (`com.glu.indesttm`), as an `.ipa` or the folder it unpacks to.
   Only the app's data is read. The game's executable is not used, so it may be encrypted.
 - [AssetRipper](https://github.com/AssetRipper/AssetRipper) **2.0.0** (build `1ac666f`). Another
-  version will name or write files differently, and the recipes will refuse them.
+  version will name or write files differently, and the recipes will refuse them. Download it from its
+  GitHub release and check it before unpacking; for Linux x64:
+
+  ```sh
+  echo "6f5d4352d36795b944243eb3ec790ec37dbca6d6756e52605bc8616e042d384e  AssetRipper_linux_x64.tar.xz" | sha256sum -c
+  ```
+
+  For other systems, compare with the SHA-256 that GitHub shows next to each file of the release.
 - **Unity 6000.6.10f1**, with the modules for the platforms you want to build.
-- Python 3.9 or newer, with [Pillow](https://pypi.org/project/pillow/) (`pip install pillow`).
+- Python 3.9 or newer, with [Pillow](https://pypi.org/project/pillow/) 11.3 or newer
+  (`pip install -r requirements.txt`).
 
 ## Making the project
 
@@ -53,6 +61,11 @@ You get `~/indestructible-port/ExportedProject` (open it with Unity 6000.6.10f1)
 project for the first time, which can take a long while.
 
 Leave out `--unity` to stop before the Unity step. The tool then prints the one command still to run.
+
+While it exports, AssetRipper runs a small web server on your computer (on a random port, reachable
+only from your computer). It doesn't check which page a request comes from, and an export empties the
+folder it writes to, so a malicious web page open at that moment could in principle use it. Don't
+browse the web during the minute or so the export takes.
 
 ### What it does
 
@@ -110,6 +123,8 @@ XTOOL_BETA=/path/to/xtool-2.0.0-beta.2-x86_64.AppImage ios/build_ios.sh \
 
 It needs:
 
+- the xtool 2.0.0-beta.2 AppImage from its GitHub release, checked:
+  `echo "512fce299d48b0c59e7bd32787a07ecd018d61a529ed17757b9019d709a667fd  xtool-x86_64.AppImage" | sha256sum -c`;
 - `xtool setup` done once, with your Apple account and the iOS SDK;
 - a clang that can target `arm64-apple-ios`; a Swift toolchain's has one;
 - Unity's iOS Build Support module.

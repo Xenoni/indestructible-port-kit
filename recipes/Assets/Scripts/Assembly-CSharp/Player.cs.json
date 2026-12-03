@@ -1,7 +1,7 @@
 {
  "path": "Assets/Scripts/Assembly-CSharp/Player.cs",
  "base": "d595a0f7bf1d42345fc10856c7495b6976ba9a99f4720f408ce4b1f67f2c2abc",
- "result": "79bba91178089ab4b04e3f855a946ba678b00fabd0b5f63731ad60e25c27529e",
+ "result": "c2aad3af43f054644ba8c3416a3223e98b923e69a3e900c2b64f9149f7eb9f96",
  "ops": [
   {
    "at": 4886,
@@ -258,7 +258,36 @@
     [
      2650,
      2656
+    ],
+    "// Port: saves can come from other people (SaveBackup's Restore folder), so no DTDs and no\n\t\t\t\t\t\t// external entities: a save that has them is refused like a damaged one.\n\t\t\t\t\t\tXmlReaderSettings settings",
+    [
+     1351,
+     1356
+    ],
+    "XmlReaderSettings",
+    [
+     1360,
+     1364
+    ],
+    "\t\t\t\t\t\tsettings.DtdProcessing = DtdProcessing.Prohibit;\n\t\t\t\t\t\tsettings",
+    [
+     "Assets/Scripts/Assembly-CSharp/ForcedUpdate.cs",
+     760,
+     768
+    ],
+    "\t\t\t\t\t\tusing (XmlReader reader = XmlReader.Create(cryptoStream, settings",
+    [
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5622,
+     5629
     ]
+   ]
+  },
+  {
+   "at": 5125,
+   "del": 1,
+   "ins": [
+    "reader"
    ]
   },
   {
@@ -266,8 +295,9 @@
    "del": 0,
    "ins": [
     [
-     9361,
-     9367
+     "Assets/Scripts/Assembly-CSharp/AIBossVehicleController.cs",
+     5985,
+     5994
     ]
    ]
   },

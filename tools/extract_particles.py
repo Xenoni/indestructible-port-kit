@@ -19,6 +19,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from recipes_common import UnsafePath, safe_path  # noqa: E402
+
 KIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 LEGACY = {"15": "emitter", "12": "animator", "26": "renderer"}  # Unity class IDs
 HEADER = re.compile(r"(?m)^(--- !u!\d+ &-?\d+.*\n)")
@@ -104,7 +107,7 @@ def describe(prefab, path, parts, materials):
 
 
 def extract(root, prefab, materials):
-    path = os.path.join(root, prefab)
+    path = safe_path(root, prefab)
     with open(path, encoding="utf-8", errors="replace") as f:
         text = f.read()
     pieces = HEADER.split(text)
@@ -160,7 +163,7 @@ def main():
     materials = guid_paths(root)
     items = []
     for prefab in prefabs:
-        with open(os.path.join(root, prefab), encoding="utf-8", errors="replace") as f:
+        with open(safe_path(root, prefab), encoding="utf-8", errors="replace") as f:
             if not re.search(r"(?m)^--- !u!15 ", f.read()):
                 continue
         items.extend(extract(root, prefab, materials))
@@ -174,4 +177,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except UnsafePath as error:
+        sys.exit("Stopped: %s. The kit's data may have been modified; get the kit again from its repository." % error)

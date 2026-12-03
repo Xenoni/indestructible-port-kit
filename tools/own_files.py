@@ -13,7 +13,7 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from recipes_common import for_kit, read_text, write_text  # noqa: E402
+from recipes_common import UnsafePath, for_kit, read_text, safe_path, write_text  # noqa: E402
 
 KIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TEXT = {".cs", ".json", ".asset", ".txt", ".meta", ".prefab", ".xml"}
@@ -37,9 +37,9 @@ def main():
     paths = listed()
     for rel in paths:
         if command == "install":
-            copy(os.path.join(FILES, rel), os.path.join(project, rel))
+            copy(safe_path(FILES, rel), safe_path(project, rel))
         else:
-            source, target = os.path.join(project, rel), os.path.join(FILES, rel)
+            source, target = safe_path(project, rel), safe_path(FILES, rel)
             if os.path.splitext(rel)[1] in TEXT:
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 write_text(target, for_kit(read_text(source)))
@@ -56,4 +56,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except UnsafePath as error:
+        sys.exit("Stopped: %s. The kit's data may have been modified; get the kit again from its repository." % error)

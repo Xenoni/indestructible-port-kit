@@ -17,6 +17,9 @@ import os
 import shutil
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from recipes_common import UnsafePath, safe_path  # noqa: E402
+
 KIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -30,7 +33,7 @@ def main():
 
     for old, new in moves["rename"].items():
         for suffix in ("", ".meta"):
-            source, target = os.path.join(root, old + suffix), os.path.join(root, new + suffix)
+            source, target = safe_path(root, old + suffix), safe_path(root, new + suffix)
             if os.path.exists(target) and not os.path.exists(source):
                 skipped += 1
             elif os.path.exists(source) and not os.path.exists(target):
@@ -41,7 +44,7 @@ def main():
                 missing += 1
 
     for source_rel, target_rel in moves["copy"].items():
-        source, target = os.path.join(root, source_rel), os.path.join(root, target_rel)
+        source, target = safe_path(root, source_rel), safe_path(root, target_rel)
         if os.path.exists(target):
             skipped += 1
         elif os.path.exists(source):
@@ -53,7 +56,7 @@ def main():
 
     for rel in moves["delete"]:
         for suffix in ("", ".meta"):
-            path = os.path.join(root, rel + suffix)
+            path = safe_path(root, rel + suffix)
             if os.path.exists(path):
                 os.remove(path)
                 done += 1
@@ -66,4 +69,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except UnsafePath as error:
+        sys.exit("Stopped: %s. The kit's data may have been modified; get the kit again from its repository." % error)

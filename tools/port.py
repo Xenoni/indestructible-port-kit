@@ -43,6 +43,11 @@ def step(title):
     print("\n== " + title, flush=True)
 
 
+# The app unpacks to under 300 MB. Anything far bigger isn't the game (or is a zip bomb): refuse it
+# before writing anything.
+MAX_APP_BYTES = 2 * 1024 ** 3
+
+
 def check_info(info):
     if info.get("CFBundleIdentifier") != BUNDLE_ID or info.get("CFBundleVersion") != VERSION:
         sys.exit("This is not Indestructible %s (found %s %s)."
@@ -60,6 +65,10 @@ def stage_from_ipa(ipa, stage):
         app = plists[0][:-len("Info.plist")]
         executable = app + check_info(plistlib.loads(archive.read(plists[0])))
         target = os.path.realpath(stage)
+        # zipfile never writes more than the size an entry declares, so this bounds what is written.
+        total = sum(i.file_size for i in archive.infolist() if i.filename.startswith(app) and i.filename != executable)
+        if total > MAX_APP_BYTES:
+            sys.exit("The app in %s unpacks to %d MB, far more than the game; is it the right file?" % (ipa, total // 2 ** 20))
         for name in names:
             if not name.startswith(app) or name == executable or name.endswith("/"):
                 continue
@@ -88,21 +97,41 @@ def stage_from_folder(folder, stage):
     source = candidates[0]
     with open(os.path.join(source, "Info.plist"), "rb") as f:
         executable = check_info(plistlib.load(f))
+    # The app has no links; following one could copy (and export) files from elsewhere on the computer.
+    total = 0
+    for here, dirs, files in os.walk(source):
+        for name in dirs + files:
+            path = os.path.join(here, name)
+            if os.path.islink(path):
+                sys.exit("%s is a link; the game's app has none. Unpack the IPA again." % path)
+            if name in files:
+                total += os.path.getsize(path)
+    if total > MAX_APP_BYTES:
+        sys.exit("%s holds %d MB, far more than the game; is it the right folder?" % (source, total // 2 ** 20))
     app = os.path.join(stage, os.path.basename(source.rstrip("/")))
     shutil.copytree(source, app, ignore=lambda d, names: [executable] if d == source else [])
     artwork = os.path.join(folder, "iTunesArtwork")
     return app, artwork if os.path.isfile(artwork) else None
 
 
+def png_width(path):
+    """Width from a PNG's IHDR, which Apple's iOS PNGs put after an extra CgBI chunk; 0 if not a PNG."""
+    with open(path, "rb") as f:
+        head = f.read(64)
+    at = head.find(b"IHDR")
+    if not head.startswith(b"\x89PNG\r\n\x1a\n") or at < 0 or len(head) < at + 8:
+        return 0
+    return int.from_bytes(head[at + 4:at + 8], "big")
+
+
 def fallback_artwork(app):
     """The largest Icon*.png of the app, for copies that come without iTunesArtwork."""
-    from PIL import Image  # noqa: PLC0415 (Pillow is only needed from here on)
     best, size = None, 0
-    for name in os.listdir(app):
+    for name in sorted(os.listdir(app)):
         if name.lower().startswith("icon") and name.endswith(".png"):
-            with Image.open(os.path.join(app, name)) as image:
-                if image.width > size:
-                    best, size = os.path.join(app, name), image.width
+            width = png_width(os.path.join(app, name))
+            if width > size:
+                best, size = os.path.join(app, name), width
     return best
 
 
@@ -166,6 +195,10 @@ def main():
     parser.add_argument("--out", required=True, help="new folder for the project")
     parser.add_argument("--unity", help="Unity 6000.6.10f1 editor executable, for the last step")
     args = parser.parse_args()
+    # AssetRipper and Unity run from other folders, so every path is made absolute first.
+    for name in ("game", "assetripper", "out", "unity"):
+        if getattr(args, name):
+            setattr(args, name, os.path.abspath(os.path.expanduser(getattr(args, name))))
     if os.path.exists(args.out) and os.listdir(args.out):
         sys.exit("%s isn't empty; give a new folder." % args.out)
     os.makedirs(args.out, exist_ok=True)

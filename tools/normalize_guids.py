@@ -16,6 +16,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from recipes_common import UnsafePath, safe_path  # noqa: E402
+
 GUID_LINE = re.compile(r"^guid: ([0-9a-f]{32})$", re.M)
 ANY_GUID = re.compile(rb"\b[0-9a-f]{32}\b")
 TIME_CREATED = re.compile(rb"^timeCreated: \d+$", re.M)
@@ -35,7 +38,7 @@ def main():
 
     mapping = {}
     for rel, guid in wanted.items():
-        meta = os.path.join(root, rel + ".meta")
+        meta = safe_path(root, rel + ".meta")
         if not os.path.isfile(meta):
             continue
         with open(meta, errors="replace") as f:
@@ -61,4 +64,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except UnsafePath as error:
+        sys.exit("Stopped: %s. The kit's data may have been modified; get the kit again from its repository." % error)

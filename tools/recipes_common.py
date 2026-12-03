@@ -6,6 +6,7 @@ recipe can point at "token N" of a file. Files are read as UTF-8 with surrogate 
 sequence survives a round trip unchanged.
 """
 import hashlib
+import os
 import re
 
 TOKEN = re.compile(r"\s+|[A-Za-z_][A-Za-z0-9_]*|\d+(?:\.\d+)?[fF]?|.", re.S)
@@ -23,6 +24,29 @@ def read_text(path):
 def write_text(path, text):
     with open(path, "wb") as f:
         f.write(text.encode("utf-8", "surrogateescape"))
+
+
+class UnsafePath(ValueError):
+    """A path from the kit's data that would leave the folder it names a file in."""
+
+
+def safe_path(root, rel):
+    """root/rel for a path taken from the kit's data (recipes, data/*.json, data/*.txt).
+
+    The kit's data only ever names files inside the project, so a path that is empty, absolute, has a
+    drive or a ".." part, or resolves (through links) outside root is refused: a modified kit must not
+    be able to write, copy or delete anything else on the user's computer.
+    """
+    if not isinstance(rel, str) or not rel:
+        raise UnsafePath("path outside the project: %r" % (rel,))
+    parts = rel.replace("\\", "/").split("/")
+    if os.path.isabs(rel) or rel[:1] in ("/", "\\") or re.match(r"^[A-Za-z]:", rel) or ".." in parts:
+        raise UnsafePath("path outside the project: %r" % rel)
+    base = os.path.realpath(root)
+    real = os.path.realpath(os.path.join(base, rel))
+    if not real.startswith(base + os.sep):
+        raise UnsafePath("path outside the project: %r" % rel)
+    return os.path.join(root, rel)
 
 
 def for_kit(text):

@@ -16,7 +16,10 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from recipes_common import read_text, sha256_text, tokenize, write_text  # noqa: E402
+from recipes_common import UnsafePath, read_text, safe_path, sha256_text, tokenize, write_text  # noqa: E402
+
+# Copies from another file of the export are only taken from code, as make_recipes.py makes them.
+CODE_FILES = (".cs", ".shader")
 
 
 class Export:
@@ -26,7 +29,7 @@ class Export:
 
     def tokens(self, rel):
         if rel not in self.cache:
-            self.cache[rel] = tokenize(read_text(os.path.join(self.root, rel)))[0]
+            self.cache[rel] = tokenize(read_text(safe_path(self.root, rel)))[0]
         return self.cache[rel]
 
 
@@ -45,6 +48,8 @@ def apply_ops(rel, export, ops):
                 continue
             if len(piece) == 3:
                 other, start, end = piece
+                if not isinstance(other, str) or not other.endswith(CODE_FILES):
+                    raise ValueError("copy from a file that isn't code: %r" % (other,))
                 source = export.tokens(other)
             else:
                 start, end = piece
@@ -71,7 +76,7 @@ def main():
             with open(os.path.join(folder, name), encoding="utf-8") as f:
                 recipe = json.load(f)
             rel = recipe["path"]
-            path = os.path.join(root, rel)
+            path = safe_path(root, rel)
             if not os.path.isfile(path):
                 print("missing: %s" % rel)
                 failed += 1
@@ -104,4 +109,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except UnsafePath as error:
+        sys.exit("Stopped: %s. The kit's data may have been modified; get the kit again from its repository." % error)

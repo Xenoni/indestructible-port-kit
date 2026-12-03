@@ -1,0 +1,4 @@
+# Python packages the kit needs: pip install -r requirements.txt
+# The kit opens images from the game copy it is given, so it asks for a recent Pillow: older ones
+# have had security fixes in their image decoders.
+pillow>=11.3
