@@ -304,11 +304,19 @@ internal class LanPhotonPeer
 			}
 			else if (item.FrameType == LanWire.OperationResponse)
 			{
-				Listener.OnOperationResponse(DecodeResponse(item.Payload));
+				OperationResponse response = Decode(item.Payload, DecodeResponse);
+				if (response != null)
+				{
+					Listener.OnOperationResponse(response);
+				}
 			}
 			else if (item.FrameType == LanWire.Event)
 			{
-				Listener.OnEvent(DecodeEvent(item.Payload));
+				EventData photonEvent = Decode(item.Payload, DecodeEvent);
+				if (photonEvent != null)
+				{
+					Listener.OnEvent(photonEvent);
+				}
 			}
 			return !_incoming.IsEmpty;
 		}
@@ -367,10 +375,31 @@ internal class LanPhotonPeer
 		return Send(LanWire.Frame(LanWire.Operation, content));
 	}
 
+	// A message that is malformed, or that LanWire.CheckPayload refuses, is logged and dropped: it can only
+	// come from a broken or hostile peer, and the game would fail on it anyway.
+	private static T Decode<T>(byte[] payload, Func<byte[], T> decode) where T : class
+	{
+		try
+		{
+			return decode(payload);
+		}
+		catch (Exception ex)
+		{
+			if (!(ex is InvalidDataException) && !(ex is InvalidCastException) && !(ex is NullReferenceException) && !(ex is ArgumentException) && !(ex is IndexOutOfRangeException))
+			{
+				throw;
+			}
+			UnityEngine.Debug.LogWarning("[LAN] dropped a message from the host: " + ex.Message);
+			return null;
+		}
+	}
+
 	// Main thread, in order: PhotonPlayer / PhotonViewID values resolve against the game's current state.
+	// The frame itself is built by the room server from plain values and packed byte[]s, so it never holds
+	// custom types; the packed values do, and LanWire.UnpackValue checks them too.
 	private static OperationResponse DecodeResponse(byte[] payload)
 	{
-		Hashtable content = LanWire.ReadTable(payload);
+		Hashtable content = LanWire.ReadTable(payload, false);
 		OperationResponse response = new OperationResponse();
 		response.OperationCode = (byte)content[(byte)0];
 		response.ReturnCode = (short)content[(byte)1];
@@ -389,7 +418,7 @@ internal class LanPhotonPeer
 
 	private static EventData DecodeEvent(byte[] payload)
 	{
-		Hashtable content = LanWire.ReadTable(payload);
+		Hashtable content = LanWire.ReadTable(payload, false);
 		EventData photonEvent = new EventData();
 		photonEvent.Code = (byte)content[(byte)0];
 		photonEvent.Parameters = LanWire.ToParameters(content[(byte)1] as Hashtable);

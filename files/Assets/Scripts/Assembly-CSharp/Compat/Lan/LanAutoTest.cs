@@ -122,7 +122,7 @@ public class LanAutoTest : MonoBehaviour
 			}
 			yield return null;
 		}
-		Log("done: " + Summary());
+		Log("done: " + Summary() + " deepestPayload=" + LanWire.DeepestAccepted);
 		Application.Quit(0);
 	}
 

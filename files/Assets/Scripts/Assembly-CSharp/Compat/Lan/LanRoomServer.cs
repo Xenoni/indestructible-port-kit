@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
+using System.IO;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading;
@@ -15,17 +16,35 @@ using System.Threading;
 // logic thread fed by a queue, so it needs no locks.
 //
 // Anyone on the network can connect while a match is hosted, so the server limits what a connection can
-// cost: a few connections at once, a Hello within seconds, silence of at most 30 s (clients ping every
-// second), small frames, and a bounded send queue for clients that stop reading.
+// cost: a few connections at once and per address, a whole Hello within seconds, a whole frame at least
+// every 30 s (clients ping every second), small frames, payloads checked before they are deserialized
+// (LanWire.CheckPayload), a bounded send queue for clients that stop reading, and a bounded event cache
+// and property tables per room. A client that breaks a limit is dropped.
 internal class LanRoomServer
 {
 	private const int MaxConnections = 16;
+
+	// Per remote address. Connections from this device (the host itself) don't count.
+	private const int MaxConnectionsPerAddress = 4;
 
 	private const int HelloTimeoutMs = 5000;
 
 	private const int IdleTimeoutMs = 30000;
 
+	// The game's Hello is a few dozen bytes.
+	private const int MaxHelloLength = 1024;
+
 	private const int MaxQueuedFrames = 4096;
+
+	// The room's event cache (buffered RPCs, network instantiation): a whole match stays far below these.
+	private const int MaxCachedEvents = 2048;
+
+	private const long MaxCachedBytes = 8L * 1024 * 1024;
+
+	// Per property table (the room's, and each player's).
+	private const int MaxPropertyKeys = 256;
+
+	private const int MaxPropertyBytes = 64 * 1024;
 
 	private class Client
 	{
@@ -47,6 +66,17 @@ internal class LanRoomServer
 		public int ActorNr;
 
 		public bool Closed;
+
+		// Remote address, for the per-address limit; null for this device's own connections.
+		public string RemoteAddress;
+
+		// LanPhotonPeer.LocalMs() when it connected, and when its last whole frame arrived. The watchdog
+		// closes it when the Hello or the next frame is late, however slowly the bytes trickle in.
+		public int ConnectedMs;
+
+		public int LastFrameMs;
+
+		public volatile bool Greeted;
 
 		public void Send(byte[] frame)
 		{
@@ -87,6 +117,9 @@ internal class LanRoomServer
 		public Hashtable Summary;
 
 		public byte[] Frame;
+
+		// What it costs to keep: the size of the operation that raised it.
+		public int Bytes;
 	}
 
 	private class LanRoom
@@ -101,6 +134,13 @@ internal class LanRoomServer
 
 		public readonly List<CachedEvent> Cache = new List<CachedEvent>();
 
+		public long CachedBytes;
+
+		// Largest the cache got, logged when the room closes.
+		public int PeakCachedEvents;
+
+		public long PeakCachedBytes;
+
 		public int NextActorNr = 1;
 
 		public bool AutoCleanUp;
@@ -110,7 +150,7 @@ internal class LanRoomServer
 			get
 			{
 				// Property values arrive packed (LanWire.Pack); these two are plain bytes and bools.
-				object value = LanWire.UnpackValue(Properties[byte.MaxValue]);
+				object value = LanWire.UnpackPlainValue(Properties[byte.MaxValue]);
 				return (value is byte) ? (byte)value : (byte)0;
 			}
 		}
@@ -119,7 +159,7 @@ internal class LanRoomServer
 		{
 			get
 			{
-				object value = LanWire.UnpackValue(Properties[(byte)253]);
+				object value = LanWire.UnpackPlainValue(Properties[(byte)253]);
 				return !(value is bool) || (bool)value;
 			}
 		}
@@ -132,6 +172,15 @@ internal class LanRoomServer
 		public byte Type;
 
 		public byte[] Payload;
+	}
+
+	// A client that broke one of the limits; Handle drops it.
+	private class LimitException : Exception
+	{
+		public LimitException(string message)
+			: base(message)
+		{
+		}
 	}
 
 	// Photon return codes NetworkingPeer knows.
@@ -158,6 +207,11 @@ internal class LanRoomServer
 	private int _nextClientId;
 
 	private int _connectionCount;
+
+	// Every open connection, greeted or not, for the watchdog and the per-address limit.
+	private readonly ConcurrentDictionary<int, Client> _connections = new ConcurrentDictionary<int, Client>();
+
+	private Timer _watchdog;
 
 	private string _advertisedAddress;
 
@@ -189,6 +243,7 @@ internal class LanRoomServer
 		_listener = new TcpListener(IPAddress.Any, port);
 		_listener.Start();
 		_running = true;
+		_watchdog = new Timer(Watchdog, null, 1000, 1000);
 		StartThread(AcceptLoop, "LanRoomServer accept");
 		StartThread(LogicLoop, "LanRoomServer logic");
 		UnityEngine.Debug.Log("[LAN] room server listening on " + advertisedAddress + ":" + port);
@@ -201,6 +256,7 @@ internal class LanRoomServer
 			return;
 		}
 		_running = false;
+		_watchdog.Dispose();
 		try
 		{
 			_listener.Stop();
@@ -246,13 +302,31 @@ internal class LanRoomServer
 				}
 				continue;
 			}
+			string remote = RemoteAddressOf(tcp);
+			if (remote != null && ConnectionsFrom(remote) >= MaxConnectionsPerAddress)
+			{
+				Interlocked.Decrement(ref _connectionCount);
+				UnityEngine.Debug.LogWarning("[LAN] connection refused: " + MaxConnectionsPerAddress + " already open from " + remote);
+				try
+				{
+					tcp.Close();
+				}
+				catch (Exception)
+				{
+				}
+				continue;
+			}
 			tcp.NoDelay = true;
-			tcp.ReceiveTimeout = HelloTimeoutMs;
+			tcp.ReceiveTimeout = IdleTimeoutMs;
 			tcp.SendTimeout = IdleTimeoutMs;
 			Client client = new Client();
 			client.Id = Interlocked.Increment(ref _nextClientId);
 			client.Tcp = tcp;
 			client.Stream = tcp.GetStream();
+			client.RemoteAddress = remote;
+			client.ConnectedMs = LanPhotonPeer.LocalMs();
+			client.LastFrameMs = client.ConnectedMs;
+			_connections[client.Id] = client;
 			try
 			{
 				client.LocalAddress = ((IPEndPoint)tcp.Client.LocalEndPoint).Address.ToString();
@@ -266,28 +340,90 @@ internal class LanRoomServer
 		}
 	}
 
+	// null for connections from this device.
+	private static string RemoteAddressOf(TcpClient tcp)
+	{
+		try
+		{
+			IPEndPoint remote = (IPEndPoint)tcp.Client.RemoteEndPoint;
+			IPEndPoint local = (IPEndPoint)tcp.Client.LocalEndPoint;
+			if (IPAddress.IsLoopback(remote.Address) || remote.Address.Equals(local.Address))
+			{
+				return null;
+			}
+			return remote.Address.ToString();
+		}
+		catch (Exception)
+		{
+			return "unknown";
+		}
+	}
+
+	private int ConnectionsFrom(string remote)
+	{
+		int count = 0;
+		foreach (Client client in _connections.Values)
+		{
+			if (client.RemoteAddress == remote)
+			{
+				count++;
+			}
+		}
+		return count;
+	}
+
+	// Once a second: closes connections whose Hello, or next whole frame, is late.
+	private void Watchdog(object state)
+	{
+		int now = LanPhotonPeer.LocalMs();
+		foreach (Client client in _connections.Values)
+		{
+			string late = null;
+			if (!client.Greeted && now - client.ConnectedMs > HelloTimeoutMs)
+			{
+				late = "no Hello";
+			}
+			else if (client.Greeted && now - Volatile.Read(ref client.LastFrameMs) > IdleTimeoutMs)
+			{
+				late = "nothing";
+			}
+			if (late != null)
+			{
+				Client removed;
+				_connections.TryRemove(client.Id, out removed);
+				UnityEngine.Debug.LogWarning("[LAN] closing connection " + client.Id + " (" + (client.RemoteAddress ?? "this device") + "): " + late + " in time");
+				try
+				{
+					client.Tcp.Close();
+				}
+				catch (Exception)
+				{
+				}
+			}
+		}
+	}
+
 	private void ReaderLoop(Client client)
 	{
-		bool greeted = false;
 		try
 		{
 			while (_running)
 			{
 				byte type;
 				byte[] payload;
-				if (!LanWire.ReadFrame(client.Stream, out type, out payload, LanWire.MaxClientFrameLength))
+				if (!LanWire.ReadFrame(client.Stream, out type, out payload, client.Greeted ? LanWire.MaxClientFrameLength : MaxHelloLength))
 				{
 					break;
 				}
-				if (!greeted)
+				Volatile.Write(ref client.LastFrameMs, LanPhotonPeer.LocalMs());
+				if (!client.Greeted)
 				{
 					// The game's client always opens with Hello; anything else isn't the game.
 					if (type != LanWire.Hello)
 					{
 						break;
 					}
-					greeted = true;
-					client.Tcp.ReceiveTimeout = IdleTimeoutMs;
+					client.Greeted = true;
 				}
 				if (type == LanWire.Ping)
 				{
@@ -304,6 +440,8 @@ internal class LanRoomServer
 		catch (Exception)
 		{
 		}
+		Client removed;
+		_connections.TryRemove(client.Id, out removed);
 		Interlocked.Decrement(ref _connectionCount);
 		Enqueue(client, 0, null);
 	}
@@ -370,27 +508,56 @@ internal class LanRoomServer
 		{
 			return;
 		}
-		switch (work.Type)
+		try
 		{
-		case 0:
+			switch (work.Type)
+			{
+			case 0:
+				Drop(client);
+				break;
+			case LanWire.Hello:
+			{
+				if (_clients.Contains(client))
+				{
+					throw new LimitException("a second Hello");
+				}
+				// The room server never needs the game's custom types (see LanWire.Pack).
+				Hashtable hello = LanWire.ReadTable(work.Payload, false);
+				client.GameRole = hello != null && "game".Equals(hello["role"]);
+				_clients.Add(client);
+				client.Send(LanWire.Frame(LanWire.Welcome, (byte[])null));
+				break;
+			}
+			case LanWire.Operation:
+			{
+				Hashtable content = LanWire.ReadTable(work.Payload, false);
+				if (content == null || !(content[(byte)0] is byte))
+				{
+					throw new LimitException("an operation without its code");
+				}
+				byte opCode = (byte)content[(byte)0];
+				Hashtable parameters = (content[(byte)1] as Hashtable) ?? new Hashtable();
+				HandleOperation(client, opCode, parameters, work.Payload.Length);
+				break;
+			}
+			}
+		}
+		catch (Exception ex)
+		{
+			// A malformed operation (a missing or mistyped parameter) is refused like a broken limit.
+			if (!(ex is LimitException) && !(ex is InvalidDataException) && !(ex is InvalidCastException) && !(ex is NullReferenceException) && !(ex is ArgumentException))
+			{
+				throw;
+			}
+			UnityEngine.Debug.LogWarning("[LAN] dropping connection " + client.Id + " (" + (client.RemoteAddress ?? "this device") + "): " + ex.Message);
 			Drop(client);
-			break;
-		case LanWire.Hello:
-		{
-			Hashtable hello = LanWire.ReadTable(work.Payload);
-			client.GameRole = hello != null && "game".Equals(hello["role"]);
-			_clients.Add(client);
-			client.Send(LanWire.Frame(LanWire.Welcome, (byte[])null));
-			break;
-		}
-		case LanWire.Operation:
-		{
-			Hashtable content = LanWire.ReadTable(work.Payload);
-			byte opCode = (byte)content[(byte)0];
-			Hashtable parameters = (content[(byte)1] as Hashtable) ?? new Hashtable();
-			HandleOperation(client, opCode, parameters);
-			break;
-		}
+			try
+			{
+				client.Tcp.Close();
+			}
+			catch (Exception)
+			{
+			}
 		}
 	}
 
@@ -420,7 +587,7 @@ internal class LanRoomServer
 		return LanWire.Frame(LanWire.Event, content);
 	}
 
-	private void HandleOperation(Client client, byte opCode, Hashtable p)
+	private void HandleOperation(Client client, byte opCode, Hashtable p, int size)
 	{
 		switch (opCode)
 		{
@@ -468,7 +635,7 @@ internal class LanRoomServer
 			Respond(client, opCode, 0, null, null);
 			break;
 		case 253:
-			RaiseEvent(client, p);
+			RaiseEvent(client, p, size);
 			break;
 		case 252:
 			SetProperties(client, p);
@@ -587,6 +754,14 @@ internal class LanRoomServer
 	private void EnterRoom(Client client, byte opCode, Hashtable p)
 	{
 		string name = p[byte.MaxValue] as string;
+		// Checked before anything changes, so a refused join leaves no room or actor behind.
+		Hashtable actorProperties = new Hashtable();
+		Hashtable joining = p[(byte)249] as Hashtable;
+		if (joining != null)
+		{
+			MergeProperties(actorProperties, joining);
+		}
+		CheckPropertyTable(actorProperties);
 		LanRoom room;
 		if (opCode == 227)
 		{
@@ -602,6 +777,7 @@ internal class LanRoomServer
 			{
 				MergeProperties(room.Properties, properties);
 			}
+			CheckPropertyTable(room.Properties);
 			object cleanUp = p[(byte)241];
 			room.AutoCleanUp = cleanUp is bool && (bool)cleanUp;
 			_rooms[name] = room;
@@ -620,12 +796,6 @@ internal class LanRoomServer
 		client.Room = room;
 		client.ActorNr = actorNr;
 		room.Actors[actorNr] = client;
-		Hashtable actorProperties = new Hashtable();
-		Hashtable joining = p[(byte)249] as Hashtable;
-		if (joining != null)
-		{
-			MergeProperties(actorProperties, joining);
-		}
 		room.ActorProperties[actorNr] = actorProperties;
 		UpdateActorCount();
 
@@ -666,13 +836,13 @@ internal class LanRoomServer
 		room.ActorProperties.Remove(actorNr);
 		if (room.AutoCleanUp)
 		{
-			room.Cache.RemoveAll((CachedEvent e) => e.Sender == actorNr);
+			RemoveCached(room, (CachedEvent e) => e.Sender == actorNr);
 		}
 		UpdateActorCount();
 		if (room.Actors.Count == 0)
 		{
 			_rooms.Remove(room.Name);
-			UnityEngine.Debug.Log("[LAN] room " + room.Name + " closed");
+			UnityEngine.Debug.Log("[LAN] room " + room.Name + " closed (event cache peak: " + room.PeakCachedEvents + " events, " + room.PeakCachedBytes / 1024 + " KB)");
 			return;
 		}
 		Hashtable leave = new Hashtable();
@@ -686,7 +856,7 @@ internal class LanRoomServer
 		UnityEngine.Debug.Log("[LAN] actor " + actorNr + " left " + room.Name);
 	}
 
-	private void RaiseEvent(Client client, Hashtable p)
+	private void RaiseEvent(Client client, Hashtable p, int size)
 	{
 		LanRoom room = client.Room;
 		if (room == null)
@@ -706,11 +876,11 @@ internal class LanRoomServer
 		case 6:
 			// RemoveCache / RemoveFromRoomCache: code 0 means any code; targets filter by sender; data, when
 			// given, must be contained in the cached event's data.
-			room.Cache.RemoveAll((CachedEvent e) => (code == 0 || e.Code == code) && (targets == null || Array.IndexOf(targets, e.Sender) >= 0) && (data == null || Contains(e.Summary, summary)));
+			RemoveCached(room, (CachedEvent e) => (code == 0 || e.Code == code) && (targets == null || Array.IndexOf(targets, e.Sender) >= 0) && (data == null || Contains(e.Summary, summary)));
 			return;
 		case 7:
 			// RemoveFromRoomCacheForActorsLeft.
-			room.Cache.RemoveAll((CachedEvent e) => e.Sender != 0 && !room.Actors.ContainsKey(e.Sender));
+			RemoveCached(room, (CachedEvent e) => e.Sender != 0 && !room.Actors.ContainsKey(e.Sender));
 			return;
 		}
 		Hashtable ev = new Hashtable();
@@ -720,7 +890,14 @@ internal class LanRoomServer
 		if (cache == 1 || cache == 2 || cache == 4 || cache == 5)
 		{
 			// AddToRoomCacheGlobal (5) belongs to the room and stays when the sender leaves.
-			room.Cache.Add(new CachedEvent { Sender = (cache == 5) ? 0 : client.ActorNr, Code = code, Summary = summary, Frame = frame });
+			if (room.Cache.Count >= MaxCachedEvents || room.CachedBytes + size > MaxCachedBytes)
+			{
+				throw new LimitException("the room's event cache is full (" + room.Cache.Count + " events, " + room.CachedBytes / 1024 + " KB)");
+			}
+			room.Cache.Add(new CachedEvent { Sender = (cache == 5) ? 0 : client.ActorNr, Code = code, Summary = summary, Frame = frame, Bytes = size });
+			room.CachedBytes += size;
+			room.PeakCachedEvents = Math.Max(room.PeakCachedEvents, room.Cache.Count);
+			room.PeakCachedBytes = Math.Max(room.PeakCachedBytes, room.CachedBytes);
 		}
 		if (targets != null)
 		{
@@ -792,20 +969,17 @@ internal class LanRoomServer
 			return;
 		}
 		int target = (p[(byte)254] is int) ? (int)p[(byte)254] : 0;
-		if (target > 0)
+		Hashtable table = room.Properties;
+		if (target > 0 && !room.ActorProperties.TryGetValue(target, out table))
 		{
-			Hashtable actorProperties;
-			if (!room.ActorProperties.TryGetValue(target, out actorProperties))
-			{
-				Respond(client, 252, -2, "No such actor", null);
-				return;
-			}
-			MergeProperties(actorProperties, properties);
+			Respond(client, 252, -2, "No such actor", null);
+			return;
 		}
-		else
-		{
-			MergeProperties(room.Properties, properties);
-		}
+		// Merged into a copy first, so a refused change leaves the table as it was.
+		Hashtable merged = new Hashtable(table);
+		MergeProperties(merged, properties);
+		CheckPropertyTable(merged);
+		MergeProperties(table, properties);
 		Respond(client, 252, 0, null, null);
 		bool broadcast = p[(byte)250] is bool && (bool)p[(byte)250];
 		if (!broadcast)
@@ -824,6 +998,48 @@ internal class LanRoomServer
 				actor.Send(frame);
 			}
 		}
+	}
+
+	private static void RemoveCached(LanRoom room, Predicate<CachedEvent> match)
+	{
+		room.Cache.RemoveAll((CachedEvent e) =>
+		{
+			if (!match(e))
+			{
+				return false;
+			}
+			room.CachedBytes -= e.Bytes;
+			return true;
+		});
+	}
+
+	// Values arrive packed (byte[]); keys are short strings or bytes.
+	private static void CheckPropertyTable(Hashtable table)
+	{
+		if (table.Count > MaxPropertyKeys)
+		{
+			throw new LimitException("a property table of " + table.Count + " keys");
+		}
+		long bytes = 0;
+		foreach (DictionaryEntry entry in table)
+		{
+			bytes += SizeOf(entry.Key) + SizeOf(entry.Value);
+		}
+		if (bytes > MaxPropertyBytes)
+		{
+			throw new LimitException("a property table of " + bytes / 1024 + " KB");
+		}
+	}
+
+	private static int SizeOf(object value)
+	{
+		byte[] bytes = value as byte[];
+		if (bytes != null)
+		{
+			return bytes.Length;
+		}
+		string text = value as string;
+		return (text != null) ? text.Length * 2 : 8;
 	}
 
 	// A null value removes the key, as in Photon.
