@@ -42,7 +42,6 @@ kit *does* and from the model the project rests on:
 
 **Pending maintainer decisions:**
 - the free shop and the MAX STATS button (F-02, F-03);
-- enabling GitHub Actions and requiring its checks (F-13);
 - a private contact address for rights holders (F-14);
 - optionally, hashing the asset names in `data/` (F-06);
 - and getting a lawyer's view on the points in section 10.
@@ -61,7 +60,7 @@ kit *does* and from the model the project rests on:
 | F-10 | Use of the "Indestructible" name and other marks | Low | Mitigated (disclaimers, policy) |
 | F-11 | Content checker too weak (exact lines, recipes only) | Medium | **Fixed** |
 | F-12 | No automated barrier against committing game files | Medium | **Fixed** (hook, CI, `.gitignore`) |
-| F-13 | Actions disabled, so the new checks don't run on GitHub yet | Medium | Maintainer decision |
+| F-13 | Actions disabled, so the new checks didn't run on GitHub | Medium | **Fixed** (2026-12-03) |
 | F-14 | Missing legal documents, takedown procedure, contribution provenance | Medium | **Fixed**; private contact pending |
 | F-15 | No DRM circumvention, decryption or download of copies | Informational | Verified |
 
@@ -338,7 +337,7 @@ Levels:
 - **After:** an extended `.gitignore`, plus `tools/check_repo.py`, which runs in the pre-commit hook
   and in CI. It also catches renamed, compressed, Base64-encoded and LFS-stored material.
 
-### F-13 — GitHub Actions is disabled, so the new checks don't run on GitHub (Medium, pending)
+### F-13 — GitHub Actions was disabled, so the new checks didn't run on GitHub (Medium, fixed)
 
 - **The problem:** Actions was turned off on purpose during the security audit (no workflows then).
   The new workflow `.github/workflows/policy.yml` does nothing until Actions is enabled. Branch
@@ -348,7 +347,17 @@ Levels:
      read-only default token permissions.
   2. Add the workflow's jobs `Kit files and history`, `Secrets (gitleaks)`, `Dependency licenses` and,
      for pull requests, `Contribution sign-off (DCO)` as required status checks on `main`.
-- **Status:** maintainer decision. It changes repository settings and lets workflows run code.
+- **Status:** fixed on 2026-12-03, after this audit was published.
+  - Actions is enabled. Only GitHub-owned actions are allowed, and every action must be pinned to a
+    full commit SHA.
+  - The default token is read-only, and workflows can't approve pull requests.
+  - Workflows from outside contributors' pull requests need the maintainer's approval before they run.
+  - A manual run of the workflow on `b31d8c4` passed `Kit files and history`, `Secrets (gitleaks)`
+    and `Dependency licenses`. `Contribution sign-off (DCO)` and `Release assets` were skipped, since
+    they run only on pull requests and releases.
+  - Branch protection on `main` requires the four checks, with the branch up to date, on top of
+    code-owner review.
+  - Administrators can still push directly (`enforce_admins` is off), which bypasses the checks.
 
 ### F-14 — Legal documents, takedown procedure and provenance (Medium, fixed; one item pending)
 
@@ -450,7 +459,7 @@ Not run:
    - For both: change the port, regenerate with the maintainer tools, run `check_recipes.py` and the
      pipeline.
 2. **Enable Actions** with SHA pinning and read-only defaults, and make the policy jobs required
-   checks on `main` (F-13).
+   checks on `main` (F-13). Done on 2026-12-03.
 3. **Add a private contact** for rights holders to `LEGAL.md` (F-14).
 4. **Enable the pre-commit hook** in every maintainer clone (`git config core.hooksPath .githooks`).
 5. **Before each release,** run `check_recipes.py` on a fresh local export, then `check_repo.py`, then
@@ -575,8 +584,8 @@ Consulted 2026-12-03. Quotes in this report are short; the documents are the aut
 | Checker detects exact, reformatted, renamed, cut-up and prose copies | ✔ tests + real-sample injection |
 | `.gitignore` covers copies, exports, projects, builds, archives, media, keys | ✔ |
 | Pre-commit hook available | ✔ (enable per clone) |
-| CI workflow: policy, history, tests, secrets, licenses, DCO, release verification | ✔ written; ✘ not running until Actions is enabled |
-| Required status checks on `main` | ✘ pending (F-13) |
+| CI workflow: policy, history, tests, secrets, licenses, DCO, release verification | ✔ running since 2026-12-03 |
+| Required status checks on `main` | ✔ since 2026-12-03 (F-13) |
 | Tools download nothing; no decryption; executable never read | ✔ |
 | LEGAL, NOTICE, THIRD_PARTY_NOTICES, CONTRIBUTING, SECURITY, README updated | ✔ |
 | Non-affiliation, license scope, lawful copy, no sharing of outputs, trademarks, screenshots policy | ✔ |
