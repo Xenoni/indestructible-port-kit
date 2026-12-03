@@ -11,6 +11,9 @@ take a little while. Fixes go into the next release, and the report is credited 
 
 Only the latest release is supported.
 
+Questions about rights in the game, licensing or takedown requests aren't security problems: see
+"Rights holder requests" in [LEGAL.md](LEGAL.md).
+
 ## What is in scope
 
 - The kit's tools (`tools/`, `ios/`, `unity/`) and how they handle your copy of the game and the kit's

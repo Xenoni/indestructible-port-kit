@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuses a commit that would add game files, binaries, archives, encoded blobs or keys to the kit.
+# Enable once per clone:  git config core.hooksPath .githooks
+exec python3 -I "$(git rev-parse --show-toplevel)/tools/check_repo.py" --staged

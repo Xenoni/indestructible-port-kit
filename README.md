@@ -4,8 +4,10 @@ Turns **your own copy** of Indestructible 3.0.1 for iOS into a Unity 6 project t
 iPhones, Linux, Windows, macOS, Android and the web, with local (LAN) multiplayer in place of the
 servers that were shut down.
 
-The kit contains no part of the game. There is no code, art, sound, text or data from it, so you need
-your own copy. The kit holds only:
+This is an independent, unofficial fan project, not affiliated with or endorsed by Glu Mobile or
+Electronic Arts. The kit contains no part of the game. There is no code, art, sound, text or data from it,
+so you need your own copy of the game, obtained lawfully. The kit doesn't provide one or say how to get one.
+Read [LEGAL.md](LEGAL.md) before using it. The kit holds only:
 
 - tools that export your copy with AssetRipper and fix what the export gets wrong;
 - the port's edits to the game's files, written as recipes. Each recipe adds the port's own text and
@@ -20,9 +22,9 @@ the run with a message, so it can't leave you with a half-made project.
 Get the kit only from this repository. The recipes and files it installs become code that Unity runs
 when you open the project, so a modified copy of the kit could run anything on your computer.
 
-Each release on the Releases page has the kit as `indestructible-port-kit-<version>.zip` and a
-`SHA256SUMS` file, and its tag is signed (GitHub shows it as **Verified**). In the folder you downloaded
-both to:
+Releases are published on the Releases page with the kit as `indestructible-port-kit-<version>.zip` and a
+`SHA256SUMS` file, and their tags are signed (GitHub shows them as **Verified**). CI checks that each
+release's zip is exactly the signed tag's content. In the folder you downloaded both to:
 
 ```sh
 sha256sum -c SHA256SUMS
@@ -141,7 +143,8 @@ Browsers can't open the network connections it needs, so the web build is single
 ## Security and contributing
 
 See [SECURITY.md](SECURITY.md) to report a problem, and [CONTRIBUTING.md](CONTRIBUTING.md) before
-opening a pull request: `recipes/`, `files/` and `data/` only change through the maintainer tools.
+opening a pull request: `recipes/`, `files/` and `data/` only change through the maintainer tools, and
+every commit is signed off under the Developer Certificate of Origin.
 
 ## For maintainers
 
@@ -150,13 +153,20 @@ The recipes are made from the finished port and a prepared export (every step ab
 
 ```sh
 python3 -I tools/make_recipes.py <prepared export> <port project> recipes
-python3 -I tools/check_recipes.py recipes <prepared export>        # must report 0 lines
 python3 -I tools/own_files.py collect <port project>
+python3 -I tools/check_recipes.py recipes <prepared export>        # must find no game text
+python3 -I tools/check_repo.py                                     # must say OK
+python3 -I -m unittest discover -s tests
 python3 -I tools/canonical_names.py record <reference export>     # after a new AssetRipper version
 ```
 
-`check_recipes.py` fails if any text a recipe writes is a line of the game. A recipe may copy from the
-game's files, but must never carry any of their text.
+`check_recipes.py` compares everything the kit writes or holds (recipe text, own files, data, docs) with
+every text file of your prepared export, and fails on copied lines, runs of tokens (whatever the spacing
+or letter case), copies with renamed identifiers, and passages cut into short pieces. A recipe may copy
+from the game's files, but must never carry any of their text. It runs only locally: never upload an
+export or the game to CI or anywhere else. `check_repo.py` needs no game and also runs in CI and as a
+pre-commit hook (`git config core.hooksPath .githooks`). No automated check proves that nothing of the
+game slipped in; review what you commit.
 
 Both `make_recipes.py` and `own_files.py collect` swap the maintainer's app id for the kit's generic
 one (`com.example.indestructible`); the table is `KIT_REPLACEMENTS` in `tools/recipes_common.py`.
@@ -177,9 +187,12 @@ positive).
 
 ## Legal
 
-The kit's own code, recipes and files are under the MIT license (`LICENSE`). It doesn't cover the game,
-nor anything the kit makes from your copy of it.
-
-Indestructible is © Glu Mobile / Electronic Arts. This project isn't affiliated with or endorsed by
-them. The kit is for people who already have the game to keep playing it on current devices; don't share
-the projects or builds it makes.
+- The MIT license (`LICENSE`) covers only the kit's own work. It doesn't cover the game, nor anything the
+  kit makes from your copy of it ([NOTICE.md](NOTICE.md)).
+- Indestructible is © Glu Mobile / Electronic Arts. This project isn't affiliated with, sponsored or
+  endorsed by them; names are used only to say which game the kit works with.
+- Use your own, lawfully obtained copy. The kit doesn't decrypt the game or work around its protection.
+- Don't share the exports, projects or builds the kit makes: they contain the game.
+- Rights holders: see "Rights holder requests" in [LEGAL.md](LEGAL.md).
+- Third-party tools: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Legal audit:
+  [docs/audits/LEGAL_AUDIT.md](docs/audits/LEGAL_AUDIT.md).

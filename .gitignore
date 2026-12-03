@@ -1,2 +1,84 @@
+# Python
 __pycache__/
 *.pyc
+
+# The kit is text only. These keep the usual by-products of using it out of `git add`; a file forced in
+# anyway is still refused by tools/check_repo.py (pre-commit hook and CI). See LEGAL.md.
+
+# Your copy of the game, and anything unpacked from it
+*.ipa
+*.apk
+*.aab
+*.obb
+*.app/
+Payload/
+iTunesArtwork
+iTunesMetadata.plist
+SC_Info/
+*.dll
+*.so
+*.dylib
+*.unity3d
+*.assets
+*.resS
+*.resource
+
+# AssetRipper exports, prepared exports and generated Unity projects
+ExportedProject/
+AuxiliaryFiles/
+assetripper/
+assetripper.log
+AssetRipper_*.log
+particles.json
+ios-icons/
+.port-kit
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+*.csproj
+*.sln
+*.slnx
+.vs/
+.vscode/
+.idea/
+
+# Builds and release archives (releases are published from `git archive`, never from the work tree)
+build/
+builds/
+build-ios/
+*.xcodeproj/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.xz
+SHA256SUMS
+
+# Media (the kit has none: icons are made from your own copy)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.psd
+*.tga
+*.wav
+*.mp3
+*.ogg
+*.fbx
+*.ttf
+*.otf
+
+# Signing material and secrets
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.keystore
+*.jks
+.env
+.env.*
+credentials.json

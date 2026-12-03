@@ -1,0 +1,142 @@
+# Distribution policy checks (see LEGAL.md and CONTRIBUTING.md).
+#
+# Nothing here needs, downloads or uploads a copy of the game: CI only sees the kit's own files. The check
+# against the game's text (tools/check_recipes.py) runs locally, on the maintainer's own copy.
+#
+# Hardening: read-only token by default, actions pinned to a commit, no pull_request_target, no secrets,
+# gitleaks checked against the SHA-256 its release publishes.
+name: policy
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: policy-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  files:
+    name: Kit files and history
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Only allowed files (tracked tree)
+        run: python3 -I tools/check_repo.py
+      - name: Only allowed files (every commit)
+        run: python3 -I tools/check_repo.py --history
+      - name: Tools compile
+        run: python3 -I -m py_compile tools/*.py ios/*.py tests/*.py
+      - name: Tests
+        run: python3 -I -m unittest discover -s tests -v
+
+  secrets:
+    name: Secrets (gitleaks)
+    runs-on: ubuntu-24.04
+    env:
+      GITLEAKS_VERSION: "8.30.1"
+      GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install gitleaks (checked)
+        run: |
+          archive="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$archive" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/$archive"
+          echo "$GITLEAKS_SHA256  $RUNNER_TEMP/$archive" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP" gitleaks
+      - name: Scan every commit
+        run: '"$RUNNER_TEMP/gitleaks" git . --config .gitleaks.toml --redact --no-banner'
+
+  dependencies:
+    name: Dependency licenses
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install requirements in a throwaway environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --disable-pip-version-check --only-binary=:all: -r requirements.txt
+      - name: Licenses match what the project reviewed
+        run: '"$RUNNER_TEMP/venv/bin/python" -I tools/check_repo.py --dependency-licenses'
+
+  sign-off:
+    name: Contribution sign-off (DCO)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Every commit has a Signed-off-by line
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          missing=0
+          for commit in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            if ! git log -1 --format=%B "$commit" | grep -qE '^Signed-off-by: .+ <.+>$'; then
+              echo "::error::commit $commit has no Signed-off-by line (git commit -s; see CONTRIBUTING.md)"
+              missing=1
+            fi
+          done
+          exit $missing
+
+  release:
+    name: Release assets
+    if: github.event_name == 'release'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write # only to turn a release that fails back into a draft
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download the release's assets
+        run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/assets"
+      - name: Assets are exactly the signed tag's archive and its checksums
+        id: verify
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/assets"
+          expected="indestructible-port-kit-$TAG.zip"
+          ls -1 | sort > names
+          printf '%s\n' "$expected" SHA256SUMS names | sort > wanted
+          if ! diff -u wanted names; then
+            echo "::error::a release holds only $expected and SHA256SUMS"
+            exit 1
+          fi
+          sha256sum -c SHA256SUMS
+          python3 -I "$GITHUB_WORKSPACE/tools/check_repo.py" --archive "$expected"
+          git -C "$GITHUB_WORKSPACE" archive --format=zip --prefix="indestructible-port-kit-$TAG/" \
+            -o "$RUNNER_TEMP/from-tag.zip" "$TAG"
+          mkdir released from-tag
+          python3 -I -m zipfile -e "$expected" released
+          python3 -I -m zipfile -e "$RUNNER_TEMP/from-tag.zip" from-tag
+          diff -r released from-tag
+      - name: Withdraw a release that failed
+        if: failure() && steps.verify.conclusion == 'failure'
+        run: |
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=true
+          echo "::error::release $TAG was turned back into a draft: its assets didn't pass the checks"
