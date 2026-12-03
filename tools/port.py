@@ -183,6 +183,7 @@ def export(assetripper, app, out, log):
 
 
 def tool(name, *args):
+    sys.stdout.flush()  # keep our lines before the tool's when the output goes to a file
     result = subprocess.run([sys.executable, "-I", os.path.join(TOOLS, name)] + list(args))
     if result.returncode != 0:
         sys.exit("Stopped: %s failed." % name)
