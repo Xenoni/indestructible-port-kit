@@ -15,6 +15,19 @@ your own copy. The kit holds only:
 Every recipe checks the SHA-256 of the file it edits, before and after. A copy that isn't 3.0.1 stops
 the run with a message, so it can't leave you with a half-made project.
 
+## Checking a release
+
+Get the kit only from this repository. The recipes and files it installs become code that Unity runs
+when you open the project, so a modified copy of the kit could run anything on your computer.
+
+Each release on the Releases page has the kit as `indestructible-port-kit-<version>.zip` and a
+`SHA256SUMS` file, and its tag is signed (GitHub shows it as **Verified**). In the folder you downloaded
+both to:
+
+```sh
+sha256sum -c SHA256SUMS
+```
+
 ## What you need
 
 - Indestructible **3.0.1** for iOS (`com.glu.indesttm`), as an `.ipa` or the folder it unpacks to.
@@ -110,6 +123,11 @@ On a Mac, export with `BuildIOS.Export` and build the Xcode project as usual. Th
 Multiplayer is local only: one player hosts a room on the Wi-Fi network and the others join by IP.
 Browsers can't open the network connections it needs, so the web build is single player.
 
+## Security and contributing
+
+See [SECURITY.md](SECURITY.md) to report a problem, and [CONTRIBUTING.md](CONTRIBUTING.md) before
+opening a pull request: `recipes/`, `files/` and `data/` only change through the maintainer tools.
+
 ## For maintainers
 
 The recipes are made from the finished port and a prepared export (every step above up to
@@ -128,6 +146,19 @@ game's files, but must never carry any of their text.
 Both `make_recipes.py` and `own_files.py collect` swap the maintainer's app id for the kit's generic
 one (`com.example.indestructible`); the table is `KIT_REPLACEMENTS` in `tools/recipes_common.py`.
 Android builds use that id, so change it in `Assets/Editor/BuildAndroid.cs` before installing yours.
+
+To publish a release (`v1.0` here), from a clean checkout of `main`:
+
+```sh
+git tag -s v1.0 -m "v1.0"
+git archive --format=zip --prefix=indestructible-port-kit-v1.0/ -o indestructible-port-kit-v1.0.zip v1.0
+sha256sum indestructible-port-kit-v1.0.zip > SHA256SUMS
+git push origin v1.0
+gh release create v1.0 indestructible-port-kit-v1.0.zip SHA256SUMS --verify-tag
+```
+
+Before publishing, `gitleaks git .` must find nothing (`.gitleaks.toml` has the one known false
+positive).
 
 ## Legal
 

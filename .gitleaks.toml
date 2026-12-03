@@ -1,0 +1,11 @@
+# Gitleaks settings for this repository: the default rules, plus one narrow exception.
+# data/guids.json maps asset paths to Unity GUIDs (32 random hex digits). The asset names
+# "DialogSecret.prefab" and "DialogSecret.cs" make the generic-api-key rule take their GUIDs for keys.
+# Only those two entries are let through; anything else in the file is still checked.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Unity GUIDs of the DialogSecret assets in data/guids.json"
+regexTarget = "match"
+regexes = ['''DialogSecret\.(prefab|cs)": "[0-9a-f]{32}"''']
