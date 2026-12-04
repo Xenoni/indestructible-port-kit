@@ -5,10 +5,12 @@
 import base64
 import json
 import os
+import struct
 import sys
 import tempfile
 import unittest
 import zipfile
+import zlib
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 from check_repo import check, from_archive  # noqa: E402
@@ -112,6 +114,32 @@ class CheckRepoTests(unittest.TestCase):
         }
         found = problems(bad)
         self.assertEqual(sorted(set(paths(found))), sorted(bad))
+
+    def test_setup_screenshots_are_accepted_and_checked(self):
+        def png(*chunks, after=b""):
+            out = b"\x89PNG\r\n\x1a\n"
+            for kind, body in chunks:
+                out += struct.pack(">I", len(body)) + kind + body + struct.pack(">I", zlib.crc32(kind + body))
+            return out + after
+        ihdr = (b"IHDR", struct.pack(">IIBBBBB", 1040, 700, 8, 3, 0, 0, 0))
+        image = [ihdr, (b"PLTE", b"\x00\x00\x00"), (b"IDAT", zlib.compress(b"\x00" * 64)), (b"IEND", b"")]
+        good = "docs/media/setup/linux-01-welcome.png"
+        self.assertEqual(problems({good: png(*image)}), [])
+        bad = {
+            "a name not on the list": ("docs/media/setup/linux-07-hull.png", png(*image)),
+            "outside the folder": ("docs/media/linux-01-welcome.png", png(*image)),
+            "a text chunk": (good, png(ihdr, (b"tEXt", b"Comment\x00made on my PC"), *image[1:])),
+            "EXIF": (good, png(ihdr, (b"eXIf", b"MM\x00*"), *image[1:])),
+            "data after the image": (good, png(*image, after=b"PK\x03\x04 hidden zip")),
+            "a damaged chunk": (good, png(*image)[:-5] + b"\x00\x00\x00\x00\x00"),
+            "too large": (good, png(ihdr, (b"IDAT", b"\x00" * (310 * 1024)), (b"IEND", b""))),
+            "too many pixels": (good, png((b"IHDR", struct.pack(">IIBBBBB", 9000, 9000, 8, 3, 0, 0, 0)),
+                                          *image[1:])),
+            "not a PNG": (good, b"\xff\xd8\xff\xe0 a JPEG"),
+        }
+        for what, (path, data) in bad.items():
+            with self.subTest(what):
+                self.assertIn(path, paths(problems({path: data})))
 
     def test_own_files_list_must_match(self):
         found = problems({"files/Assets/Scripts/Compat/Extra.cs": b"class Extra {}\n"})

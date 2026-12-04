@@ -21,9 +21,11 @@ import json
 import os
 import re
 import subprocess
+import struct
 import sys
 import xml.etree.ElementTree as ElementTree
 import zipfile
+import zlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from recipes_common import UnsafePath, safe_path  # noqa: E402
@@ -38,7 +40,7 @@ ALLOWED = (
     ".github/CODEOWNERS", ".github/pull_request_template.md", ".github/ISSUE_TEMPLATE/*.md",
     ".github/ISSUE_TEMPLATE/*.yml", ".github/workflows/*.yml",
     ".githooks/pre-commit",
-    "docs/*.md", "docs/media/*.svg",
+    "docs/*.md", "docs/media/*.svg", "docs/media/setup/*.png",
     "tools/*.py", "tests/*.py",
     "ios/*.sh", "ios/*.py", "ios/xcode-linux-template/*.plist", "ios/xcode-linux-template/*.yml",
     "ios/xcode-linux-template/*.xcprivacy",
@@ -119,7 +121,7 @@ KNOWN_DEPENDENCIES = {"pillow": "MIT-CMU"}
 ACCEPTED_LICENSES = {"MIT", "MIT-CMU", "BSD-2-Clause", "BSD-3-Clause", "Apache-2.0", "ISC", "PSF-2.0", "HPND"}
 
 
-# The kit's own artwork: SVG drawings in docs/media/, and nothing else in the way of images. An SVG is
+# The kit's own artwork: SVG drawings in docs/media/ (and, below, the setup assistant's screenshots). An SVG is
 # checked as a self-contained drawing: no scripts, no pictures, no links or fonts from elsewhere.
 ARTWORK = "docs/media/*.svg"
 MAX_SVG_BYTES = 64 * 1024
@@ -154,6 +156,61 @@ def artwork_problems(data):
     return sorted(problems)
 
 
+# Screenshots of the kit's own setup assistant (tools/setup_gui.py), which docs/SETUP_ASSISTANT.md shows.
+# tools/setup_screenshots.py makes them with sample data; the maintainer adds them. Only these names,
+# small, and PNG with nothing but image data: no text or other chunks, and nothing after the image.
+SCREENSHOTS = "docs/media/setup/*.png"
+SCREENSHOT_NAMES = {
+    "linux-01-welcome.png", "linux-02-requirements.png", "linux-03-your-copy.png", "linux-04-project.png",
+    "linux-05-build.png", "linux-05b-ios-notice.png", "linux-05c-ios-options.png", "linux-05d-building.png",
+    "linux-06-done.png", "linux-07-android-building.png", "linux-08-android-done.png",
+    "windows-01-welcome.png", "windows-02-requirements.png", "windows-03-your-copy.png",
+    "windows-04-project.png", "windows-05-build.png", "windows-06-done.png", "windows-07-android-building.png",
+    "windows-08-android-done.png",
+}
+MAX_SCREENSHOT_BYTES = 300 * 1024
+MAX_SCREENSHOT_SIZE = (2400, 1600)
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+PNG_CHUNKS = {b"IHDR", b"PLTE", b"tRNS", b"IDAT", b"IEND"}
+
+
+def is_screenshot(path):
+    return fnmatch.fnmatchcase(path, SCREENSHOTS) and path.rsplit("/", 1)[-1] in SCREENSHOT_NAMES
+
+
+def screenshot_problems(data):
+    if len(data) > MAX_SCREENSHOT_BYTES:
+        return ["screenshot larger than %d KB" % (MAX_SCREENSHOT_BYTES // 1024)]
+    if not data.startswith(PNG_SIGNATURE):
+        return ["screenshot isn't a PNG"]
+    problems, at, seen = [], len(PNG_SIGNATURE), []
+    while at < len(data):
+        if at + 12 > len(data):
+            return problems + ["screenshot ends inside a PNG chunk"]
+        length, kind = struct.unpack(">I4s", data[at:at + 8])
+        body = data[at + 8:at + 8 + length]
+        if len(body) < length or at + 12 + length > len(data):
+            return problems + ["screenshot ends inside a PNG chunk"]
+        if zlib.crc32(kind + body) != struct.unpack(">I", data[at + 8 + length:at + 12 + length])[0]:
+            problems.append("screenshot has a damaged PNG chunk (%s)" % kind.decode("latin-1"))
+        if kind not in PNG_CHUNKS:
+            problems.append("screenshot has a PNG chunk besides the image (%s): text, metadata or other data"
+                            % kind.decode("latin-1"))
+        if kind == b"IHDR" and length >= 8:
+            width, height = struct.unpack(">II", body[:8])
+            if width > MAX_SCREENSHOT_SIZE[0] or height > MAX_SCREENSHOT_SIZE[1]:
+                problems.append("screenshot larger than %dx%d" % MAX_SCREENSHOT_SIZE)
+        seen.append(kind)
+        at += 12 + length
+        if kind == b"IEND":
+            break
+    if not seen or seen[0] != b"IHDR" or seen[-1] != b"IEND":
+        problems.append("screenshot isn't a complete PNG")
+    if at < len(data):
+        problems.append("data after the end of the screenshot")
+    return problems
+
+
 def allowed_place(path):
     return any(fnmatch.fnmatchcase(path, pattern) for pattern in ALLOWED)
 
@@ -167,7 +224,9 @@ def name_problems(path):
     # Every dotted part counts ("x.png.txt", "game.ipa.json"), except in a Unity .meta file, whose inner
     # extension only names the asset it describes ("IndestructibleAppIcon.jpg.meta" is text).
     exts = {ext} if ext == ".meta" else {ext} | {"." + p for p in name.split(".")[1:]}
-    bad = sorted(e for e in exts if e in FORBIDDEN_EXTENSIONS and not (e == ".svg" and exts == {".svg"} and fnmatch.fnmatchcase(path, ARTWORK)))
+    bad = sorted(e for e in exts if e in FORBIDDEN_EXTENSIONS
+                 and not (e == ".svg" and exts == {".svg"} and fnmatch.fnmatchcase(path, ARTWORK))
+                 and not (e == ".png" and exts == {".png"} and is_screenshot(path)))
     if bad:
         problems.append("file type that the kit never holds (%s)" % ", ".join(bad))
     if name in FORBIDDEN_NAMES or root in FORBIDDEN_NAMES:
@@ -306,7 +365,8 @@ def check(files, tree=None):
     for path in sorted(files):
         data = files[path]
         total += len(data)
-        for problem in name_problems(path) + content_problems(path, data):
+        content = screenshot_problems(data) if is_screenshot(path) else content_problems(path, data)
+        for problem in name_problems(path) + content:
             found.append((path, problem))
         if path.startswith("recipes/") and path.endswith(".json"):
             found.extend((path, p) for p in recipe_problems(path, data))

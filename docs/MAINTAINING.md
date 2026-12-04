@@ -47,10 +47,32 @@ No automated check proves that nothing of the game slipped in; review what you c
 
 ## Artwork
 
-`docs/media/` holds the kit's own artwork, as SVG only. `check_repo.py` accepts an SVG there if it is a
+`docs/media/` holds the kit's own artwork, as SVG. `check_repo.py` accepts an SVG there if it is a
 self-contained drawing: well-formed, no scripts, embedded or linked pictures, style sheets, event
 handlers, links or addresses. Never add images of the game, its logos or its publishers' brands
 ([LEGAL.md](../LEGAL.md#screenshots-logos-and-promotional-material)).
+
+### Screenshots of the setup assistant
+
+`docs/media/setup/` holds the screenshots [SETUP_ASSISTANT.md](SETUP_ASSISTANT.md) shows. Make them
+again whenever the assistant's screens change:
+
+```sh
+xvfb-run -a -s "-screen 0 1600x1000x24" python3 -I tools/setup_screenshots.py docs/media/setup
+```
+
+The tool opens the real assistant with sample data (user `you`, sample paths, every check ready,
+steps that look under way) and runs nothing: no game, Unity, AssetRipper or xtool, no account or
+device, and your own saved state is left alone. It saves small PNGs with no metadata, under the names
+`SCREENSHOT_NAMES` in `tools/check_repo.py` lists. `check_repo.py` accepts nothing else there: only
+those names, at most 300 KB each, with only image data in them.
+
+Look at every screenshot before committing it. It must show only the assistant's window, with sample
+data: never the game, its icon or a build running, nor a real name, path, account or device. Without
+`xvfb-run` the tool uses your desktop, and its theme and fonts; with it, give it a screen bigger than
+the window, as above (xvfb-run's own is 640x480, and the tool stops rather than save a cut-off window).
+The Windows screenshots come from a run on a Windows desktop, with a Python that has Pillow:
+`py -I tools\setup_screenshots.py docs\media\setup`. Their names are already in `SCREENSHOT_NAMES`.
 
 ## Publishing a release
 

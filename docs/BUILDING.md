@@ -1,7 +1,8 @@
 # Building
 
 From your copy of the game to a build you can play. The [README](../README.md#quick-start) has the
-short version; this page has every step and the details for each platform.
+short version; this page has every step and the details for each platform. The
+[setup assistant](SETUP_ASSISTANT.md) runs the same steps in a window.
 
 - [Get the kit](#get-the-kit)
 - [Check AssetRipper](#check-assetripper)
