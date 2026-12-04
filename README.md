@@ -48,10 +48,11 @@ carrying them), the port's own C# code and Unity settings, iOS build scripts, an
 
 ### Screenshots
 
-There are none here, on purpose. Screenshots of the game show its artwork, so the repository, its
+None of the game, on purpose. Screenshots of the game show its artwork, so the repository, its
 README and its releases hold no screenshots, videos, logos or other images of the game
 ([LEGAL.md](LEGAL.md#screenshots-logos-and-promotional-material)). The banner above is the kit's own
-drawing.
+drawing, and the only screenshots here are of the kit's own setup assistant, in
+[its guide](docs/SETUP_ASSISTANT.md).
 
 ## Features
 
@@ -142,9 +143,15 @@ Every step checks its input and can be run twice safely. More in
 | Python | 3.9 or newer | With [Pillow](https://pypi.org/project/pillow/) 11.3 or newer: `pip install -r requirements.txt` |
 | For iOS from Linux | xtool 2.0.0-beta.2, a clang for `arm64-apple-ios`, an Apple account | See [Building for iOS](docs/BUILDING.md#ios) |
 
-The tools have been used on Linux. Running them on Windows or macOS hasn't been verified.
+The tools have been used on Linux. On Windows 11, in a virtual machine (US, Spanish and Japanese
+regions, user names with accents and Japanese letters), the kit's tests and checks pass and the setup
+assistant's screens work; running the tools on a copy there hasn't been verified, nor anything on
+macOS.
 
 ## Quick start
+
+Prefer a window to a terminal? After step 1, the **setup assistant** does steps 2 to 4 for you, one
+screen at a time: `python3 tools/setup_gui.py` ([guide](docs/SETUP_ASSISTANT.md)).
 
 **1. Get the kit** from this repository, and only from here: what it installs becomes code that Unity
 runs when you open the project.
@@ -256,6 +263,7 @@ none of them approved by the maintainer, are listed in
 
 | Document | What's in it |
 |---|---|
+| [SETUP_ASSISTANT.md](docs/SETUP_ASSISTANT.md) | The setup assistant, screen by screen: from your copy to a build in a window |
 | [BUILDING.md](docs/BUILDING.md) | Getting and checking the tools, making the project, building for each platform, iOS from Linux |
 | [COMPATIBILITY.md](docs/COMPATIBILITY.md) | Platform matrix, how each platform was tested, limitations |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | The pipeline step by step, the recipe format, verification, repository layout |

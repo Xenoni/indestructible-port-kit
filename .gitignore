@@ -57,8 +57,10 @@ build-ios/
 *.xz
 SHA256SUMS
 
-# Media (the kit has none: icons are made from your own copy)
+# Media (the kit has none: icons are made from your own copy). The one exception is the screenshots of
+# the kit's own setup assistant, which tools/check_repo.py checks name by name.
 *.png
+!docs/media/setup/*.png
 *.jpg
 *.jpeg
 *.gif
