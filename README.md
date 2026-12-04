@@ -255,8 +255,17 @@ including LAN matches between them. There are no releases yet: use the `main` br
 - Windows, Android and the web build have had limited testing; macOS none (see
   [compatibility](docs/COMPATIBILITY.md)).
 
-**In progress and planned:** nothing is announced. Ideas that came up while writing this documentation,
-none of them approved by the maintainer, are listed in
+**To do**
+- Try the [setup assistant](docs/SETUP_ASSISTANT.md) on Windows with a real copy: making the project
+  and building with Unity. So far only its screens, its checks and the kit's tests have been tried
+  there, in a virtual machine.
+- Have the wording of the iOS notice and the policy for screenshots of the setup assistant reviewed
+  legally.
+- When installing on the iPhone fails because xtool can't be found, say so, instead of asking to unlock
+  the iPhone.
+
+Beyond that, nothing is announced. Ideas that came up while writing this documentation, none of them
+approved by the maintainer, are listed in
 [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md#ideas-not-commitments).
 
 ## Documentation
